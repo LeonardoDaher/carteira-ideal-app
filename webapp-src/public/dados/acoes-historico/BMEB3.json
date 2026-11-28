@@ -1,9 +1,9 @@
 {
   "ticker": "BMEB3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-30",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2021-12-06","fator":2,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -857,6 +857,7 @@
     ["2026-11-23",47.56,48.25,46.92,47.09,171],
     ["2026-11-24",47.15,47.15,46.62,46.62,42],
     ["2026-11-25",46.67,46.99,46.4,46.99,56],
-    ["2026-11-26",47.97,48.22,47.53,48,72]
+    ["2026-11-26",47.97,48.22,47.53,48,72],
+    ["2026-11-27",49.15,50,49.15,49.49,55]
   ]
 }

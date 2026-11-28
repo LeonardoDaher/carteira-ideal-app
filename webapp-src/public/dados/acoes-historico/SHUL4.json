@@ -1,9 +1,9 @@
 {
   "ticker": "SHUL4",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2022-04-14","fator":2,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",4.1,4.1,4,4.01,2815],
     ["2026-11-24",4.01,4.08,4.01,4.06,2320],
     ["2026-11-25",4.08,4.09,4.03,4.05,1495],
-    ["2026-11-26",4.12,4.21,4.12,4.16,2853]
+    ["2026-11-26",4.12,4.21,4.12,4.16,2853],
+    ["2026-11-27",4.39,4.39,4.16,4.16,4456]
   ]
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "TCSA3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2026-11-03","fator":0.1,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",4.9,5.35,4.38,5.35,172],
     ["2026-11-24",5.35,5.39,5.01,5.01,84],
     ["2026-11-25",5.4,5.46,4.89,4.9,92],
-    ["2026-11-26",4.9,5.27,4.87,5.18,2006]
+    ["2026-11-26",4.9,5.27,4.87,5.18,2006],
+    ["2026-11-27",5.48,5.61,5.1,5.15,108]
   ]
 }

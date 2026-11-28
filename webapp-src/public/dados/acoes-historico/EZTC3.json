@@ -1,9 +1,9 @@
 {
   "ticker": "EZTC3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2025-12-10","fator":1.271556,"origem":"b3"}],
   "saltosRestantes": [{"data":"2026-10-26","de":19.45,"para":11.2}],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",9.23,9.46,9.1,9.26,45707],
     ["2026-11-24",9.36,9.45,9.08,9.08,56156],
     ["2026-11-25",9.03,9.45,9.03,9.41,52698],
-    ["2026-11-26",9.76,10.33,9.74,10.29,43453]
+    ["2026-11-26",9.76,10.33,9.74,10.29,43453],
+    ["2026-11-27",10.96,11.9,10.68,11.12,104911]
   ]
 }

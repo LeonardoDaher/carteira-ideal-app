@@ -1,9 +1,9 @@
 {
   "ticker": "ITUB3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2025-12-26","fator":1.03,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",44.19,44.32,43.46,43.53,136690],
     ["2026-11-24",43.57,44.62,43.39,43.53,81760],
     ["2026-11-25",43.55,44.07,42.96,43.75,101626],
-    ["2026-11-26",44.71,46.46,44.7,46.19,51682]
+    ["2026-11-26",44.71,46.46,44.7,46.19,51682],
+    ["2026-11-27",47.8,48.54,46.06,46.54,135172]
   ]
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "GOAU4",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2025-12-19","fator":1.3333,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",11.3,11.48,11.16,11.42,112450],
     ["2026-11-24",11.42,11.48,10.98,11.37,138691],
     ["2026-11-25",11.39,11.79,11.19,11.64,199500],
-    ["2026-11-26",11.82,11.99,11.59,11.94,101231]
+    ["2026-11-26",11.82,11.99,11.59,11.94,101231],
+    ["2026-11-27",12,12.03,11.63,11.63,161190]
   ]
 }

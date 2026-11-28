@@ -1,9 +1,9 @@
 {
   "ticker": "ARML3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [],
   "saltosRestantes": [{"data":"2026-10-26","de":7.06,"para":3.31}],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",3.95,4.09,3.86,4,2364],
     ["2026-11-24",4.05,4.14,4,4.05,3985],
     ["2026-11-25",4.06,4.15,4.03,4.13,3105],
-    ["2026-11-26",4.2,4.71,4.11,4.6,7939]
+    ["2026-11-26",4.2,4.71,4.11,4.6,7939],
+    ["2026-11-27",4.93,5.39,4.72,4.9,15520]
   ]
 }

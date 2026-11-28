@@ -1,9 +1,9 @@
 {
   "ticker": "UNIP6",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2024-04-19","fator":1.1,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",48.9,49.42,48.32,48.6,15016],
     ["2026-11-24",48.66,49.81,48.66,48.96,8571],
     ["2026-11-25",49,49.55,48.91,49.29,16148],
-    ["2026-11-26",49.98,52.48,49.98,51.8,13164]
+    ["2026-11-26",49.98,52.48,49.98,51.8,13164],
+    ["2026-11-27",52.98,53.54,51.47,51.7,17964]
   ]
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "POMO3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2025-12-26","fator":1.1,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",3.35,3.35,3.2,3.28,5964],
     ["2026-11-24",3.28,3.38,3.17,3.19,9772],
     ["2026-11-25",3.18,3.25,3.13,3.25,6763],
-    ["2026-11-26",3.27,3.41,3.23,3.4,12908]
+    ["2026-11-26",3.27,3.41,3.23,3.4,12908],
+    ["2026-11-27",3.45,3.58,3.44,3.54,10675]
   ]
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "KEPL3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2023-04-04","fator":2,"origem":"b3"}],
   "saltosRestantes": [{"data":"2022-05-06","de":27.57,"para":9.52}],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",6.53,6.63,6.33,6.59,10908],
     ["2026-11-24",6.6,6.99,6.6,6.69,9876],
     ["2026-11-25",6.72,7,6.7,6.95,5114],
-    ["2026-11-26",7.05,7.13,6.97,7.09,7006]
+    ["2026-11-26",7.05,7.13,6.97,7.09,7006],
+    ["2026-11-27",7.23,7.51,7.19,7.4,67020]
   ]
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "ORVR3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2026-08-11","fator":4,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",17.61,18.52,17.61,18.17,75463],
     ["2026-11-24",18.34,18.88,18.28,18.52,74590],
     ["2026-11-25",18.62,18.84,18.38,18.69,51244],
-    ["2026-11-26",19,19.65,18.85,19.49,73508]
+    ["2026-11-26",19,19.65,18.85,19.49,73508],
+    ["2026-11-27",20.13,20.66,19.47,19.65,80087]
   ]
 }

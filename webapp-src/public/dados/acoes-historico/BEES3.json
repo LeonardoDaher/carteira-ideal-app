@@ -1,9 +1,9 @@
 {
   "ticker": "BEES3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2025-09-02","fator":1.1,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",8.89,9.05,8.89,8.89,196],
     ["2026-11-24",9.1,9.13,8.89,8.89,64],
     ["2026-11-25",9,9.05,8.83,8.96,136],
-    ["2026-11-26",9.09,9.28,8.83,9.13,133]
+    ["2026-11-26",9.09,9.28,8.83,9.13,133],
+    ["2026-11-27",9.21,9.75,9.21,9.39,149]
   ]
 }

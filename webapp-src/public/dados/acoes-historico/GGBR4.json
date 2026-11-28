@@ -1,9 +1,9 @@
 {
   "ticker": "GGBR4",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2024-04-18","fator":1.2,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",25.36,25.84,25.18,25.34,272720],
     ["2026-11-24",25.24,25.33,24.32,25.27,228767],
     ["2026-11-25",25.35,26.22,24.81,25.86,387285],
-    ["2026-11-26",26.2,26.5,25.7,26.5,187567]
+    ["2026-11-26",26.2,26.5,25.7,26.5,187567],
+    ["2026-11-27",26.6,26.94,25.79,25.89,476705]
   ]
 }

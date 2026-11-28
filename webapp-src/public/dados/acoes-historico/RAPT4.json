@@ -1,9 +1,9 @@
 {
   "ticker": "RAPT4",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [],
   "saltosRestantes": [{"data":"2026-10-26","de":8.06,"para":4.16}],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",3.77,3.82,3.65,3.69,9663],
     ["2026-11-24",3.7,3.83,3.62,3.62,11088],
     ["2026-11-25",3.64,3.8,3.64,3.78,6596],
-    ["2026-11-26",3.88,4.13,3.85,4.12,18018]
+    ["2026-11-26",3.88,4.13,3.85,4.12,18018],
+    ["2026-11-27",4.45,4.72,4.38,4.45,35377]
   ]
 }

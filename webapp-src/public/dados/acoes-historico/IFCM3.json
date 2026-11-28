@@ -1,9 +1,9 @@
 {
   "ticker": "IFCM3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2026-06-30","fator":0.2,"origem":"b3"}],
   "saltosRestantes": [{"data":"2025-07-31","de":0.2,"para":3.65},{"data":"2025-11-07","de":0.55,"para":11.1}],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",0.86,0.87,0.79,0.83,91],
     ["2026-11-24",0.83,0.87,0.76,0.83,92],
     ["2026-11-25",0.79,0.81,0.77,0.78,66],
-    ["2026-11-26",0.79,0.87,0.78,0.81,85]
+    ["2026-11-26",0.79,0.87,0.78,0.81,85],
+    ["2026-11-27",0.82,0.87,0.79,0.83,99]
   ]
 }

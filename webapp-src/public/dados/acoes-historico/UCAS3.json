@@ -1,9 +1,9 @@
 {
   "ticker": "UCAS3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",0.96,0.98,0.94,0.97,28],
     ["2026-11-24",0.94,0.96,0.88,0.93,29],
     ["2026-11-25",0.91,1.17,0.91,1.15,100],
-    ["2026-11-26",1.08,1.12,1.02,1.05,25]
+    ["2026-11-26",1.08,1.12,1.02,1.05,25],
+    ["2026-11-27",1.12,1.12,1.01,1.01,37]
   ]
 }

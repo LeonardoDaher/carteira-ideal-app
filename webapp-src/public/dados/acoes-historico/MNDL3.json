@@ -1,9 +1,9 @@
 {
   "ticker": "MNDL3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2024-05-31","fator":4,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -945,6 +945,7 @@
     ["2026-11-18",18.49,18.5,18.49,18.5,4],
     ["2026-11-24",17.21,17.21,17.21,17.21,2],
     ["2026-11-25",18,18.05,18,18.05,9],
-    ["2026-11-26",18.49,19,18.49,19,9]
+    ["2026-11-26",18.49,19,18.49,19,9],
+    ["2026-11-27",19.2,19.2,19.2,19.2,4]
   ]
 }

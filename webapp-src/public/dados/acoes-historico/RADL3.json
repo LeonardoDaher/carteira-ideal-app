@@ -1,9 +1,9 @@
 {
   "ticker": "RADL3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2025-12-23","fator":1.02,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",13.6,14.79,13.45,14.69,441606],
     ["2026-11-24",14.83,15.08,14.47,14.99,422571],
     ["2026-11-25",15.01,15.65,14.89,15.43,303925],
-    ["2026-11-26",15.82,17.46,15.81,17.46,277266]
+    ["2026-11-26",15.82,17.46,15.81,17.46,277266],
+    ["2026-11-27",18,18.44,16.98,16.98,383674]
   ]
 }

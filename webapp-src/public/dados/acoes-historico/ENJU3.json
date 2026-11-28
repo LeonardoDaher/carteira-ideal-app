@@ -1,9 +1,9 @@
 {
   "ticker": "ENJU3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2026-10-09","fator":0.1,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",6.17,6.37,6.1,6.26,500],
     ["2026-11-24",6.27,6.35,6.08,6.12,445],
     ["2026-11-25",6.06,6.22,6.06,6.13,332],
-    ["2026-11-26",6.25,6.7,6.23,6.66,949]
+    ["2026-11-26",6.25,6.7,6.23,6.66,949],
+    ["2026-11-27",7,7,6.58,6.65,523]
   ]
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "ANIM3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [],
   "saltosRestantes": [{"data":"2026-10-26","de":5.04,"para":2.83}],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",2.35,2.42,2.3,2.35,22788],
     ["2026-11-24",2.36,2.52,2.35,2.39,12454],
     ["2026-11-25",2.4,2.5,2.37,2.47,9686],
-    ["2026-11-26",2.55,2.73,2.55,2.73,19297]
+    ["2026-11-26",2.55,2.73,2.55,2.73,19297],
+    ["2026-11-27",3.22,3.22,2.96,3.02,31822]
   ]
 }

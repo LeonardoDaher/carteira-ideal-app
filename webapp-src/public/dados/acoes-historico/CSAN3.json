@@ -1,9 +1,9 @@
 {
   "ticker": "CSAN3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [],
   "saltosRestantes": [{"data":"2026-10-26","de":5.2,"para":2.77}],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",3.05,3.17,3.02,3.14,71764],
     ["2026-11-24",3.2,3.37,3.2,3.23,127937],
     ["2026-11-25",3.28,3.45,3.26,3.42,124661],
-    ["2026-11-26",3.5,3.84,3.49,3.84,197856]
+    ["2026-11-26",3.5,3.84,3.49,3.84,197856],
+    ["2026-11-27",4,4.24,3.75,3.85,248024]
   ]
 }

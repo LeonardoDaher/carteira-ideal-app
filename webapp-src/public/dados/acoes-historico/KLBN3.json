@@ -1,9 +1,9 @@
 {
   "ticker": "KLBN3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2025-12-18","fator":1.01,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",3.41,3.48,3.34,3.34,4465],
     ["2026-11-24",3.34,3.41,3.34,3.36,2185],
     ["2026-11-25",3.4,3.45,3.37,3.43,1944],
-    ["2026-11-26",3.45,3.49,3.39,3.47,2836]
+    ["2026-11-26",3.45,3.49,3.39,3.47,2836],
+    ["2026-11-27",3.5,3.56,3.4,3.45,4799]
   ]
 }

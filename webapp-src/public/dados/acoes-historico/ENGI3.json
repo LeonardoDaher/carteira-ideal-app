@@ -1,9 +1,9 @@
 {
   "ticker": "ENGI3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2025-11-28","fator":1.1,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",11.88,12.68,11.82,12.68,71],
     ["2026-11-24",12.9,12.96,12.31,12.88,32],
     ["2026-11-25",12.98,13.12,12.55,12.8,122],
-    ["2026-11-26",12.97,13.26,12.9,12.93,77]
+    ["2026-11-26",12.97,13.26,12.9,12.93,77],
+    ["2026-11-27",13.38,13.5,12.75,12.85,154]
   ]
 }

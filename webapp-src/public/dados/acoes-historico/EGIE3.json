@@ -1,9 +1,9 @@
 {
   "ticker": "EGIE3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2025-11-27","fator":1.4,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",25.1,25.26,24.63,24.79,72333],
     ["2026-11-24",24.86,25.28,24.53,24.71,73289],
     ["2026-11-25",24.77,25.09,24.76,24.94,67192],
-    ["2026-11-26",25.42,26.56,25.42,26.56,60987]
+    ["2026-11-26",25.42,26.56,25.42,26.56,60987],
+    ["2026-11-27",27.33,27.65,26.41,26.45,74372]
   ]
 }

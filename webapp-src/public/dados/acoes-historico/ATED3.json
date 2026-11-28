@@ -1,9 +1,9 @@
 {
   "ticker": "ATED3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2024-12-11",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -485,6 +485,7 @@
     ["2026-11-23",0.72,0.72,0.63,0.7,5],
     ["2026-11-24",0.66,0.68,0.66,0.68,126],
     ["2026-11-25",0.67,0.67,0.67,0.67,1],
-    ["2026-11-26",0.67,0.74,0.67,0.74,0]
+    ["2026-11-26",0.67,0.74,0.67,0.74,0],
+    ["2026-11-27",0.72,0.72,0.66,0.7,1]
   ]
 }

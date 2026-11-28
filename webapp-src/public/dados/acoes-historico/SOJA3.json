@@ -1,9 +1,9 @@
 {
   "ticker": "SOJA3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2025-12-19","fator":1.048629,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",5.07,5.11,4.93,5.09,5005],
     ["2026-11-24",5.09,5.14,4.88,4.88,7074],
     ["2026-11-25",4.92,5.1,4.91,5.06,3864],
-    ["2026-11-26",5.09,5.36,5.09,5.31,6333]
+    ["2026-11-26",5.09,5.36,5.09,5.31,6333],
+    ["2026-11-27",5.46,5.66,5.3,5.34,7469]
   ]
 }

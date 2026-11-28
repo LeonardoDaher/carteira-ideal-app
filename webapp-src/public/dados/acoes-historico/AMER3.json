@@ -1,9 +1,9 @@
 {
   "ticker": "AMER3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [],
   "saltosRestantes": [{"data":"2023-01-12","de":12,"para":2.72},{"data":"2023-01-19","de":1.74,"para":1},{"data":"2026-10-21","de":1,"para":6.4}],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -319,6 +319,7 @@
     ["2026-11-23",3.98,4.05,3.93,3.98,4183],
     ["2026-11-24",4.05,4.06,3.9,3.9,5094],
     ["2026-11-25",3.93,4.03,3.93,4,4496],
-    ["2026-11-26",4.05,4.24,4.04,4.09,7717]
+    ["2026-11-26",4.05,4.24,4.04,4.09,7717],
+    ["2026-11-27",4.25,4.67,4.16,4.18,14166]
   ]
 }

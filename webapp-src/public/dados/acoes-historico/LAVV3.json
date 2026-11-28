@@ -1,9 +1,9 @@
 {
   "ticker": "LAVV3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [],
   "saltosRestantes": [{"data":"2026-10-26","de":15.9,"para":9.34}],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",7.75,7.78,7.5,7.61,5288],
     ["2026-11-24",7.69,7.82,7.53,7.57,5215],
     ["2026-11-25",7.51,7.78,7.5,7.75,7624],
-    ["2026-11-26",8.04,8.35,7.95,8.33,27424]
+    ["2026-11-26",8.04,8.35,7.95,8.33,27424],
+    ["2026-11-27",8.91,9.36,8.75,8.97,18720]
   ]
 }

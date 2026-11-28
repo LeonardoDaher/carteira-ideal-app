@@ -1,9 +1,9 @@
 {
   "ticker": "SCAR3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [],
   "saltosRestantes": [{"data":"2025-12-03","de":27.5,"para":15.59}],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1246,6 +1246,7 @@
     ["2026-11-23",11.36,11.36,11.05,11.09,288],
     ["2026-11-24",11.1,11.39,11.08,11.2,308],
     ["2026-11-25",11.12,11.23,11.05,11.1,377],
-    ["2026-11-26",11.1,11.19,11.09,11.19,646]
+    ["2026-11-26",11.1,11.19,11.09,11.19,646],
+    ["2026-11-27",11.5,11.5,10.93,11.2,1239]
   ]
 }

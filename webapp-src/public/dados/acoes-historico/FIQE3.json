@@ -1,9 +1,9 @@
 {
   "ticker": "FIQE3",
-  "geradoEm": "2026-11-27T11:26:26.890Z",
+  "geradoEm": "2026-11-28T15:40:47.509Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2021-11-29",
-  "ate": "2026-11-26",
+  "ate": "2026-11-27",
   "ajustes": [{"data":"2025-12-30","fator":1.102298,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1254,6 +1254,7 @@
     ["2026-11-23",6.82,6.88,6.63,6.85,40675],
     ["2026-11-24",6.83,6.85,6.73,6.8,17845],
     ["2026-11-25",6.78,6.89,6.77,6.88,16164],
-    ["2026-11-26",6.9,6.93,6.83,6.9,13129]
+    ["2026-11-26",6.9,6.93,6.83,6.9,13129],
+    ["2026-11-27",6.92,6.93,6.86,6.9,12686]
   ]
 }
