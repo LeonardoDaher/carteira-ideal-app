@@ -59,13 +59,14 @@ jobs:
 
       - name: Publicar (commit) se houver mudança
         run: |
-          if [ -z "$(git status --porcelain webapp-src/public/dados/opcoes.json)" ]; then
+          if [ -z "$(git status --porcelain webapp-src/public/dados/opcoes.json historico/cadastro-opcoes.json.gz)" ]; then
             echo "Sem mudanças nos dados."
             exit 0
           fi
           git config user.name "${{ vars.COMMIT_AUTOR_NOME || 'github-actions[bot]' }}"
           git config user.email "${{ vars.COMMIT_AUTOR_EMAIL || '41898283+github-actions[bot]@users.noreply.github.com' }}"
           git add webapp-src/public/dados/opcoes.json
+          git add historico/cadastro-opcoes.json.gz 2>/dev/null || true
           git commit -m "dados: Opções ($(date -u +%Y-%m-%d))"
           # Tenta até 5 vezes: se outro job publicou no mesmo instante, refaz o rebase e envia de novo.
           for tentativa in 1 2 3 4 5; do

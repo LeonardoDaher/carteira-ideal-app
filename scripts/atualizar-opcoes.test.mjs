@@ -2,8 +2,11 @@
 // As linhas imitam o layout real conferido em 16/10/2026 (COTAHIST de 245 caracteres; cadastro CSV com ";").
 import assert from 'node:assert/strict'
 import { describe, it } from 'node:test'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
 import {
-  CONFIG, URL_COTAHIST, adicionarMeses, baixarCadastroDisponivel, diasUteisAnteriores, calcularTendencia, tendenciasDosHistoricos, URL_PEDIDO_CADASTRO, lerCadastro, lerLinha, lerPregao, montarSnapshot, motivoInvalido, numeroBr,
+  CONFIG, URL_COTAHIST, adicionarMeses, baixarCadastroDisponivel, diasUteisAnteriores, gravarCacheCadastro, lerCacheCadastro, obterCadastro, calcularTendencia, tendenciasDosHistoricos, URL_PEDIDO_CADASTRO, lerCadastro, lerLinha, lerPregao, montarSnapshot, motivoInvalido, numeroBr,
 } from './atualizar-opcoes.mjs'
 
 const campo = (valor, tamanho, direita = false) => (direita ? String(valor).padStart(tamanho, '0') : String(valor).padEnd(tamanho, ' '))
@@ -275,5 +278,62 @@ describe('baixarCadastroDisponivel', () => {
 describe('diasUteisAnteriores', () => {
   it('pula sábado e domingo', () => {
     assert.deepEqual(diasUteisAnteriores('2026-11-16', 3), ['2026-11-13', '2026-11-12', '2026-11-11'])
+  })
+})
+
+describe('obterCadastro (cópia guardada do cadastro)', () => {
+  const erro = (status) => Object.assign(new Error('B3 respondeu ' + status), { status })
+  const cab = 'RptDt;TckrSymb;Asst;SctyCtgyNm;XprtnDt;OptnTp;ExrcPric;OptnStyle;AllcnRndLot'
+  const csv = (...linhas) => [cab, ...linhas].join('\n')
+  const linha = (cod, venc) => `2026-11-12;${cod};PETR4;OPTION ON EQUITIES;${venc};Call;40,00;AMER;100`
+  const pregoes = [{ data: '2026-11-30' }, { data: '2026-11-27' }]
+  const novaPasta = () => path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'cad-')), 'cadastro.json.gz')
+
+  it('grava e lê a cópia sem perder nenhum campo', () => {
+    const arq = novaPasta()
+    const series = new Map([['PETRL40', { codigo: 'PETRL40', ativo: 'PETR4', tipo: 'call', estilo: 'americana', strike: 40, vencimento: '2026-12-18', lote: 100 }]])
+    gravarCacheCadastro(series, '2026-11-12', arq)
+    assert.deepEqual(lerCacheCadastro(arq), { dataCadastro: '2026-11-12', series })
+    assert.equal(lerCacheCadastro(arq + '.nao-existe'), null)
+  })
+
+  it('B3 sem cadastro e sem cópia: procura longe, acha o de 12/11 e cria a cópia', async () => {
+    const arq = novaPasta()
+    const pedidos = []
+    const series = await obterCadastro(pregoes, {
+      arquivoCache: arq, aviso: () => {},
+      baixar: async (d) => { pedidos.push(d); if (d > '2026-11-12') throw erro(400); return csv(linha('PETRL40', '2026-12-18')) },
+    })
+    assert.deepEqual([...series.keys()], ['PETRL40'])
+    assert.ok(pedidos.length > 10)
+    assert.equal(lerCacheCadastro(arq).dataCadastro, '2026-11-12')
+  })
+
+  it('B3 sem cadastro e com cópia: usa a cópia (só o que ainda não venceu) e avisa', async () => {
+    const arq = novaPasta()
+    const s = (cod, venc) => [cod, { codigo: cod, ativo: 'PETR4', tipo: 'call', estilo: 'americana', strike: 40, vencimento: venc, lote: 100 }]
+    gravarCacheCadastro(new Map([s('PETRL40', '2026-12-18'), s('PETRK40', '2026-11-20')]), '2026-11-12', arq)
+    const avisos = []
+    const series = await obterCadastro(pregoes, { arquivoCache: arq, aviso: (a) => avisos.push(a), baixar: async () => { throw erro(400) } })
+    assert.deepEqual([...series.keys()], ['PETRL40'])
+    assert.match(avisos.at(-1), /usando o guardado de 2026-11-12/)
+  })
+
+  it('cadastro novo da B3 é usado e renova a cópia só quando ela tem 7+ dias', async () => {
+    const arq = novaPasta()
+    gravarCacheCadastro(new Map(), '2026-11-27', arq)
+    await obterCadastro(pregoes, { arquivoCache: arq, aviso: () => {}, baixar: async () => csv(linha('PETRL40', '2026-12-18')) })
+    assert.equal(lerCacheCadastro(arq).series.size, 0) // 3 dias: não renova
+    gravarCacheCadastro(new Map(), '2026-11-12', arq)
+    await obterCadastro(pregoes, { arquivoCache: arq, aviso: () => {}, baixar: async () => csv(linha('PETRL40', '2026-12-18')) })
+    assert.equal(lerCacheCadastro(arq).dataCadastro, '2026-11-30')
+  })
+
+  it('cópia com mais de 90 dias não é usada, e erro de rede não cai para a cópia', async () => {
+    const arq = novaPasta()
+    gravarCacheCadastro(new Map(), '2026-06-01', arq)
+    await assert.rejects(obterCadastro(pregoes, { arquivoCache: arq, aviso: () => {}, baixar: async () => { throw erro(400) } }), /velho demais/)
+    gravarCacheCadastro(new Map(), '2026-11-12', arq)
+    await assert.rejects(obterCadastro(pregoes, { arquivoCache: arq, aviso: () => {}, baixar: async () => { throw erro(503) } }), /503/)
   })
 })

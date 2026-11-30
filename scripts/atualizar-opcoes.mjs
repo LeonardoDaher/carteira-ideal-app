@@ -32,12 +32,14 @@
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
+import zlib from 'node:zlib'
 import { execFileSync } from 'node:child_process'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { datasCandidatas } from './b3-boletim.mjs'
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 export const ARQUIVO_SAIDA = path.join(RAIZ, 'webapp-src', 'public', 'dados', 'opcoes.json')
+export const ARQUIVO_CACHE_CADASTRO = path.join(RAIZ, 'historico', 'cadastro-opcoes.json.gz')
 const ARQUIVOS_HISTORICO = ['acoes', 'etfs'].map((nome) => path.join(RAIZ, 'historico', `${nome}.json`))
 
 export const URL_COTAHIST = (data) => {
@@ -373,7 +375,7 @@ export function diasUteisAnteriores(data, quantidade) {
  * para o outro: só séries lançadas nos dias sem arquivo ficam de fora até ele sair. Erro de rede ou 5xx continua derrubando o job.
  * `pregoes` vem do mais recente para o mais antigo.
  */
-export async function baixarCadastroDisponivel(pregoes, baixar = baixarCadastro, aviso = console.warn, tentativas = 10) {
+export async function buscarCadastro(pregoes, baixar = baixarCadastro, aviso = console.warn, tentativas = 10) {
   const datas = pregoes.map((p) => p.data)
   if (datas.length > 0 && datas.length < tentativas) {
     datas.push(...diasUteisAnteriores(datas[datas.length - 1], tentativas - datas.length))
@@ -383,13 +385,68 @@ export async function baixarCadastroDisponivel(pregoes, baixar = baixarCadastro,
     try {
       const texto = await baixar(data)
       if (data !== datas[0]) aviso(`[aviso] cadastro de ${datas[0]} indisponível na B3; usando o de ${data} (séries novas desses dias entram quando o arquivo sair).`)
-      return texto
+      return { texto, data }
     } catch (erro) {
       if (!(erro.status >= 400 && erro.status < 500)) throw erro
       ultimoErro = erro
     }
   }
   throw ultimoErro ?? new Error('Nenhum pregão para buscar o cadastro.')
+}
+
+export async function baixarCadastroDisponivel(pregoes, baixar = baixarCadastro, aviso = console.warn, tentativas = 10) {
+  return (await buscarCadastro(pregoes, baixar, aviso, tentativas)).texto
+}
+
+const DIAS_RENOVAR_CACHE = 7
+const DIAS_MAXIMO_CACHE = 90
+const TENTATIVAS_SEM_CACHE = 45
+
+const diasEntre = (de, ate) => Math.round((Date.parse(`${ate}T12:00:00Z`) - Date.parse(`${de}T12:00:00Z`)) / 86400000)
+
+/** Guarda as séries do cadastro (formato compacto, gzip) para os dias em que a B3 não publicar o arquivo. */
+export function gravarCacheCadastro(series, dataCadastro, arquivo = ARQUIVO_CACHE_CADASTRO) {
+  const linhas = [...series.values()].map((x) => [x.codigo, x.ativo, x.tipo === 'call' ? 'C' : 'P', x.estilo === 'americana' ? 'A' : 'E', x.strike, x.vencimento, x.lote])
+  fs.mkdirSync(path.dirname(arquivo), { recursive: true })
+  fs.writeFileSync(arquivo, zlib.gzipSync(JSON.stringify({ dataCadastro, series: linhas })))
+}
+
+/** Lê o cadastro guardado. Devolve { dataCadastro, series: Map } ou null se não houver (ou estiver ilegível). */
+export function lerCacheCadastro(arquivo = ARQUIVO_CACHE_CADASTRO) {
+  try {
+    const { dataCadastro, series } = JSON.parse(zlib.gunzipSync(fs.readFileSync(arquivo)).toString('utf8'))
+    const mapa = new Map()
+    for (const [codigo, ativo, tipo, estilo, strike, vencimento, lote] of series) {
+      mapa.set(codigo, { codigo, ativo, tipo: tipo === 'C' ? 'call' : 'put', estilo: estilo === 'A' ? 'americana' : 'europeia', strike, vencimento, lote })
+    }
+    return { dataCadastro, series: mapa }
+  } catch {
+    return null
+  }
+}
+
+/**
+ * Séries do cadastro para a data de referência. Usa o arquivo mais novo que a B3 tiver; se ela não tiver nenhum nos últimos dias
+ * (o InstrumentsConsolidatedFile parou de sair em 13/11/2026: 400 para qualquer data), cai para a cópia guardada em
+ * `historico/cadastro-opcoes.json.gz`, com aviso. Sem cópia, procura até 45 dias úteis para trás e cria a cópia.
+ * Erro de rede ou 5xx continua derrubando o job. A cópia é renovada quando a B3 entrega um cadastro 7+ dias mais novo.
+ */
+export async function obterCadastro(pregoes, { baixar = baixarCadastro, aviso = console.warn, arquivoCache = ARQUIVO_CACHE_CADASTRO } = {}) {
+  const referencia = pregoes[0].data
+  const cache = lerCacheCadastro(arquivoCache)
+  try {
+    const { texto, data } = await buscarCadastro(pregoes, baixar, aviso, cache ? 10 : TENTATIVAS_SEM_CACHE)
+    const series = lerCadastro(texto, referencia)
+    if (!cache || diasEntre(cache.dataCadastro, data) >= DIAS_RENOVAR_CACHE) gravarCacheCadastro(series, data, arquivoCache)
+    return series
+  } catch (erro) {
+    if (!cache || !(erro.status >= 400 && erro.status < 500)) throw erro
+    const idade = diasEntre(cache.dataCadastro, referencia)
+    if (idade > DIAS_MAXIMO_CACHE) throw new Error(`${erro.message} O cadastro guardado é de ${cache.dataCadastro} (${idade} dias): velho demais para usar.`)
+    aviso(`[aviso] B3 sem cadastro novo; usando o guardado de ${cache.dataCadastro} (${idade} dias). Séries lançadas depois dele ficam de fora até a B3 voltar a publicar.`)
+    const limite = adicionarMeses(referencia, CONFIG.mesesDeVencimentos)
+    return new Map([...cache.series].filter(([, x]) => x.vencimento > referencia && x.vencimento <= limite))
+  }
 }
 
 export async function principal() {
@@ -415,7 +472,7 @@ export async function principal() {
       return
     }
 
-    const cadastro = lerCadastro(await baixarCadastroDisponivel(pregoes), pregoes[0].data)
+    const cadastro = await obterCadastro(pregoes)
     const snapshot = montarSnapshot(cadastro, pregoes)
     const tendencias = tendenciasDosHistoricos(
       ARQUIVOS_HISTORICO.map((arquivo) => {
