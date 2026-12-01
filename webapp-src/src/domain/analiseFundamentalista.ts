@@ -897,7 +897,11 @@ export function analisarFundamentos(entrada: EntradaFundamentalista): AnaliseFun
   const alertas: Alerta[] = []
   const lucrosAnuais = anuais.map((c) => c.lucroLiquido).filter((x): x is number => ok(x))
   const negativos = lucrosAnuais.filter((x) => x < 0).length
-  if (negativos >= 3 || (negativos >= 2 && ok(lucroAtual) && lucroAtual < 0)) alertas.push({ id: 'lucro-negativo', titulo: 'Lucro persistentemente negativo', detalhe: `Prejuízo em ${negativos} de ${lucrosAnuais.length} exercícios${ok(lucroAtual) && lucroAtual < 0 ? ' e nos últimos 12 meses' : ''}.`, gravidade: 'critico' })
+  const ultimoLucroAnual = lucrosAnuais.length ? lucrosAnuais[lucrosAnuais.length - 1] : null
+  // Já voltou ao lucro: último exercício e últimos 12 meses positivos. O histórico de prejuízos continua sendo avisado, mas não bloqueia.
+  const voltouAoLucro = ok(ultimoLucroAnual) && ultimoLucroAnual > 0 && ok(lucroAtual) && lucroAtual > 0
+  if (negativos >= 3 && voltouAoLucro) alertas.push({ id: 'lucro-negativo-recuperado', titulo: 'Histórico de prejuízos, já com lucro', detalhe: `Prejuízo em ${negativos} de ${lucrosAnuais.length} exercícios, mas o último exercício e os últimos 12 meses fecharam com lucro. Confirme se a recuperação se sustenta nos próximos trimestres.`, gravidade: 'atencao' })
+  else if (negativos >= 3 || (negativos >= 2 && ok(lucroAtual) && lucroAtual < 0)) alertas.push({ id: 'lucro-negativo', titulo: 'Lucro persistentemente negativo', detalhe: `Prejuízo em ${negativos} de ${lucrosAnuais.length} exercícios${ok(lucroAtual) && lucroAtual < 0 ? ' e nos últimos 12 meses' : ''}.`, gravidade: 'critico' })
   else if (ok(lucroAtual) && lucroAtual < 0) alertas.push({ id: 'lucro-negativo-ttm', titulo: 'Prejuízo nos últimos 12 meses', detalhe: 'O lucro dos últimos 12 meses é negativo.', gravidade: 'atencao' })
   const fcfs = anuais.map((c) => c.fcf).filter((x): x is number => ok(x))
   if (!e.financeira && fcfs.length >= 3 && fcfs.filter((x) => x < 0).length >= Math.ceil(fcfs.length * 0.6) && (!ok(fcfAtual) || fcfAtual < 0)) {

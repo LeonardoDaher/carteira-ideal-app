@@ -252,6 +252,16 @@ describe('analisarFundamentos', () => {
     expect(a.recomendacao.categoria).toBe('evitar-novos')
   })
 
+  it('3 prejuízos em 5 exercícios, mas já com lucro no último exercício e nos 12 meses: só atenção, sem alerta crítico', () => {
+    const e = empresa({
+      ajuste: (i: number) => ({ lucroLiquido: i === 4 ? 200_000 : -50_000, lucroControladores: i === 4 ? 200_000 : -50_000 }),
+      ttm: { lucroLiquido: 290_000, lucroControladores: 290_000 },
+    })
+    const a = analisar(e, 5)
+    expect(a.alertas.find((x) => x.id === 'lucro-negativo')).toBeUndefined()
+    expect(a.alertas.find((x) => x.id === 'lucro-negativo-recuperado')?.gravidade).toBe('atencao')
+  })
+
   it('endividamento alto dispara alerta crítico; setor de energia tem régua mais folgada', () => {
     const alavancada = (setor: string) => empresa({ setor, ajuste: () => ({ divida: 1_500_000 }), ttm: { divida: 1_500_000, ebitda: 360_000, ebit: 300_000 } })
     const industria = analisar(alavancada('Indústria'))
