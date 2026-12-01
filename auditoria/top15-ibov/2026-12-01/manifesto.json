@@ -1,0 +1,62 @@
+{
+  "esquema": "top15-mercado/1",
+  "classe": "ibov",
+  "versaoMetodologia": "1.1.1",
+  "geradoEm": "2026-12-01T18:05:31.888Z",
+  "dataExecucao": "2026-12-01",
+  "ultimoPregao": "2026-12-01",
+  "ambiente": {
+    "node": "v22.23.5",
+    "plataforma": "linux",
+    "commit": "78f91a9e881ce5e9e46677c23001ff462e2fdafd",
+    "execucao": "46710647914"
+  },
+  "codigo": {
+    "calculoSha256": "a293113e3eefb7a54debc233465ee7baac9ed1d8bd54eac421204d754bffda26",
+    "extracaoSha256": "00e600c8530b58924fdd245f28e5fae6f7fb116cc5cb11d95412c9d829aed208"
+  },
+  "hashes": {
+    "config": "513fd602125efb5dcedb18e980d459f7c9ad71bb098ca01921925afa953246c1",
+    "insumos": "b880371475d03edb9873eb82ba6967c7957e81e9f95238ed6365a356079e6e8e",
+    "resultado": "a6215576d2a40141c2b40c587c654fc6dc8a04032e2756bb09a8229931a86db6",
+    "memoria": "fd93914cb5e022e4121ce39596cea11d04d8ce2e2e10d0ebe94cf02100092166",
+    "arquivos": {
+      "insumos.json.gz": "baebf3095eb75b1c8e13c81249c8941b23849f296f98ee904629447bdda5b91e",
+      "config.json": "ebbb2a66eba7d31c0e61937825770caa188bbbb5322b388a2acb9ebe67ba52f3",
+      "resultado.json": "114a8839283b2236d989b291cfbce75e2ad4435e032b38b266f0b47b68cf2140",
+      "memoria-de-calculo.json.gz": "f9028433904a0d3754cd228617cc2c16855e2db744eb44f7ea92c3a658f0e430",
+      "ranking.csv": "07db663583ababf4ac5c0fcb7f6a625f40ca2b7fd3732b04f88504a8f40a686d"
+    }
+  },
+  "fontes": [
+    {
+      "papel": "Carteira teórica do Ibovespa (B3, indexProxy/GetPortfolioDay)",
+      "url": "https://sistemaswebb3-listados.b3.com.br/indexProxy/indexCall/GetPortfolioDay/eyJsYW5ndWFnZSI6InB0LWJyIiwicGFnZU51bWJlciI6MSwicGFnZVNpemUiOjIwMCwiaW5kZXgiOiJJQk9WIiwic2VnbWVudCI6IjEifQ==",
+      "sha256": "7bf939a95ad2bed8682d8d78e14676e984a6e224eb7f675623926bb7d8a93465",
+      "bytes": 10199,
+      "baixadoEm": "2026-12-01T18:05:31.882Z",
+      "dataDaCarteira": "2026-12-01"
+    },
+    {
+      "papel": "Histórico diário (B3, Boletim de Preços BVBG.086): cotação e volume (informativos)",
+      "url": "historico/acoes.json (neste repositório)",
+      "arquivo": "acoes.json",
+      "bytes": 1534858,
+      "sha256": "ed9b0a9a542391423b7e77e4c0eee59dedae0e9e8e19482bf0567a4cefcbe41c",
+      "ultimoPregao": "2026-11-30"
+    },
+    {
+      "papel": "Nome e setor das ações (job de ações)",
+      "url": "webapp-src/src/data/acoes.json (neste repositório)",
+      "arquivo": "acoes.json",
+      "bytes": 114755,
+      "sha256": "e12447bf8ec74aa53d24378c7367c31c37b47fe589b0f9011b7c25f1bed6c7b6"
+    }
+  ],
+  "contagens": {
+    "universo": 76,
+    "elegiveis": 76,
+    "exclusoes": 0
+  },
+  "publicadoNoApp": true
+}

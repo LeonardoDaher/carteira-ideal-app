@@ -1,0 +1,57 @@
+{
+  "esquema": "top15-mercado/1",
+  "classe": "fiis",
+  "versaoMetodologia": "1.1.0",
+  "geradoEm": "2026-12-01T18:05:30.286Z",
+  "dataExecucao": "2026-12-01",
+  "ultimoPregao": "2026-11-30",
+  "ambiente": {
+    "node": "v22.23.5",
+    "plataforma": "linux",
+    "commit": "78f91a9e881ce5e9e46677c23001ff462e2fdafd",
+    "execucao": "46710647914"
+  },
+  "codigo": {
+    "calculoSha256": "a293113e3eefb7a54debc233465ee7baac9ed1d8bd54eac421204d754bffda26",
+    "extracaoSha256": "00e600c8530b58924fdd245f28e5fae6f7fb116cc5cb11d95412c9d829aed208"
+  },
+  "hashes": {
+    "config": "ac0e965470e90c123cf33228ce5cb32a23057c8f750d9160f0bb42b41c3cfe03",
+    "insumos": "8be42321b383a6e9de29e02d6ee1f3ccf9887cc3a503bef5d3f7d02ac678f4b0",
+    "resultado": "3d45f36129ce7412c526d9eb3a84b60c5816a91d9ac1bcb4d56319ee8aedf730",
+    "memoria": "514dffa0bf98e82ed294d5b43ab2e345f9e42d4ee3c5586ce33b1377aebf4b0d",
+    "arquivos": {
+      "insumos.json.gz": "07ca2faf7eb66563b0901bd397ae0aa6437b0e490d55f5fe476ca027f897976b",
+      "config.json": "e70bfc2c2312aa337537ee80855c24b1a2ad4f02a2341745a258ef5778d6996f",
+      "resultado.json": "1f0352f4e23ac15bedf33b51bbc48d6936c4580c4044dd5bc8885274460c846f",
+      "memoria-de-calculo.json.gz": "189e75668ac571b52f766a806cfc12f679be443ef469f2e8e46ad12c4b051aab",
+      "ranking-geral.csv": "ce60bc103eb542369a8c79102d4161f752a077806abf0185839726ac79d7e180",
+      "ranking-por-categoria.csv": "5c5094ebf54c7bb6210f3e5a9ee9d0946ecf72694fd48fc067c63d4b2cdc8394",
+      "exclusoes.csv": "a4e705ddb7e2654891afe3986060e7dfdb5de38325e0959c6667608d65af22b9"
+    }
+  },
+  "fontes": [
+    {
+      "papel": "Histórico diário (B3, Boletim de Preços BVBG.086)",
+      "url": "historico/fiis.json (neste repositório)",
+      "arquivo": "fiis.json",
+      "bytes": 426800,
+      "sha256": "1cf79977313c5beff31a2050789a1b981049eee2dc8868faca467b98b1b21b21",
+      "pregoes": 80,
+      "ultimoPregao": "2026-11-30"
+    },
+    {
+      "papel": "Nome e segmento dos FIIs (job de FIIs)",
+      "url": "webapp-src/src/data/rendimentosFii.json (neste repositório)",
+      "arquivo": "rendimentosFii.json",
+      "bytes": 77162,
+      "sha256": "1d5e8c7b368038d2e724701ba3af21f5c4a3ff62ce3c1163b2bcf72140078a07"
+    }
+  ],
+  "contagens": {
+    "universo": 210,
+    "elegiveis": 83,
+    "exclusoes": 127
+  },
+  "publicadoNoApp": true
+}

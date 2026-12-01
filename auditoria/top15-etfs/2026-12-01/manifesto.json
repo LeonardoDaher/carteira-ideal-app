@@ -1,0 +1,50 @@
+{
+  "esquema": "top15-mercado/1",
+  "classe": "etfs",
+  "versaoMetodologia": "1.1.0",
+  "geradoEm": "2026-12-01T18:05:29.680Z",
+  "dataExecucao": "2026-12-01",
+  "ultimoPregao": "2026-11-30",
+  "ambiente": {
+    "node": "v22.23.5",
+    "plataforma": "linux",
+    "commit": "78f91a9e881ce5e9e46677c23001ff462e2fdafd",
+    "execucao": "46710647914"
+  },
+  "codigo": {
+    "calculoSha256": "a293113e3eefb7a54debc233465ee7baac9ed1d8bd54eac421204d754bffda26",
+    "extracaoSha256": "00e600c8530b58924fdd245f28e5fae6f7fb116cc5cb11d95412c9d829aed208"
+  },
+  "hashes": {
+    "config": "98044bf1f49cd6fcf5e6bcfeef3e4ed62efc9c988f74fe7d828edf80a7d4e652",
+    "insumos": "693fb2d5ab3db7e754799ebad990e333793bcd5c8d9e61c0be47aa12edce57b9",
+    "resultado": "f7ecd00ae8b36e35a9391026970de159666465e1bf9608c03fd0768d7a1f1b40",
+    "memoria": "6f1d6649c7e1b20664dab014993dc183724267b4834e8ba81e682403017ae012",
+    "arquivos": {
+      "insumos.json.gz": "98258758e13b9da22b14bf29d026cda8834bc0576fdeb27f133d9ba1f2f4b3a5",
+      "config.json": "5356867bd67e50beaea48be5fc2cd3f11a49fe50ed0d9bf54286216e41d1887e",
+      "resultado.json": "ba057d0616e7625ca04986b83f1a2b01b4b66df157059c611db676d742bf0f8f",
+      "memoria-de-calculo.json.gz": "31b2118baacb7b0a47ddacfdc7a6fabba7d7fbb1c26cb87b0e440e537af20ed2",
+      "ranking-geral.csv": "93d85ccda3ae075db5ba847a910b5c6cf68babf15cd7e2d787660d236e1c5ee1",
+      "ranking-por-categoria.csv": "327a3f70ea5fd96a42f4153084fe6df2e78f53fa32378aaace9583ab29952f27",
+      "exclusoes.csv": "06ecdf45e420f30e7c0421380b2576b038af534f0aaa5c33951382c08048e6bd"
+    }
+  },
+  "fontes": [
+    {
+      "papel": "Histórico diário (B3, Boletim de Preços BVBG.086)",
+      "url": "historico/etfs.json (neste repositório)",
+      "arquivo": "etfs.json",
+      "bytes": 1698844,
+      "sha256": "8f8c2dab9a9015caa66166d6c898b2ebadf3403dd6c75c833b9728d11637d336",
+      "pregoes": 260,
+      "ultimoPregao": "2026-11-30"
+    }
+  ],
+  "contagens": {
+    "universo": 266,
+    "elegiveis": 95,
+    "exclusoes": 171
+  },
+  "publicadoNoApp": true
+}

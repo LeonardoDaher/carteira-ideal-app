@@ -1,0 +1,3722 @@
+{
+  "classe": "acoes",
+  "dataExecucao": "2026-12-01",
+  "ultimoPregao": "2026-11-30",
+  "universo": 399,
+  "elegiveis": 197,
+  "geral": [
+    {
+      "ticker": "PETR4",
+      "nome": "Petrobras",
+      "categoria": "Petróleo e gás",
+      "volumeMediano": 2292525769,
+      "volumeMedio": 2395208165,
+      "diasNegociados": 21,
+      "cotacao": 41.83,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": -2,
+      "posicaoGeral": 1
+    },
+    {
+      "ticker": "VALE3",
+      "nome": "Vale",
+      "categoria": "Mineração",
+      "volumeMediano": 1387201667,
+      "volumeMedio": 1470480499,
+      "diasNegociados": 21,
+      "cotacao": 57.6,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": -27.2,
+      "posicaoGeral": 2
+    },
+    {
+      "ticker": "ITUB4",
+      "nome": "Itaú Unibanco",
+      "categoria": "Bancos",
+      "volumeMediano": 1160946588,
+      "volumeMedio": 1216381482,
+      "diasNegociados": 21,
+      "cotacao": 43.82,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": 12.1,
+      "posicaoGeral": 3
+    },
+    {
+      "ticker": "BPAC11",
+      "nome": "BTG Pactual",
+      "categoria": "Bancos",
+      "volumeMediano": 996953521,
+      "volumeMedio": 1029278367,
+      "diasNegociados": 21,
+      "cotacao": 61.15,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": 13.8,
+      "posicaoGeral": 4
+    },
+    {
+      "ticker": "BBAS3",
+      "nome": "Banco do Brasil",
+      "categoria": "Bancos",
+      "volumeMediano": 860123130,
+      "volumeMedio": 936038811,
+      "diasNegociados": 21,
+      "cotacao": 16.68,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": -16.5,
+      "posicaoGeral": 5
+    },
+    {
+      "ticker": "BBDC4",
+      "nome": "Bradesco",
+      "categoria": "Bancos",
+      "volumeMediano": 836679338,
+      "volumeMedio": 964255395,
+      "diasNegociados": 21,
+      "cotacao": 16.05,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": -5.2,
+      "posicaoGeral": 6
+    },
+    {
+      "ticker": "AXIA3",
+      "nome": "Axia Energia (ex-Eletrobras)",
+      "categoria": "Energia elétrica: geração",
+      "volumeMediano": 721380767,
+      "volumeMedio": 746390231,
+      "diasNegociados": 21,
+      "cotacao": 50.97,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": -3.1,
+      "posicaoGeral": 7
+    },
+    {
+      "ticker": "EMBJ3",
+      "nome": "Embraer",
+      "categoria": "Máquinas, equipamentos e aeroespacial",
+      "volumeMediano": 702483900,
+      "volumeMedio": 797741462,
+      "diasNegociados": 21,
+      "cotacao": 107.02,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": null,
+      "posicaoGeral": 8
+    },
+    {
+      "ticker": "PETR3",
+      "nome": "Petrobras ON",
+      "categoria": "Petróleo e gás",
+      "volumeMediano": 654768883,
+      "volumeMedio": 754605046,
+      "diasNegociados": 21,
+      "cotacao": 46.98,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": null,
+      "posicaoGeral": 9
+    },
+    {
+      "ticker": "B3SA3",
+      "nome": "B3",
+      "categoria": "Bolsa, holdings e serviços financeiros",
+      "volumeMediano": 643315679,
+      "volumeMedio": 804232698,
+      "diasNegociados": 21,
+      "cotacao": 17.25,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": 9.7,
+      "posicaoGeral": 10
+    },
+    {
+      "ticker": "SBSP3",
+      "nome": "Sabesp",
+      "categoria": "Saneamento e resíduos",
+      "volumeMediano": 642568195,
+      "volumeMedio": 724206037,
+      "diasNegociados": 21,
+      "cotacao": 30.18,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": 20.3,
+      "posicaoGeral": 11
+    },
+    {
+      "ticker": "PRIO3",
+      "nome": "PRIO",
+      "categoria": "Petróleo e gás",
+      "volumeMediano": 609725350,
+      "volumeMedio": 641253271,
+      "diasNegociados": 21,
+      "cotacao": 63.05,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": 3.2,
+      "posicaoGeral": 12
+    },
+    {
+      "ticker": "WEGE3",
+      "nome": "WEG",
+      "categoria": "Máquinas, equipamentos e aeroespacial",
+      "volumeMediano": 572044404,
+      "volumeMedio": 610468929,
+      "diasNegociados": 21,
+      "cotacao": 50.43,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": 0.4,
+      "posicaoGeral": 13
+    },
+    {
+      "ticker": "EQTL3",
+      "nome": "Equatorial",
+      "categoria": "Energia elétrica: distribuição",
+      "volumeMediano": 547019568,
+      "volumeMedio": 573762833,
+      "diasNegociados": 21,
+      "cotacao": 38.85,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": 5.8,
+      "posicaoGeral": 14
+    },
+    {
+      "ticker": "ABEV3",
+      "nome": "Ambev",
+      "categoria": "Alimentos e bebidas",
+      "volumeMediano": 526131884,
+      "volumeMedio": 581272710,
+      "diasNegociados": 21,
+      "cotacao": 16.02,
+      "dataCotacao": "2026-11-30",
+      "variacao3m": 6,
+      "posicaoGeral": 15
+    }
+  ],
+  "porCategoria": {
+    "Petróleo e gás": [
+      {
+        "ticker": "PETR4",
+        "nome": "Petrobras",
+        "categoria": "Petróleo e gás",
+        "volumeMediano": 2292525769,
+        "volumeMedio": 2395208165,
+        "diasNegociados": 21,
+        "cotacao": 41.83,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -2,
+        "posicaoGeral": 1,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "PETR3",
+        "nome": "Petrobras ON",
+        "categoria": "Petróleo e gás",
+        "volumeMediano": 654768883,
+        "volumeMedio": 754605046,
+        "diasNegociados": 21,
+        "cotacao": 46.98,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 9,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "PRIO3",
+        "nome": "PRIO",
+        "categoria": "Petróleo e gás",
+        "volumeMediano": 609725350,
+        "volumeMedio": 641253271,
+        "diasNegociados": 21,
+        "cotacao": 63.05,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 3.2,
+        "posicaoGeral": 12,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "CSAN3",
+        "nome": "Cosan",
+        "categoria": "Petróleo e gás",
+        "volumeMediano": 129074414,
+        "volumeMedio": 140164766,
+        "diasNegociados": 21,
+        "cotacao": 3.95,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 6.5,
+        "posicaoGeral": 44,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "BRAV3",
+        "nome": "Brava Energia",
+        "categoria": "Petróleo e gás",
+        "volumeMediano": 68194629,
+        "volumeMedio": 68312799,
+        "diasNegociados": 21,
+        "cotacao": 13.1,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -25.1,
+        "posicaoGeral": 74,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Distribuição de combustíveis e etanol": [
+      {
+        "ticker": "VBBR3",
+        "nome": "Vibra Energia",
+        "categoria": "Distribuição de combustíveis e etanol",
+        "volumeMediano": 386531370,
+        "volumeMedio": 388716203,
+        "diasNegociados": 21,
+        "cotacao": 34.31,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 2.9,
+        "posicaoGeral": 19,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "UGPA3",
+        "nome": "Ultrapar",
+        "categoria": "Distribuição de combustíveis e etanol",
+        "volumeMediano": 306358651,
+        "volumeMedio": 375072092,
+        "diasNegociados": 21,
+        "cotacao": 32.68,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -1.5,
+        "posicaoGeral": 24,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "PASS3",
+        "nome": "Compass Gás e Energia",
+        "categoria": "Distribuição de combustíveis e etanol",
+        "volumeMediano": 51899398,
+        "volumeMedio": 57970806,
+        "diasNegociados": 21,
+        "cotacao": 24.53,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 82,
+        "posicaoNaCategoria": 3
+      }
+    ],
+    "Mineração": [
+      {
+        "ticker": "VALE3",
+        "nome": "Vale",
+        "categoria": "Mineração",
+        "volumeMediano": 1387201667,
+        "volumeMedio": 1470480499,
+        "diasNegociados": 21,
+        "cotacao": 57.6,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -27.2,
+        "posicaoGeral": 2,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "BRAP4",
+        "nome": "Bradespar",
+        "categoria": "Mineração",
+        "volumeMediano": 76771483,
+        "volumeMedio": 100951966,
+        "diasNegociados": 21,
+        "cotacao": 16.66,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -25.5,
+        "posicaoGeral": 65,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "CBAV3",
+        "nome": "CBA (Companhia Brasileira de Alumínio)",
+        "categoria": "Mineração",
+        "volumeMediano": 40934875,
+        "volumeMedio": 42707883,
+        "diasNegociados": 21,
+        "cotacao": 11.4,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 1.7,
+        "posicaoGeral": 89,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "CMIN3",
+        "nome": "CSN Mineração",
+        "categoria": "Mineração",
+        "volumeMediano": 37274119,
+        "volumeMedio": 39303847,
+        "diasNegociados": 21,
+        "cotacao": 5.29,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -12,
+        "posicaoGeral": 90,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "BRAP3",
+        "nome": "Bradespar ON",
+        "categoria": "Mineração",
+        "volumeMediano": 1273381,
+        "volumeMedio": 1594329,
+        "diasNegociados": 21,
+        "cotacao": 15.49,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 192,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Siderurgia e metalurgia": [
+      {
+        "ticker": "GGBR4",
+        "nome": "Gerdau",
+        "categoria": "Siderurgia e metalurgia",
+        "volumeMediano": 331734129,
+        "volumeMedio": 336638559,
+        "diasNegociados": 21,
+        "cotacao": 26.29,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 9.7,
+        "posicaoGeral": 23,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "GOAU4",
+        "nome": "Metalúrgica Gerdau",
+        "categoria": "Siderurgia e metalurgia",
+        "volumeMediano": 160200883,
+        "volumeMedio": 154709931,
+        "diasNegociados": 21,
+        "cotacao": 11.97,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 14.5,
+        "posicaoGeral": 41,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "CSNA3",
+        "nome": "CSN",
+        "categoria": "Siderurgia e metalurgia",
+        "volumeMediano": 96058743,
+        "volumeMedio": 102072695,
+        "diasNegociados": 21,
+        "cotacao": 4.01,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -25.3,
+        "posicaoGeral": 55,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "USIM5",
+        "nome": "Usiminas",
+        "categoria": "Siderurgia e metalurgia",
+        "volumeMediano": 85473877,
+        "volumeMedio": 89632807,
+        "diasNegociados": 21,
+        "cotacao": 5.21,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -27.3,
+        "posicaoGeral": 63,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "FESA4",
+        "nome": "Ferbasa",
+        "categoria": "Siderurgia e metalurgia",
+        "volumeMediano": 5021690,
+        "volumeMedio": 5767490,
+        "diasNegociados": 21,
+        "cotacao": 5.13,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -2.7,
+        "posicaoGeral": 154,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Papel, celulose e madeira": [
+      {
+        "ticker": "SUZB3",
+        "nome": "Suzano",
+        "categoria": "Papel, celulose e madeira",
+        "volumeMediano": 508463633,
+        "volumeMedio": 529746803,
+        "diasNegociados": 21,
+        "cotacao": 53.06,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 14.4,
+        "posicaoGeral": 17,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "KLBN11",
+        "nome": "Klabin",
+        "categoria": "Papel, celulose e madeira",
+        "volumeMediano": 115110291,
+        "volumeMedio": 112623670,
+        "diasNegociados": 21,
+        "cotacao": 16.76,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -10.8,
+        "posicaoGeral": 48,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "RANI3",
+        "nome": "Irani",
+        "categoria": "Papel, celulose e madeira",
+        "volumeMediano": 7385812,
+        "volumeMedio": 10185150,
+        "diasNegociados": 21,
+        "cotacao": 8.11,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 4.8,
+        "posicaoGeral": 143,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "KLBN3",
+        "nome": "Klabin ON",
+        "categoria": "Papel, celulose e madeira",
+        "volumeMediano": 2430995,
+        "volumeMedio": 2786800,
+        "diasNegociados": 21,
+        "cotacao": 3.48,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 176,
+        "posicaoNaCategoria": 4
+      }
+    ],
+    "Química e petroquímica": [
+      {
+        "ticker": "BRKM5",
+        "nome": "Braskem",
+        "categoria": "Química e petroquímica",
+        "volumeMediano": 21702810,
+        "volumeMedio": 21419921,
+        "diasNegociados": 21,
+        "cotacao": 1.98,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -53.1,
+        "posicaoGeral": 101,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "UNIP6",
+        "nome": "Unipar",
+        "categoria": "Química e petroquímica",
+        "volumeMediano": 13170381,
+        "volumeMedio": 14753283,
+        "diasNegociados": 21,
+        "cotacao": 51.5,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -6.7,
+        "posicaoGeral": 121,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "VITT3",
+        "nome": "Vittia",
+        "categoria": "Química e petroquímica",
+        "volumeMediano": 1479028,
+        "volumeMedio": 1603628,
+        "diasNegociados": 21,
+        "cotacao": 2.86,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -7.7,
+        "posicaoGeral": 187,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "DEXP3",
+        "nome": "Dexxos",
+        "categoria": "Química e petroquímica",
+        "volumeMediano": 1286824,
+        "volumeMedio": 1453098,
+        "diasNegociados": 21,
+        "cotacao": 7.43,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 191,
+        "posicaoNaCategoria": 4
+      }
+    ],
+    "Máquinas, equipamentos e aeroespacial": [
+      {
+        "ticker": "EMBJ3",
+        "nome": "Embraer",
+        "categoria": "Máquinas, equipamentos e aeroespacial",
+        "volumeMediano": 702483900,
+        "volumeMedio": 797741462,
+        "diasNegociados": 21,
+        "cotacao": 107.02,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 8,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "WEGE3",
+        "nome": "WEG",
+        "categoria": "Máquinas, equipamentos e aeroespacial",
+        "volumeMediano": 572044404,
+        "volumeMedio": 610468929,
+        "diasNegociados": 21,
+        "cotacao": 50.43,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 0.4,
+        "posicaoGeral": 13,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "TUPY3",
+        "nome": "Tupy",
+        "categoria": "Máquinas, equipamentos e aeroespacial",
+        "volumeMediano": 28828602,
+        "volumeMedio": 30312184,
+        "diasNegociados": 21,
+        "cotacao": 22.26,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 44.4,
+        "posicaoGeral": 95,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "MYPK3",
+        "nome": "Iochpe-Maxion",
+        "categoria": "Máquinas, equipamentos e aeroespacial",
+        "volumeMediano": 13467055,
+        "volumeMedio": 13445285,
+        "diasNegociados": 21,
+        "cotacao": 10.97,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 20.7,
+        "posicaoGeral": 119,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "KEPL3",
+        "nome": "Kepler Weber",
+        "categoria": "Máquinas, equipamentos e aeroespacial",
+        "volumeMediano": 10478852,
+        "volumeMedio": 13876527,
+        "diasNegociados": 21,
+        "cotacao": 7.64,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 16.3,
+        "posicaoGeral": 130,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Autopeças e veículos": [
+      {
+        "ticker": "POMO4",
+        "nome": "Marcopolo",
+        "categoria": "Autopeças e veículos",
+        "volumeMediano": 95737314,
+        "volumeMedio": 98575996,
+        "diasNegociados": 21,
+        "cotacao": 3.74,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -16.9,
+        "posicaoGeral": 56,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "LEVE3",
+        "nome": "Mahle Metal Leve",
+        "categoria": "Autopeças e veículos",
+        "volumeMediano": 16789036,
+        "volumeMedio": 27776738,
+        "diasNegociados": 21,
+        "cotacao": 33,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 1.6,
+        "posicaoGeral": 112,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "RAPT4",
+        "nome": "Randon",
+        "categoria": "Autopeças e veículos",
+        "volumeMediano": 11379403,
+        "volumeMedio": 14775682,
+        "diasNegociados": 21,
+        "cotacao": 4.54,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -5.8,
+        "posicaoGeral": 125,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "POMO3",
+        "nome": "Marcopolo ON",
+        "categoria": "Autopeças e veículos",
+        "volumeMediano": 7252592,
+        "volumeMedio": 8468620,
+        "diasNegociados": 21,
+        "cotacao": 3.53,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 144,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "FRAS3",
+        "nome": "Fras-le",
+        "categoria": "Autopeças e veículos",
+        "volumeMediano": 7197587,
+        "volumeMedio": 9021780,
+        "diasNegociados": 21,
+        "cotacao": 19.96,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -13.4,
+        "posicaoGeral": 145,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Transporte e infraestrutura": [
+      {
+        "ticker": "MOTV3",
+        "nome": "Motiva (ex-CCR)",
+        "categoria": "Transporte e infraestrutura",
+        "volumeMediano": 242258739,
+        "volumeMedio": 265005006,
+        "diasNegociados": 21,
+        "cotacao": 17.74,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 17.6,
+        "posicaoGeral": 30,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "RAIL3",
+        "nome": "Rumo",
+        "categoria": "Transporte e infraestrutura",
+        "volumeMediano": 216469010,
+        "volumeMedio": 249073076,
+        "diasNegociados": 21,
+        "cotacao": 17.97,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 21.3,
+        "posicaoGeral": 34,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "ECOR3",
+        "nome": "Ecorodovias",
+        "categoria": "Transporte e infraestrutura",
+        "volumeMediano": 76145185,
+        "volumeMedio": 83297596,
+        "diasNegociados": 21,
+        "cotacao": 8.24,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 18.4,
+        "posicaoGeral": 68,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "TGMA3",
+        "nome": "Tegma",
+        "categoria": "Transporte e infraestrutura",
+        "volumeMediano": 11255628,
+        "volumeMedio": 14598052,
+        "diasNegociados": 21,
+        "cotacao": 34.17,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -2.9,
+        "posicaoGeral": 127,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "JSLG3",
+        "nome": "JSL",
+        "categoria": "Transporte e infraestrutura",
+        "volumeMediano": 6913554,
+        "volumeMedio": 7655809,
+        "diasNegociados": 21,
+        "cotacao": 7.24,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 147,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Locação de veículos e frotas": [
+      {
+        "ticker": "RENT3",
+        "nome": "Localiza",
+        "categoria": "Locação de veículos e frotas",
+        "volumeMediano": 405439592,
+        "volumeMedio": 453103364,
+        "diasNegociados": 21,
+        "cotacao": 34.87,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -0.5,
+        "posicaoGeral": 18,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "MOVI3",
+        "nome": "Movida",
+        "categoria": "Locação de veículos e frotas",
+        "volumeMediano": 72982491,
+        "volumeMedio": 95017097,
+        "diasNegociados": 21,
+        "cotacao": 8.06,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 11.8,
+        "posicaoGeral": 70,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "VAMO3",
+        "nome": "Vamos",
+        "categoria": "Locação de veículos e frotas",
+        "volumeMediano": 57256700,
+        "volumeMedio": 73193147,
+        "diasNegociados": 21,
+        "cotacao": 3.42,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 12.9,
+        "posicaoGeral": 78,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "SIMH3",
+        "nome": "Simpar",
+        "categoria": "Locação de veículos e frotas",
+        "volumeMediano": 29134319,
+        "volumeMedio": 40042660,
+        "diasNegociados": 21,
+        "cotacao": 8.12,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 24.3,
+        "posicaoGeral": 94,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "ARML3",
+        "nome": "Armac",
+        "categoria": "Locação de veículos e frotas",
+        "volumeMediano": 4281183,
+        "volumeMedio": 6025984,
+        "diasNegociados": 21,
+        "cotacao": 5.11,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 38.9,
+        "posicaoGeral": 159,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Serviços e locação de equipamentos": [
+      {
+        "ticker": "GGPS3",
+        "nome": "GPS",
+        "categoria": "Serviços e locação de equipamentos",
+        "volumeMediano": 50915182,
+        "volumeMedio": 61663372,
+        "diasNegociados": 21,
+        "cotacao": 12.27,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 83,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "MILS3",
+        "nome": "Mills",
+        "categoria": "Serviços e locação de equipamentos",
+        "volumeMediano": 13067643,
+        "volumeMedio": 23215435,
+        "diasNegociados": 21,
+        "cotacao": 16.46,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 4.8,
+        "posicaoGeral": 122,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "PRNR3",
+        "nome": "Priner",
+        "categoria": "Serviços e locação de equipamentos",
+        "volumeMediano": 9640145,
+        "volumeMedio": 10976078,
+        "diasNegociados": 21,
+        "cotacao": 13.26,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -24.4,
+        "posicaoGeral": 134,
+        "posicaoNaCategoria": 3
+      }
+    ],
+    "Energia elétrica: geração": [
+      {
+        "ticker": "AXIA3",
+        "nome": "Axia Energia (ex-Eletrobras)",
+        "categoria": "Energia elétrica: geração",
+        "volumeMediano": 721380767,
+        "volumeMedio": 746390231,
+        "diasNegociados": 21,
+        "cotacao": 50.97,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -3.1,
+        "posicaoGeral": 7,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "ENEV3",
+        "nome": "Eneva",
+        "categoria": "Energia elétrica: geração",
+        "volumeMediano": 343378194,
+        "volumeMedio": 358319034,
+        "diasNegociados": 21,
+        "cotacao": 29.92,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 14.4,
+        "posicaoGeral": 21,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "EGIE3",
+        "nome": "Engie Brasil",
+        "categoria": "Energia elétrica: geração",
+        "volumeMediano": 70899440,
+        "volumeMedio": 71502500,
+        "diasNegociados": 21,
+        "cotacao": 27.05,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -6.2,
+        "posicaoGeral": 72,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "AURE3",
+        "nome": "Auren Energia",
+        "categoria": "Energia elétrica: geração",
+        "volumeMediano": 50238674,
+        "volumeMedio": 54583168,
+        "diasNegociados": 21,
+        "cotacao": 13.28,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 22.3,
+        "posicaoGeral": 84,
+        "posicaoNaCategoria": 4
+      }
+    ],
+    "Energia elétrica: transmissão": [
+      {
+        "ticker": "CMIG4",
+        "nome": "Cemig",
+        "categoria": "Energia elétrica: transmissão",
+        "volumeMediano": 150493563,
+        "volumeMedio": 167311644,
+        "diasNegociados": 21,
+        "cotacao": 11.47,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 10.3,
+        "posicaoGeral": 43,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "ISAE4",
+        "nome": "ISA Energia",
+        "categoria": "Energia elétrica: transmissão",
+        "volumeMediano": 86186161,
+        "volumeMedio": 218256691,
+        "diasNegociados": 21,
+        "cotacao": 27.21,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 2.1,
+        "posicaoGeral": 62,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "TAEE11",
+        "nome": "Taesa",
+        "categoria": "Energia elétrica: transmissão",
+        "volumeMediano": 76541169,
+        "volumeMedio": 96559795,
+        "diasNegociados": 21,
+        "cotacao": 41.53,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 7.3,
+        "posicaoGeral": 67,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "ALUP11",
+        "nome": "Alupar",
+        "categoria": "Energia elétrica: transmissão",
+        "volumeMediano": 43917493,
+        "volumeMedio": 45073232,
+        "diasNegociados": 21,
+        "cotacao": 34.89,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 7.3,
+        "posicaoGeral": 88,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "CMIG3",
+        "nome": "Cemig ON",
+        "categoria": "Energia elétrica: transmissão",
+        "volumeMediano": 1929529,
+        "volumeMedio": 2429173,
+        "diasNegociados": 21,
+        "cotacao": 17.92,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 181,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Energia elétrica: distribuição": [
+      {
+        "ticker": "EQTL3",
+        "nome": "Equatorial",
+        "categoria": "Energia elétrica: distribuição",
+        "volumeMediano": 547019568,
+        "volumeMedio": 573762833,
+        "diasNegociados": 21,
+        "cotacao": 38.85,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 5.8,
+        "posicaoGeral": 14,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "CPLE3",
+        "nome": "Copel",
+        "categoria": "Energia elétrica: distribuição",
+        "volumeMediano": 339142535,
+        "volumeMedio": 377441918,
+        "diasNegociados": 21,
+        "cotacao": 16.52,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 13.4,
+        "posicaoGeral": 22,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "ENGI11",
+        "nome": "Energisa",
+        "categoria": "Energia elétrica: distribuição",
+        "volumeMediano": 244106111,
+        "volumeMedio": 248592628,
+        "diasNegociados": 21,
+        "cotacao": 56,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 17.9,
+        "posicaoGeral": 29,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "CPFE3",
+        "nome": "CPFL Energia",
+        "categoria": "Energia elétrica: distribuição",
+        "volumeMediano": 67717976,
+        "volumeMedio": 88326643,
+        "diasNegociados": 21,
+        "cotacao": 44.55,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 1.1,
+        "posicaoGeral": 77,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "LIGT3",
+        "nome": "Light",
+        "categoria": "Energia elétrica: distribuição",
+        "volumeMediano": 9781521,
+        "volumeMedio": 13792422,
+        "diasNegociados": 21,
+        "cotacao": 2.63,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -24.2,
+        "posicaoGeral": 133,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Saneamento e resíduos": [
+      {
+        "ticker": "SBSP3",
+        "nome": "Sabesp",
+        "categoria": "Saneamento e resíduos",
+        "volumeMediano": 642568195,
+        "volumeMedio": 724206037,
+        "diasNegociados": 21,
+        "cotacao": 30.18,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 20.3,
+        "posicaoGeral": 11,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "CSMG3",
+        "nome": "Copasa",
+        "categoria": "Saneamento e resíduos",
+        "volumeMediano": 304169475,
+        "volumeMedio": 286060513,
+        "diasNegociados": 21,
+        "cotacao": 64.29,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 16.5,
+        "posicaoGeral": 25,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "ORVR3",
+        "nome": "Orizon",
+        "categoria": "Saneamento e resíduos",
+        "volumeMediano": 68804460,
+        "volumeMedio": 65903508,
+        "diasNegociados": 21,
+        "cotacao": 19.63,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 20.9,
+        "posicaoGeral": 73,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "SAPR11",
+        "nome": "Sanepar",
+        "categoria": "Saneamento e resíduos",
+        "volumeMediano": 55232412,
+        "volumeMedio": 56566030,
+        "diasNegociados": 21,
+        "cotacao": 35.58,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 6.7,
+        "posicaoGeral": 79,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "SAPR4",
+        "nome": "Sanepar PN",
+        "categoria": "Saneamento e resíduos",
+        "volumeMediano": 10223940,
+        "volumeMedio": 11909584,
+        "diasNegociados": 21,
+        "cotacao": 6.89,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 132,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Bancos": [
+      {
+        "ticker": "ITUB4",
+        "nome": "Itaú Unibanco",
+        "categoria": "Bancos",
+        "volumeMediano": 1160946588,
+        "volumeMedio": 1216381482,
+        "diasNegociados": 21,
+        "cotacao": 43.82,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 12.1,
+        "posicaoGeral": 3,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "BPAC11",
+        "nome": "BTG Pactual",
+        "categoria": "Bancos",
+        "volumeMediano": 996953521,
+        "volumeMedio": 1029278367,
+        "diasNegociados": 21,
+        "cotacao": 61.15,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 13.8,
+        "posicaoGeral": 4,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "BBAS3",
+        "nome": "Banco do Brasil",
+        "categoria": "Bancos",
+        "volumeMediano": 860123130,
+        "volumeMedio": 936038811,
+        "diasNegociados": 21,
+        "cotacao": 16.68,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -16.5,
+        "posicaoGeral": 5,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "BBDC4",
+        "nome": "Bradesco",
+        "categoria": "Bancos",
+        "volumeMediano": 836679338,
+        "volumeMedio": 964255395,
+        "diasNegociados": 21,
+        "cotacao": 16.05,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -5.2,
+        "posicaoGeral": 6,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "BBDC3",
+        "nome": "Bradesco ON",
+        "categoria": "Bancos",
+        "volumeMediano": 156772693,
+        "volumeMedio": 183815454,
+        "diasNegociados": 21,
+        "cotacao": 14.63,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 42,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Seguros e previdência": [
+      {
+        "ticker": "BBSE3",
+        "nome": "BB Seguridade",
+        "categoria": "Seguros e previdência",
+        "volumeMediano": 249414413,
+        "volumeMedio": 289181249,
+        "diasNegociados": 21,
+        "cotacao": 38.16,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -3.3,
+        "posicaoGeral": 27,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "CXSE3",
+        "nome": "Caixa Seguridade",
+        "categoria": "Seguros e previdência",
+        "volumeMediano": 124857201,
+        "volumeMedio": 156641040,
+        "diasNegociados": 21,
+        "cotacao": 20.58,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 6.6,
+        "posicaoGeral": 45,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "PSSA3",
+        "nome": "Porto Seguro",
+        "categoria": "Seguros e previdência",
+        "volumeMediano": 117847324,
+        "volumeMedio": 147291509,
+        "diasNegociados": 21,
+        "cotacao": 45.5,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -5.9,
+        "posicaoGeral": 47,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "IRBR3",
+        "nome": "IRB Brasil RE",
+        "categoria": "Seguros e previdência",
+        "volumeMediano": 48998707,
+        "volumeMedio": 50383102,
+        "diasNegociados": 21,
+        "cotacao": 66.96,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 21.2,
+        "posicaoGeral": 85,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "WIZC3",
+        "nome": "Wiz Soluções",
+        "categoria": "Seguros e previdência",
+        "volumeMediano": 4178709,
+        "volumeMedio": 4392486,
+        "diasNegociados": 21,
+        "cotacao": 6.27,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -20.1,
+        "posicaoGeral": 161,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Bolsa, holdings e serviços financeiros": [
+      {
+        "ticker": "B3SA3",
+        "nome": "B3",
+        "categoria": "Bolsa, holdings e serviços financeiros",
+        "volumeMediano": 643315679,
+        "volumeMedio": 804232698,
+        "diasNegociados": 21,
+        "cotacao": 17.25,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 9.7,
+        "posicaoGeral": 10,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "ITSA4",
+        "nome": "Itaúsa",
+        "categoria": "Bolsa, holdings e serviços financeiros",
+        "volumeMediano": 357861467,
+        "volumeMedio": 378760032,
+        "diasNegociados": 21,
+        "cotacao": 14.45,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 12.5,
+        "posicaoGeral": 20,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "OBTC3",
+        "nome": "OranjeBTC",
+        "categoria": "Bolsa, holdings e serviços financeiros",
+        "volumeMediano": 6350244,
+        "volumeMedio": 6272400,
+        "diasNegociados": 21,
+        "cotacao": 5.52,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 148,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "CASH3",
+        "nome": "Méliuz",
+        "categoria": "Bolsa, holdings e serviços financeiros",
+        "volumeMediano": 3843579,
+        "volumeMedio": 5375900,
+        "diasNegociados": 21,
+        "cotacao": 3.83,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -35.2,
+        "posicaoGeral": 163,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "ITSA3",
+        "nome": "Itaúsa ON",
+        "categoria": "Bolsa, holdings e serviços financeiros",
+        "volumeMediano": 2735566,
+        "volumeMedio": 2899913,
+        "diasNegociados": 21,
+        "cotacao": 14.35,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 173,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Shoppings e imóveis comerciais": [
+      {
+        "ticker": "ALOS3",
+        "nome": "Allos",
+        "categoria": "Shoppings e imóveis comerciais",
+        "volumeMediano": 207015056,
+        "volumeMedio": 215920085,
+        "diasNegociados": 21,
+        "cotacao": 29.63,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 13,
+        "posicaoGeral": 35,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "MULT3",
+        "nome": "Multiplan",
+        "categoria": "Shoppings e imóveis comerciais",
+        "volumeMediano": 168224676,
+        "volumeMedio": 171989643,
+        "diasNegociados": 21,
+        "cotacao": 30.87,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 12.6,
+        "posicaoGeral": 39,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "IGTI11",
+        "nome": "Iguatemi",
+        "categoria": "Shoppings e imóveis comerciais",
+        "volumeMediano": 119936485,
+        "volumeMedio": 122419522,
+        "diasNegociados": 21,
+        "cotacao": 25.13,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 3.9,
+        "posicaoGeral": 46,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "JHSF3",
+        "nome": "JHSF",
+        "categoria": "Shoppings e imóveis comerciais",
+        "volumeMediano": 52710641,
+        "volumeMedio": 51998706,
+        "diasNegociados": 21,
+        "cotacao": 10.93,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 5.5,
+        "posicaoGeral": 80,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "LOGG3",
+        "nome": "LOG Commercial Properties",
+        "categoria": "Shoppings e imóveis comerciais",
+        "volumeMediano": 24707547,
+        "volumeMedio": 28110171,
+        "diasNegociados": 21,
+        "cotacao": 22.26,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -7.3,
+        "posicaoGeral": 98,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Construção civil e incorporação": [
+      {
+        "ticker": "CYRE3",
+        "nome": "Cyrela",
+        "categoria": "Construção civil e incorporação",
+        "volumeMediano": 187398305,
+        "volumeMedio": 199432671,
+        "diasNegociados": 21,
+        "cotacao": 22.99,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -3.4,
+        "posicaoGeral": 37,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "DIRR3",
+        "nome": "Direcional",
+        "categoria": "Construção civil e incorporação",
+        "volumeMediano": 105100243,
+        "volumeMedio": 117802044,
+        "diasNegociados": 21,
+        "cotacao": 10.17,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -7.3,
+        "posicaoGeral": 52,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "CURY3",
+        "nome": "Cury",
+        "categoria": "Construção civil e incorporação",
+        "volumeMediano": 100116413,
+        "volumeMedio": 125547422,
+        "diasNegociados": 21,
+        "cotacao": 28.86,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -12.1,
+        "posicaoGeral": 53,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "MRVE3",
+        "nome": "MRV",
+        "categoria": "Construção civil e incorporação",
+        "volumeMediano": 99338636,
+        "volumeMedio": 102629046,
+        "diasNegociados": 21,
+        "cotacao": 5.82,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 6.4,
+        "posicaoGeral": 54,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "TEND3",
+        "nome": "Tenda",
+        "categoria": "Construção civil e incorporação",
+        "volumeMediano": 93277943,
+        "volumeMedio": 107679250,
+        "diasNegociados": 21,
+        "cotacao": 18.21,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -45.5,
+        "posicaoGeral": 58,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Materiais de construção e acabamento": [
+      {
+        "ticker": "DXCO3",
+        "nome": "Dexco",
+        "categoria": "Materiais de construção e acabamento",
+        "volumeMediano": 15529213,
+        "volumeMedio": 15488153,
+        "diasNegociados": 21,
+        "cotacao": 5.45,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 4,
+        "posicaoGeral": 117,
+        "posicaoNaCategoria": 1
+      }
+    ],
+    "Moda e vestuário": [
+      {
+        "ticker": "LREN3",
+        "nome": "Lojas Renner",
+        "categoria": "Moda e vestuário",
+        "volumeMediano": 248992739,
+        "volumeMedio": 275673324,
+        "diasNegociados": 21,
+        "cotacao": 10.28,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -3.3,
+        "posicaoGeral": 28,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "CEAB3",
+        "nome": "C&A",
+        "categoria": "Moda e vestuário",
+        "volumeMediano": 112452866,
+        "volumeMedio": 115516588,
+        "diasNegociados": 21,
+        "cotacao": 9.17,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 12.7,
+        "posicaoGeral": 50,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "VIVA3",
+        "nome": "Vivara",
+        "categoria": "Moda e vestuário",
+        "volumeMediano": 73112860,
+        "volumeMedio": 84190335,
+        "diasNegociados": 21,
+        "cotacao": 17.79,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -21.3,
+        "posicaoGeral": 69,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "AZZA3",
+        "nome": "Azzas 2154",
+        "categoria": "Moda e vestuário",
+        "volumeMediano": 67868549,
+        "volumeMedio": 73929459,
+        "diasNegociados": 21,
+        "cotacao": 16.79,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 13.5,
+        "posicaoGeral": 76,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "RIAA3",
+        "nome": "Riachuelo (Guararapes)",
+        "categoria": "Moda e vestuário",
+        "volumeMediano": 20879200,
+        "volumeMedio": 22195515,
+        "diasNegociados": 21,
+        "cotacao": 6.65,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 104,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Calçados e artigos esportivos": [
+      {
+        "ticker": "SBFG3",
+        "nome": "Grupo SBF (Centauro)",
+        "categoria": "Calçados e artigos esportivos",
+        "volumeMediano": 27848006,
+        "volumeMedio": 34968707,
+        "diasNegociados": 21,
+        "cotacao": 5.1,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 96,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "ALPA4",
+        "nome": "Alpargatas (Havaianas)",
+        "categoria": "Calçados e artigos esportivos",
+        "volumeMediano": 21446647,
+        "volumeMedio": 25045355,
+        "diasNegociados": 21,
+        "cotacao": 13.48,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -5.9,
+        "posicaoGeral": 102,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "VULC3",
+        "nome": "Vulcabras",
+        "categoria": "Calçados e artigos esportivos",
+        "volumeMediano": 21123306,
+        "volumeMedio": 23298969,
+        "diasNegociados": 21,
+        "cotacao": 11.42,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -15.2,
+        "posicaoGeral": 103,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "GRND3",
+        "nome": "Grendene",
+        "categoria": "Calçados e artigos esportivos",
+        "volumeMediano": 10774994,
+        "volumeMedio": 11803449,
+        "diasNegociados": 21,
+        "cotacao": 4.18,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 19.8,
+        "posicaoGeral": 128,
+        "posicaoNaCategoria": 4
+      }
+    ],
+    "Varejo de eletro, móveis e e-commerce": [
+      {
+        "ticker": "MGLU3",
+        "nome": "Magazine Luiza",
+        "categoria": "Varejo de eletro, móveis e e-commerce",
+        "volumeMediano": 510951992,
+        "volumeMedio": 458484077,
+        "diasNegociados": 21,
+        "cotacao": 12.16,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 151.2,
+        "posicaoGeral": 16,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "AMER3",
+        "nome": "Americanas",
+        "categoria": "Varejo de eletro, móveis e e-commerce",
+        "volumeMediano": 6138497,
+        "volumeMedio": 8031707,
+        "diasNegociados": 21,
+        "cotacao": 4.28,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -13,
+        "posicaoGeral": 150,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "LJQQ3",
+        "nome": "Lojas Quero-Quero",
+        "categoria": "Varejo de eletro, móveis e e-commerce",
+        "volumeMediano": 5583542,
+        "volumeMedio": 7206674,
+        "diasNegociados": 21,
+        "cotacao": 1.45,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 22.9,
+        "posicaoGeral": 152,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "BHIA3",
+        "nome": "Casas Bahia",
+        "categoria": "Varejo de eletro, móveis e e-commerce",
+        "volumeMediano": 4311094,
+        "volumeMedio": 4820201,
+        "diasNegociados": 21,
+        "cotacao": 0.71,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 108.8,
+        "posicaoGeral": 158,
+        "posicaoNaCategoria": 4
+      }
+    ],
+    "Educação": [
+      {
+        "ticker": "COGN3",
+        "nome": "Cogna",
+        "categoria": "Educação",
+        "volumeMediano": 95566530,
+        "volumeMedio": 101449647,
+        "diasNegociados": 21,
+        "cotacao": 1.99,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -10.8,
+        "posicaoGeral": 57,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "YDUQ3",
+        "nome": "Yduqs",
+        "categoria": "Educação",
+        "volumeMediano": 44180208,
+        "volumeMedio": 48812610,
+        "diasNegociados": 21,
+        "cotacao": 11.41,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 28.8,
+        "posicaoGeral": 87,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "VTRU3",
+        "nome": "Vitru Educação",
+        "categoria": "Educação",
+        "volumeMediano": 16291552,
+        "volumeMedio": 19221007,
+        "diasNegociados": 21,
+        "cotacao": 15.41,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 113,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "ANIM3",
+        "nome": "Ânima",
+        "categoria": "Educação",
+        "volumeMediano": 16003375,
+        "volumeMedio": 21938844,
+        "diasNegociados": 21,
+        "cotacao": 3.2,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 15.1,
+        "posicaoGeral": 114,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "SEER3",
+        "nome": "Ser Educacional",
+        "categoria": "Educação",
+        "volumeMediano": 10729127,
+        "volumeMedio": 11670331,
+        "diasNegociados": 21,
+        "cotacao": 13,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 9.1,
+        "posicaoGeral": 129,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Turismo, lazer e restaurantes": [
+      {
+        "ticker": "SMFT3",
+        "nome": "Smart Fit",
+        "categoria": "Turismo, lazer e restaurantes",
+        "volumeMediano": 238770538,
+        "volumeMedio": 249874157,
+        "diasNegociados": 21,
+        "cotacao": 21.36,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 25.4,
+        "posicaoGeral": 32,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "CVCB3",
+        "nome": "CVC",
+        "categoria": "Turismo, lazer e restaurantes",
+        "volumeMediano": 8207218,
+        "volumeMedio": 10800497,
+        "diasNegociados": 21,
+        "cotacao": 0.92,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -48.3,
+        "posicaoGeral": 139,
+        "posicaoNaCategoria": 2
+      }
+    ],
+    "Carnes e proteínas": [
+      {
+        "ticker": "MBRF3",
+        "nome": "MBRF (BRF + Marfrig)",
+        "categoria": "Carnes e proteínas",
+        "volumeMediano": 90609198,
+        "volumeMedio": 97998614,
+        "diasNegociados": 21,
+        "cotacao": 19.05,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 1.5,
+        "posicaoGeral": 59,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "BEEF3",
+        "nome": "Minerva",
+        "categoria": "Carnes e proteínas",
+        "volumeMediano": 67921732,
+        "volumeMedio": 85210432,
+        "diasNegociados": 21,
+        "cotacao": 4.03,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 1.5,
+        "posicaoGeral": 75,
+        "posicaoNaCategoria": 2
+      }
+    ],
+    "Alimentos e bebidas": [
+      {
+        "ticker": "ABEV3",
+        "nome": "Ambev",
+        "categoria": "Alimentos e bebidas",
+        "volumeMediano": 526131884,
+        "volumeMedio": 581272710,
+        "diasNegociados": 21,
+        "cotacao": 16.02,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 6,
+        "posicaoGeral": 15,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "MDIA3",
+        "nome": "M. Dias Branco",
+        "categoria": "Alimentos e bebidas",
+        "volumeMediano": 20843114,
+        "volumeMedio": 21855440,
+        "diasNegociados": 21,
+        "cotacao": 16.22,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -5.4,
+        "posicaoGeral": 105,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "CAML3",
+        "nome": "Camil",
+        "categoria": "Alimentos e bebidas",
+        "volumeMediano": 10240473,
+        "volumeMedio": 10046435,
+        "diasNegociados": 21,
+        "cotacao": 5.51,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 12,
+        "posicaoGeral": 131,
+        "posicaoNaCategoria": 3
+      }
+    ],
+    "Agronegócio, açúcar e etanol": [
+      {
+        "ticker": "SLCE3",
+        "nome": "SLC Agrícola",
+        "categoria": "Agronegócio, açúcar e etanol",
+        "volumeMediano": 36436712,
+        "volumeMedio": 40439625,
+        "diasNegociados": 21,
+        "cotacao": 16.78,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 4.8,
+        "posicaoGeral": 91,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "SMTO3",
+        "nome": "São Martinho",
+        "categoria": "Agronegócio, açúcar e etanol",
+        "volumeMediano": 35797547,
+        "volumeMedio": 40192752,
+        "diasNegociados": 21,
+        "cotacao": 16.63,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -11.9,
+        "posicaoGeral": 92,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "TTEN3",
+        "nome": "3tentos",
+        "categoria": "Agronegócio, açúcar e etanol",
+        "volumeMediano": 24921923,
+        "volumeMedio": 26859106,
+        "diasNegociados": 21,
+        "cotacao": 11.78,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 4.7,
+        "posicaoGeral": 97,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "SOJA3",
+        "nome": "Boa Safra Sementes",
+        "categoria": "Agronegócio, açúcar e etanol",
+        "volumeMediano": 4973849,
+        "volumeMedio": 5617168,
+        "diasNegociados": 21,
+        "cotacao": 5.22,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 155,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "AGRO3",
+        "nome": "BrasilAgro",
+        "categoria": "Agronegócio, açúcar e etanol",
+        "volumeMediano": 3620099,
+        "volumeMedio": 3907862,
+        "diasNegociados": 21,
+        "cotacao": 17.03,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -10.2,
+        "posicaoGeral": 165,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Varejo alimentar": [
+      {
+        "ticker": "ASAI3",
+        "nome": "Assaí",
+        "categoria": "Varejo alimentar",
+        "volumeMediano": 164450931,
+        "volumeMedio": 181777209,
+        "diasNegociados": 21,
+        "cotacao": 11.37,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 38.7,
+        "posicaoGeral": 40,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "PCAR3",
+        "nome": "Grupo Pão de Açúcar",
+        "categoria": "Varejo alimentar",
+        "volumeMediano": 24180627,
+        "volumeMedio": 25663273,
+        "diasNegociados": 21,
+        "cotacao": 3.75,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 34.9,
+        "posicaoGeral": 99,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "GMAT3",
+        "nome": "Grupo Mateus",
+        "categoria": "Varejo alimentar",
+        "volumeMediano": 21754770,
+        "volumeMedio": 27242762,
+        "diasNegociados": 21,
+        "cotacao": 4.59,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -3.6,
+        "posicaoGeral": 100,
+        "posicaoNaCategoria": 3
+      }
+    ],
+    "Farmácias, higiene e beleza": [
+      {
+        "ticker": "RADL3",
+        "nome": "RaiaDrogasil",
+        "categoria": "Farmácias, higiene e beleza",
+        "volumeMediano": 241884621,
+        "volumeMedio": 248209913,
+        "diasNegociados": 21,
+        "cotacao": 17.57,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -9.4,
+        "posicaoGeral": 31,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "NATU3",
+        "nome": "Natura",
+        "categoria": "Farmácias, higiene e beleza",
+        "volumeMediano": 77485673,
+        "volumeMedio": 84065735,
+        "diasNegociados": 21,
+        "cotacao": 4.72,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -47,
+        "posicaoGeral": 64,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "PGMN3",
+        "nome": "Pague Menos",
+        "categoria": "Farmácias, higiene e beleza",
+        "volumeMediano": 44460522,
+        "volumeMedio": 41063247,
+        "diasNegociados": 21,
+        "cotacao": 2.96,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -13.7,
+        "posicaoGeral": 86,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "AUAU3",
+        "nome": "Petz Cobasi",
+        "categoria": "Farmácias, higiene e beleza",
+        "volumeMediano": 18314458,
+        "volumeMedio": 18921149,
+        "diasNegociados": 21,
+        "cotacao": 4.67,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 110,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "PNVL3",
+        "nome": "Panvel (Dimed)",
+        "categoria": "Farmácias, higiene e beleza",
+        "volumeMediano": 12091726,
+        "volumeMedio": 13754372,
+        "diasNegociados": 21,
+        "cotacao": 12.47,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 4.2,
+        "posicaoGeral": 124,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Hospitais, planos e diagnósticos": [
+      {
+        "ticker": "RDOR3",
+        "nome": "Rede D'Or",
+        "categoria": "Hospitais, planos e diagnósticos",
+        "volumeMediano": 255363113,
+        "volumeMedio": 267800998,
+        "diasNegociados": 21,
+        "cotacao": 39.93,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 13.1,
+        "posicaoGeral": 26,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "FLRY3",
+        "nome": "Fleury",
+        "categoria": "Hospitais, planos e diagnósticos",
+        "volumeMediano": 110020783,
+        "volumeMedio": 111628644,
+        "diasNegociados": 21,
+        "cotacao": 24.08,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 28.5,
+        "posicaoGeral": 51,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "SAUD3",
+        "nome": "Bradsaúde",
+        "categoria": "Hospitais, planos e diagnósticos",
+        "volumeMediano": 87732758,
+        "volumeMedio": 101204782,
+        "diasNegociados": 21,
+        "cotacao": 15.77,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 61,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "HAPV3",
+        "nome": "Hapvida",
+        "categoria": "Hospitais, planos e diagnósticos",
+        "volumeMediano": 71891318,
+        "volumeMedio": 79554459,
+        "diasNegociados": 21,
+        "cotacao": 7.32,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 11.8,
+        "posicaoGeral": 71,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "QUAL3",
+        "nome": "Qualicorp",
+        "categoria": "Hospitais, planos e diagnósticos",
+        "volumeMediano": 7909220,
+        "volumeMedio": 8648247,
+        "diasNegociados": 21,
+        "cotacao": 2.04,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 30.8,
+        "posicaoGeral": 140,
+        "posicaoNaCategoria": 5
+      }
+    ],
+    "Medicamentos e saúde animal": [
+      {
+        "ticker": "HYPE3",
+        "nome": "Hypera Pharma",
+        "categoria": "Medicamentos e saúde animal",
+        "volumeMediano": 76672706,
+        "volumeMedio": 85211463,
+        "diasNegociados": 21,
+        "cotacao": 25.13,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 18.3,
+        "posicaoGeral": 66,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "BLAU3",
+        "nome": "Blau Farmacêutica",
+        "categoria": "Medicamentos e saúde animal",
+        "volumeMediano": 2764835,
+        "volumeMedio": 3342985,
+        "diasNegociados": 21,
+        "cotacao": 10.03,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 10.6,
+        "posicaoGeral": 172,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "PFRM3",
+        "nome": "Profarma",
+        "categoria": "Medicamentos e saúde animal",
+        "volumeMediano": 1433412,
+        "volumeMedio": 1722928,
+        "diasNegociados": 21,
+        "cotacao": 7.68,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 4.1,
+        "posicaoGeral": 188,
+        "posicaoNaCategoria": 3
+      }
+    ],
+    "Software e serviços de TI": [
+      {
+        "ticker": "TOTS3",
+        "nome": "Totvs",
+        "categoria": "Software e serviços de TI",
+        "volumeMediano": 175469657,
+        "volumeMedio": 188450765,
+        "diasNegociados": 21,
+        "cotacao": 37.55,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 8.2,
+        "posicaoGeral": 38,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "LWSA3",
+        "nome": "Locaweb",
+        "categoria": "Software e serviços de TI",
+        "volumeMediano": 15875626,
+        "volumeMedio": 16713068,
+        "diasNegociados": 21,
+        "cotacao": 3.5,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": -19.2,
+        "posicaoGeral": 115,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "BMOB3",
+        "nome": "Bemobi",
+        "categoria": "Software e serviços de TI",
+        "volumeMediano": 15566420,
+        "volumeMedio": 17365712,
+        "diasNegociados": 21,
+        "cotacao": 27.35,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 12.2,
+        "posicaoGeral": 116,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "VLID3",
+        "nome": "Valid",
+        "categoria": "Software e serviços de TI",
+        "volumeMediano": 4264706,
+        "volumeMedio": 4616072,
+        "diasNegociados": 21,
+        "cotacao": 16.45,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 160,
+        "posicaoNaCategoria": 4
+      }
+    ],
+    "Hardware e eletrônicos": [
+      {
+        "ticker": "INTB3",
+        "nome": "Intelbras",
+        "categoria": "Hardware e eletrônicos",
+        "volumeMediano": 19727264,
+        "volumeMedio": 25351048,
+        "diasNegociados": 21,
+        "cotacao": 16.93,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 14.9,
+        "posicaoGeral": 108,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "ALLD3",
+        "nome": "Allied",
+        "categoria": "Hardware e eletrônicos",
+        "volumeMediano": 6188768,
+        "volumeMedio": 8626490,
+        "diasNegociados": 21,
+        "cotacao": 7.61,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 149,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "POSI3",
+        "nome": "Positivo",
+        "categoria": "Hardware e eletrônicos",
+        "volumeMediano": 4760090,
+        "volumeMedio": 5223890,
+        "diasNegociados": 21,
+        "cotacao": 3.5,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 4.8,
+        "posicaoGeral": 156,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "MLAS3",
+        "nome": "Multilaser",
+        "categoria": "Hardware e eletrônicos",
+        "volumeMediano": 4738583,
+        "volumeMedio": 4929472,
+        "diasNegociados": 21,
+        "cotacao": 2.3,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 25.7,
+        "posicaoGeral": 157,
+        "posicaoNaCategoria": 4
+      }
+    ],
+    "Telecomunicações": [
+      {
+        "ticker": "VIVT3",
+        "nome": "Vivo (Telefônica Brasil)",
+        "categoria": "Telecomunicações",
+        "volumeMediano": 229998812,
+        "volumeMedio": 245721759,
+        "diasNegociados": 21,
+        "cotacao": 35.39,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 20.4,
+        "posicaoGeral": 33,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "TIMS3",
+        "nome": "TIM",
+        "categoria": "Telecomunicações",
+        "volumeMediano": 202590895,
+        "volumeMedio": 215093860,
+        "diasNegociados": 21,
+        "cotacao": 22.61,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 23.3,
+        "posicaoGeral": 36,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "FIQE3",
+        "nome": "Unifique",
+        "categoria": "Telecomunicações",
+        "volumeMediano": 8561643,
+        "volumeMedio": 11240428,
+        "diasNegociados": 21,
+        "cotacao": 6.89,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 48.2,
+        "posicaoGeral": 137,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "DESK3",
+        "nome": "Desktop",
+        "categoria": "Telecomunicações",
+        "volumeMediano": 8412035,
+        "volumeMedio": 9526248,
+        "diasNegociados": 21,
+        "cotacao": 20.13,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": 8.8,
+        "posicaoGeral": 138,
+        "posicaoNaCategoria": 4
+      }
+    ],
+    "Outros": [
+      {
+        "ticker": "KLBN4",
+        "nome": "KLBN4",
+        "categoria": "Outros",
+        "volumeMediano": 14366645,
+        "volumeMedio": 15534102,
+        "diasNegociados": 21,
+        "cotacao": 3.37,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 118,
+        "posicaoNaCategoria": 1
+      },
+      {
+        "ticker": "CYRE4",
+        "nome": "CYRE4",
+        "categoria": "Outros",
+        "volumeMediano": 9273661,
+        "volumeMedio": 13583457,
+        "diasNegociados": 21,
+        "cotacao": 21.79,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 136,
+        "posicaoNaCategoria": 2
+      },
+      {
+        "ticker": "RENT4",
+        "nome": "RENT4",
+        "categoria": "Outros",
+        "volumeMediano": 5565206,
+        "volumeMedio": 6902117,
+        "diasNegociados": 21,
+        "cotacao": 33.78,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 153,
+        "posicaoNaCategoria": 3
+      },
+      {
+        "ticker": "TAEE4",
+        "nome": "TAEE4",
+        "categoria": "Outros",
+        "volumeMediano": 3615218,
+        "volumeMedio": 4352458,
+        "diasNegociados": 21,
+        "cotacao": 13.98,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 166,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "TASA4",
+        "nome": "TASA4",
+        "categoria": "Outros",
+        "volumeMediano": 3516388,
+        "volumeMedio": 3721349,
+        "diasNegociados": 21,
+        "cotacao": 4.95,
+        "dataCotacao": "2026-11-30",
+        "variacao3m": null,
+        "posicaoGeral": 167,
+        "posicaoNaCategoria": 5
+      }
+    ]
+  },
+  "exclusoes": [
+    {
+      "ticker": "AALR3",
+      "nome": "Alliar",
+      "categoria": "Hospitais, planos e diagnósticos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 94.925 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "AERI3",
+      "nome": "Aeris Energy",
+      "categoria": "Máquinas, equipamentos e aeroespacial",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 157.741 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "AFLT3",
+      "nome": "Afluente Transmissão",
+      "categoria": "Energia elétrica: transmissão",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 2.019 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "AGXY3",
+      "nome": "AgroGalaxy",
+      "categoria": "Agronegócio, açúcar e etanol",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 4.575 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "AHEB3",
+      "nome": "SPTuris (São Paulo Turismo)",
+      "categoria": "Turismo, lazer e restaurantes",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "ALPA3",
+      "nome": "Alpargatas (Havaianas) ON",
+      "categoria": "Calçados e artigos esportivos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 52.744 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ALPK3",
+      "nome": "Estapar",
+      "categoria": "Transporte e infraestrutura",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 569.056 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ALUP3",
+      "nome": "Alupar ON",
+      "categoria": "Energia elétrica: transmissão",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 69.117 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ALUP4",
+      "nome": "ALUP4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 158.652 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "AMAR3",
+      "nome": "Marisa",
+      "categoria": "Moda e vestuário",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 73.890 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "AMBP3",
+      "nome": "Ambipar",
+      "categoria": "Serviços e locação de equipamentos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
+    },
+    {
+      "ticker": "AMOB3",
+      "nome": "Automob",
+      "categoria": "Autopeças e veículos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 722.046 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ARND3",
+      "nome": "Arandu",
+      "categoria": "Bolsa, holdings e serviços financeiros",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 7 pregões (máximo 5)."
+    },
+    {
+      "ticker": "ATED3",
+      "nome": "Atom Educação",
+      "categoria": "Educação",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 930 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "AVLL3",
+      "nome": "Alphaville",
+      "categoria": "Construção civil e incorporação",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "AZTE3",
+      "nome": "AZT Energia",
+      "categoria": "Energia elétrica: geração",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 511.272 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "AZUL4",
+      "nome": "AZUL4",
+      "categoria": "Outros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "BALM3",
+      "nome": "Baumer",
+      "categoria": "Hospitais, planos e diagnósticos",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "BALM4",
+      "nome": "BALM4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 8.750 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BAUH4",
+      "nome": "BAUH4",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "BAZA3",
+      "nome": "Banco da Amazônia",
+      "categoria": "Bancos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 233.535 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BDLL3",
+      "nome": "Bardella",
+      "categoria": "Máquinas, equipamentos e aeroespacial",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "BDLL4",
+      "nome": "BDLL4",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "BEES3",
+      "nome": "Banestes",
+      "categoria": "Bancos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 110.118 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BEES4",
+      "nome": "BEES4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 29.145 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BGIP3",
+      "nome": "Banese",
+      "categoria": "Bancos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 13 pregões (máximo 5)."
+    },
+    {
+      "ticker": "BGIP4",
+      "nome": "BGIP4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 25.819 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BIED3",
+      "nome": "Bioma Educação",
+      "categoria": "Educação",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 4.147 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BIOM3",
+      "nome": "Biomm",
+      "categoria": "Medicamentos e saúde animal",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 666.539 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BMEB3",
+      "nome": "Banco Mercantil do Brasil",
+      "categoria": "Bancos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 130.021 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BMIN3",
+      "nome": "Banco Mercantil de Investimentos",
+      "categoria": "Bancos",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "BMIN4",
+      "nome": "BMIN4",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "BMKS3",
+      "nome": "Monark",
+      "categoria": "Autopeças e veículos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 7.319 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BNBR3",
+      "nome": "Banco do Nordeste",
+      "categoria": "Bancos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 20.900 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BOBR4",
+      "nome": "BOBR4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 5.838 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BPAC3",
+      "nome": "BTG Pactual ON",
+      "categoria": "Bancos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 845.068 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BPAC5",
+      "nome": "BPAC5",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 183.947 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BPAN4",
+      "nome": "BPAN4",
+      "categoria": "Outros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "BRKM3",
+      "nome": "Braskem ON",
+      "categoria": "Química e petroquímica",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 118.920 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BRKM6",
+      "nome": "BRKM6",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "BRSR3",
+      "nome": "Banrisul ON",
+      "categoria": "Bancos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 78.189 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BRSR5",
+      "nome": "BRSR5",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "BRST3",
+      "nome": "Brisanet",
+      "categoria": "Telecomunicações",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 782.465 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "BSLI3",
+      "nome": "BRB Banco de Brasília ON",
+      "categoria": "Bancos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
+    },
+    {
+      "ticker": "BSLI4",
+      "nome": "BRB Banco de Brasília",
+      "categoria": "Bancos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
+    },
+    {
+      "ticker": "CALI3",
+      "nome": "Construtora Adolpho Lindenberg",
+      "categoria": "Construção civil e incorporação",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 12 pregões (máximo 5)."
+    },
+    {
+      "ticker": "CAMB3",
+      "nome": "Cambuci",
+      "categoria": "Calçados e artigos esportivos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 251.429 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "CASN3",
+      "nome": "Cesan",
+      "categoria": "Saneamento e resíduos",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "CASN4",
+      "nome": "CASN4",
+      "categoria": "Outros",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 14 pregões (máximo 5)."
+    },
+    {
+      "ticker": "CBEE3",
+      "nome": "Ampla Energia",
+      "categoria": "Energia elétrica: distribuição",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "CCTY3",
+      "nome": "RDVC City",
+      "categoria": "Construção civil e incorporação",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "CEBR3",
+      "nome": "CEB (Cia Energética de Brasília)",
+      "categoria": "Energia elétrica: geração",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 109.954 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "CEBR5",
+      "nome": "CEBR5",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 64.686 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "CEBR6",
+      "nome": "CEBR6",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 84.662 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "CEDO3",
+      "nome": "Cedro Têxtil",
+      "categoria": "Têxtil e eletrodomésticos",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "CEDO4",
+      "nome": "CEDO4",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "CEEB3",
+      "nome": "Coelba",
+      "categoria": "Energia elétrica: distribuição",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 13.587 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "CEEB5",
+      "nome": "CEEB5",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 1 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "CEED3",
+      "nome": "CEEE-D",
+      "categoria": "Energia elétrica: distribuição",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 10 pregões (máximo 5)."
+    },
+    {
+      "ticker": "CEGR3",
+      "nome": "CEG (Gás Natural Rio)",
+      "categoria": "Distribuição de combustíveis e etanol",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "CGAS3",
+      "nome": "Comgás ON",
+      "categoria": "Distribuição de combustíveis e etanol",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "CGAS5",
+      "nome": "Comgás",
+      "categoria": "Distribuição de combustíveis e etanol",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 68.220 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "CGRA3",
+      "nome": "Grazziotin ON",
+      "categoria": "Moda e vestuário",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 30.918 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "CGRA4",
+      "nome": "Grazziotin",
+      "categoria": "Moda e vestuário",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 119.758 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "CLSC3",
+      "nome": "Celesc ON",
+      "categoria": "Energia elétrica: distribuição",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "COCE3",
+      "nome": "Coelce",
+      "categoria": "Energia elétrica: distribuição",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "COCE5",
+      "nome": "COCE5",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 100.812 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "CRPG5",
+      "nome": "CRPG5",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 20.670 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "CRPG6",
+      "nome": "Tronox Pigmentos",
+      "categoria": "Química e petroquímica",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "CSUD3",
+      "nome": "CSU Digital",
+      "categoria": "Bolsa, holdings e serviços financeiros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 663.675 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "CTAX3",
+      "nome": "Contax",
+      "categoria": "Serviços e locação de equipamentos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 904 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "CTKA3",
+      "nome": "Karsten",
+      "categoria": "Têxtil e eletrodomésticos",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "CTKA4",
+      "nome": "CTKA4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 10.101 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "DEXP4",
+      "nome": "DEXP4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 67.270 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "DMVF3",
+      "nome": "D1000 Varejo Farma",
+      "categoria": "Farmácias, higiene e beleza",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 211.922 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "DOHL3",
+      "nome": "Döhler",
+      "categoria": "Têxtil e eletrodomésticos",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "DOHL4",
+      "nome": "DOHL4",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 14 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "DOTZ3",
+      "nome": "Dotz",
+      "categoria": "Software e serviços de TI",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 138.572 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "DTCY3",
+      "nome": "Dtcom",
+      "categoria": "Telecomunicações",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "EALT3",
+      "nome": "Electro Aço Altona ON",
+      "categoria": "Máquinas, equipamentos e aeroespacial",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "EALT4",
+      "nome": "Electro Aço Altona",
+      "categoria": "Máquinas, equipamentos e aeroespacial",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 108.225 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ECOM3",
+      "nome": "ECOM3",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 5.395 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "EKTR4",
+      "nome": "Elektro",
+      "categoria": "Energia elétrica: distribuição",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 11.344 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ENGI3",
+      "nome": "Energisa ON",
+      "categoria": "Energia elétrica: distribuição",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 70.934 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ENGI4",
+      "nome": "ENGI4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 101.036 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ENJU3",
+      "nome": "Enjoei",
+      "categoria": "Varejo de eletro, móveis e e-commerce",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 743.369 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ENMT3",
+      "nome": "Energisa Mato Grosso",
+      "categoria": "Energia elétrica: distribuição",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 13.530 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ENMT4",
+      "nome": "ENMT4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 16.766 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "EPAR3",
+      "nome": "EPAR3",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 10.070 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "EQPA3",
+      "nome": "Equatorial Pará",
+      "categoria": "Energia elétrica: distribuição",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 100.990 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "EQPA5",
+      "nome": "EQPA5",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "ESPA3",
+      "nome": "Espaçolaser",
+      "categoria": "Varejo de eletro, móveis e e-commerce",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 303.959 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ESTR4",
+      "nome": "ESTR4",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "ETER3",
+      "nome": "Eternit",
+      "categoria": "Materiais de construção e acabamento",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 324.141 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "EUCA3",
+      "nome": "Eucatex ON",
+      "categoria": "Papel, celulose e madeira",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "EUCA4",
+      "nome": "Eucatex",
+      "categoria": "Papel, celulose e madeira",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 923.549 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "FASA3",
+      "nome": "FASA",
+      "categoria": "Carnes e proteínas",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 8.220 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "FESA3",
+      "nome": "Ferbasa ON",
+      "categoria": "Siderurgia e metalurgia",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 1.983 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "FHER3",
+      "nome": "Fertilizantes Heringer",
+      "categoria": "Química e petroquímica",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 5.110 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "FIEI3",
+      "nome": "FICA Empreendimentos",
+      "categoria": "Construção civil e incorporação",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "FIGE3",
+      "nome": "Investimentos Bemge",
+      "categoria": "Bolsa, holdings e serviços financeiros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "GEPA3",
+      "nome": "Rio Paranapanema Energia ON",
+      "categoria": "Energia elétrica: geração",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "GEPA4",
+      "nome": "Rio Paranapanema Energia",
+      "categoria": "Energia elétrica: geração",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 12.720 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "GFSA3",
+      "nome": "Gafisa",
+      "categoria": "Construção civil e incorporação",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 492.898 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "GGBR3",
+      "nome": "Gerdau ON",
+      "categoria": "Siderurgia e metalurgia",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 545.228 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "GOAU3",
+      "nome": "Metalúrgica Gerdau ON",
+      "categoria": "Siderurgia e metalurgia",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 754.254 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "GPAR3",
+      "nome": "Celgpar",
+      "categoria": "Energia elétrica: distribuição",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "GSHP3",
+      "nome": "General Shopping",
+      "categoria": "Shoppings e imóveis comerciais",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "GUAR3",
+      "nome": "GUAR3",
+      "categoria": "Outros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "HAGA3",
+      "nome": "Haga",
+      "categoria": "Materiais de construção e acabamento",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 2.353 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "HAGA4",
+      "nome": "HAGA4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 19.707 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "HBTS5",
+      "nome": "HBTS5",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "HETA4",
+      "nome": "HETA4",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "HOOT4",
+      "nome": "HOOT4",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "IFCM3",
+      "nome": "Infracommerce",
+      "categoria": "Varejo de eletro, móveis e e-commerce",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 105.964 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "IGTI3",
+      "nome": "Iguatemi ON",
+      "categoria": "Shoppings e imóveis comerciais",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 100.209 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "IGTI4",
+      "nome": "IGTI4",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "INEP3",
+      "nome": "Inepar",
+      "categoria": "Máquinas, equipamentos e aeroespacial",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 36.840 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "INEP4",
+      "nome": "INEP4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 12.985 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ISAE3",
+      "nome": "ISA Energia ON",
+      "categoria": "Energia elétrica: transmissão",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 59.497 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "JFEN3",
+      "nome": "João Fortes",
+      "categoria": "Construção civil e incorporação",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 24.816 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "JOPA3",
+      "nome": "Josapar",
+      "categoria": "Alimentos e bebidas",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 10 pregões (máximo 5)."
+    },
+    {
+      "ticker": "LAND3",
+      "nome": "Terra Santa Agro",
+      "categoria": "Agronegócio, açúcar e etanol",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 360.595 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "LOGN3",
+      "nome": "Log-In",
+      "categoria": "Transporte e infraestrutura",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 619.613 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "LPSB3",
+      "nome": "Lopes Brasil",
+      "categoria": "Shoppings e imóveis comerciais",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 398.741 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "LUPA3",
+      "nome": "Lupatech",
+      "categoria": "Máquinas, equipamentos e aeroespacial",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 30.715 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "LUXM4",
+      "nome": "LUXM4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 9.138 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "MAPT3",
+      "nome": "Cemepe",
+      "categoria": "Bolsa, holdings e serviços financeiros",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 13 pregões (máximo 5)."
+    },
+    {
+      "ticker": "MAPT4",
+      "nome": "MAPT4",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "MEAL3",
+      "nome": "IMC Alimentação",
+      "categoria": "Turismo, lazer e restaurantes",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 161.399 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "MERC4",
+      "nome": "MERC4",
+      "categoria": "Outros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "MGEL4",
+      "nome": "MGEL4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 4.596 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "MNDL3",
+      "nome": "Mundial",
+      "categoria": "Moda e vestuário",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "MNPR3",
+      "nome": "Minupar",
+      "categoria": "Alimentos e bebidas",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 56.266 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "MSPA4",
+      "nome": "MSPA4",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 1 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "MTSA4",
+      "nome": "Metisa",
+      "categoria": "Máquinas, equipamentos e aeroespacial",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 32.563 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "MWET4",
+      "nome": "Wetzel",
+      "categoria": "Autopeças e veículos",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "NEOE3",
+      "nome": "NEOE3",
+      "categoria": "Outros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "NEXP3",
+      "nome": "Nexpe",
+      "categoria": "Shoppings e imóveis comerciais",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 14 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "NGRD3",
+      "nome": "NGRD3",
+      "categoria": "Outros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "NORD3",
+      "nome": "Nordon",
+      "categoria": "Shoppings e imóveis comerciais",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 1.017 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "NUTR3",
+      "nome": "Nutriplant",
+      "categoria": "Química e petroquímica",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 10.736 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ODPV3",
+      "nome": "ODPV3",
+      "categoria": "Outros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "OFSA3",
+      "nome": "Ouro Fino Saúde Animal",
+      "categoria": "Medicamentos e saúde animal",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 94.633 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "OSXB3",
+      "nome": "OSX Brasil",
+      "categoria": "Petróleo e gás",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 465 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "PATI3",
+      "nome": "Panatlântica",
+      "categoria": "Siderurgia e metalurgia",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "PATI4",
+      "nome": "PATI4",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 1 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "PDGR3",
+      "nome": "PDG Realty",
+      "categoria": "Construção civil e incorporação",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 109.791 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "PDTC3",
+      "nome": "Padtec",
+      "categoria": "Hardware e eletrônicos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 78.816 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "PEAB3",
+      "nome": "Participações Aliança da Bahia",
+      "categoria": "Bolsa, holdings e serviços financeiros",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
+    },
+    {
+      "ticker": "PEAB4",
+      "nome": "PEAB4",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 1 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "PETZ3",
+      "nome": "PETZ3",
+      "categoria": "Outros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "PINE3",
+      "nome": "Banco Pine ON",
+      "categoria": "Bancos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 57.439 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "PLAS3",
+      "nome": "Plascar",
+      "categoria": "Autopeças e veículos",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "PTBL3",
+      "nome": "Portobello",
+      "categoria": "Materiais de construção e acabamento",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 445.679 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "RAIZ4",
+      "nome": "Raízen",
+      "categoria": "Distribuição de combustíveis e etanol",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 19 pregões (máximo 5)."
+    },
+    {
+      "ticker": "RAPT3",
+      "nome": "Randon ON",
+      "categoria": "Autopeças e veículos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 332.149 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "RCSL3",
+      "nome": "Recrusul",
+      "categoria": "Autopeças e veículos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 30.136 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "RCSL4",
+      "nome": "RCSL4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 727.355 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "RDNI3",
+      "nome": "RDNI3",
+      "categoria": "Outros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "REDE3",
+      "nome": "Rede Energia",
+      "categoria": "Energia elétrica: distribuição",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 4.085 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "RNEW3",
+      "nome": "Renova Energia",
+      "categoria": "Energia elétrica: geração",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 32.622 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "RNEW4",
+      "nome": "RNEW4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 41.396 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "RPAD3",
+      "nome": "Alfa Holdings",
+      "categoria": "Bolsa, holdings e serviços financeiros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "RPAD5",
+      "nome": "RPAD5",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "RPAD6",
+      "nome": "RPAD6",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "RPMG3",
+      "nome": "RPMG3",
+      "categoria": "Outros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "RSID3",
+      "nome": "RSID3",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 9.670 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "RSUL4",
+      "nome": "Recrusul",
+      "categoria": "Autopeças e veículos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 158.901 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "RVEE3",
+      "nome": "Revee",
+      "categoria": "Turismo, lazer e restaurantes",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 124 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "SCAR3",
+      "nome": "São Carlos Empreendimentos",
+      "categoria": "Shoppings e imóveis comerciais",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 249.670 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "SEQL3",
+      "nome": "SEQL3",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 279.296 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "SHOW3",
+      "nome": "T4F Entretenimento",
+      "categoria": "Turismo, lazer e restaurantes",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "SHUL3",
+      "nome": "Schulz ON",
+      "categoria": "Máquinas, equipamentos e aeroespacial",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "SNSY3",
+      "nome": "Sansuy",
+      "categoria": "Química e petroquímica",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "SNSY5",
+      "nome": "SNSY5",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 4.256 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "SOND5",
+      "nome": "SOND5",
+      "categoria": "Outros",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 9 pregões (máximo 5)."
+    },
+    {
+      "ticker": "SOND6",
+      "nome": "SOND6",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "SRNA3",
+      "nome": "SRNA3",
+      "categoria": "Outros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "TASA3",
+      "nome": "Taurus Armas",
+      "categoria": "Máquinas, equipamentos e aeroespacial",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 144.712 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "TCSA3",
+      "nome": "Tecnisa",
+      "categoria": "Construção civil e incorporação",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 131.565 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "TECN3",
+      "nome": "TECN3",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 345.657 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "TELB3",
+      "nome": "Telebras ON",
+      "categoria": "Telecomunicações",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 16.010 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "TELB4",
+      "nome": "Telebras",
+      "categoria": "Telecomunicações",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 23.184 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "TKNO4",
+      "nome": "TKNO4",
+      "categoria": "Outros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "TOKY3",
+      "nome": "Tok&Stok (Grupo Toky)",
+      "categoria": "Varejo de eletro, móveis e e-commerce",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 17.202 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "TXRX3",
+      "nome": "TXRX3",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "TXRX4",
+      "nome": "Têxtil Renauxview",
+      "categoria": "Têxtil e eletrodomésticos",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "UCAS3",
+      "nome": "Unicasa",
+      "categoria": "Materiais de construção e acabamento",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 28.299 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "UNIP3",
+      "nome": "Unipar ON",
+      "categoria": "Química e petroquímica",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 336.042 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "UNIP5",
+      "nome": "UNIP5",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 38.750 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "USIM6",
+      "nome": "USIM6",
+      "categoria": "Outros",
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 11 pregões (máximo 5)."
+    },
+    {
+      "ticker": "VIVR3",
+      "nome": "Viver",
+      "categoria": "Construção civil e incorporação",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 104.195 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "VSTE3",
+      "nome": "Veste",
+      "categoria": "Moda e vestuário",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 36.103 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "VVEO3",
+      "nome": "Viveo",
+      "categoria": "Hospitais, planos e diagnósticos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 751.698 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "WDCN3",
+      "nome": "WDC Networks",
+      "categoria": "Software e serviços de TI",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 42.373 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "WEST3",
+      "nome": "Westwing",
+      "categoria": "Varejo de eletro, móveis e e-commerce",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 18.144 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "WHRL3",
+      "nome": "Whirlpool ON",
+      "categoria": "Têxtil e eletrodomésticos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 11.098 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "WHRL4",
+      "nome": "Whirlpool",
+      "categoria": "Têxtil e eletrodomésticos",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 41.345 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "WLMM3",
+      "nome": "WLM",
+      "categoria": "Autopeças e veículos",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
+      "ticker": "WLMM4",
+      "nome": "WLMM4",
+      "categoria": "Outros",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 14.961 por dia (mínimo 1.000.000)."
+    },
+    {
+      "ticker": "ZAMP3",
+      "nome": "ZAMP3",
+      "categoria": "Outros",
+      "codigo": "sem_negocio",
+      "motivo": "Nenhum negócio nos últimos 21 pregões."
+    }
+  ]
+}

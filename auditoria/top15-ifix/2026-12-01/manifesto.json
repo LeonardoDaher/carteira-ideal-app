@@ -1,0 +1,62 @@
+{
+  "esquema": "top15-mercado/1",
+  "classe": "ifix",
+  "versaoMetodologia": "1.1.1",
+  "geradoEm": "2026-12-01T18:05:31.400Z",
+  "dataExecucao": "2026-12-01",
+  "ultimoPregao": "2026-12-01",
+  "ambiente": {
+    "node": "v22.23.5",
+    "plataforma": "linux",
+    "commit": "78f91a9e881ce5e9e46677c23001ff462e2fdafd",
+    "execucao": "46710647914"
+  },
+  "codigo": {
+    "calculoSha256": "a293113e3eefb7a54debc233465ee7baac9ed1d8bd54eac421204d754bffda26",
+    "extracaoSha256": "00e600c8530b58924fdd245f28e5fae6f7fb116cc5cb11d95412c9d829aed208"
+  },
+  "hashes": {
+    "config": "8a416250269aa18e0412e499edb74e2e31af360fccfe87fdbabee14015ce2660",
+    "insumos": "ffdbafc80f5f34d9b99bb82a6680c2b9b59be171a0e8f2a54ce0d179082155bb",
+    "resultado": "5709c7bae9ad07928c9ed4ce81fad8cac1d7e06179f0bb310291ef81518bdb49",
+    "memoria": "3e2662cf7d74a60abf14b8beaeea756b8d26c35ce2ecb4b8598e06afc60e4d72",
+    "arquivos": {
+      "insumos.json.gz": "d45da3aa8ddfc9c413347339276b733524672b20b05b62c54aa3bc5a81c9ea7e",
+      "config.json": "07dc4833c6d007e443dd553e29cf6084c1f181a28275ffcb8d18902007702220",
+      "resultado.json": "481d10ff4851b771fb1f4074d520e64640ad0cce48dc0846a47b1cbeb08ce823",
+      "memoria-de-calculo.json.gz": "f4958aefc2f8eadc8e2f94ea5d720af758d7518383102141d8229b11efb3da53",
+      "ranking.csv": "8f08d525ab1176ff243038ee6588b8bf7048e166450f97800ceab786f5f39929"
+    }
+  },
+  "fontes": [
+    {
+      "papel": "Carteira teórica do Índice de Fundos Imobiliários (IFIX) (B3, indexProxy/GetPortfolioDay)",
+      "url": "https://sistemaswebb3-listados.b3.com.br/indexProxy/indexCall/GetPortfolioDay/eyJsYW5ndWFnZSI6InB0LWJyIiwicGFnZU51bWJlciI6MSwicGFnZVNpemUiOjIwMCwiaW5kZXgiOiJJRklYIiwic2VnbWVudCI6IjEifQ==",
+      "sha256": "e3dd12ccc45e458a8b2c60d65e3563572d0bb8a6305e84bd63febc4bd850b43a",
+      "bytes": 12274,
+      "baixadoEm": "2026-12-01T18:05:31.394Z",
+      "dataDaCarteira": "2026-12-01"
+    },
+    {
+      "papel": "Histórico diário (B3, Boletim de Preços BVBG.086): cotação e volume (informativos)",
+      "url": "historico/fiis.json (neste repositório)",
+      "arquivo": "fiis.json",
+      "bytes": 426800,
+      "sha256": "1cf79977313c5beff31a2050789a1b981049eee2dc8868faca467b98b1b21b21",
+      "ultimoPregao": "2026-11-30"
+    },
+    {
+      "papel": "Segmento dos FIIs (job de FIIs)",
+      "url": "webapp-src/src/data/rendimentosFii.json (neste repositório)",
+      "arquivo": "rendimentosFii.json",
+      "bytes": 77162,
+      "sha256": "1d5e8c7b368038d2e724701ba3af21f5c4a3ff62ce3c1163b2bcf72140078a07"
+    }
+  ],
+  "contagens": {
+    "universo": 94,
+    "elegiveis": 94,
+    "exclusoes": 0
+  },
+  "publicadoNoApp": true
+}
