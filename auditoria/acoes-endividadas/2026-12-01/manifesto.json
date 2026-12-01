@@ -1,0 +1,88 @@
+{
+  "esquema": 1,
+  "versaoMetodologia": "1.1.0",
+  "geradoEm": "2026-12-01T19:56:35.099Z",
+  "dataExecucao": "2026-12-01",
+  "dataPrecos": "2026-11-30",
+  "dataCorte": "2026-11-30",
+  "origemInsumos": "auditoria/acoes-baratas/2026-11-30",
+  "ambiente": {
+    "node": "v22.23.5",
+    "plataforma": "linux",
+    "commit": "ec379e1a822554361a15339ca7788433815dfbb2",
+    "execucao": "46731998670"
+  },
+  "codigo": {
+    "calculoSha256": "37d26cf294689f4f78875dd23bfd6500373265e58482aa55c60c2d2c22bfcef2",
+    "endividadasSha256": "8799c2fad71d19237afd6055f67edce59872e3a8b6d6400bc1a310de64103f13",
+    "baseSha256": "a74e0604268ee993f37f22c62e0a2549dcc99371c829bc2d625f9cc1573d7d24"
+  },
+  "hashes": {
+    "config": "e8f089bcce1bda9a815d3b7e05fd86e7e743768be098abcd2ee67e50b24fee7c",
+    "insumos": "20576c6be2f2290f7c24aab104d6c662288d9a8e8b95d444348ee850909a5259",
+    "resultado": "273eb31fcdcd33443ecec6dfdc345ab53c65b82d7d4d66c188322b9f8d4e2701",
+    "memoria": "68c7089796189477cb4c9e96d26d4ae2266d472e4a7f80079dfd803b0e3aba81",
+    "arquivos": {
+      "insumos.json.gz": "404cfe7ab10aed2e9401e6b5edeb83bc29d6c711034dd453040634a878c27cff",
+      "config.json": "da6c4aca6080a80978324a1baf6b2e962f77ade812c412008b123063143c65cd",
+      "config-base.json": "68da7bb4b0117b573fbdfaa3b228c0d38210694168365ef793adf124a0aef572",
+      "resultado.json": "a65cdc9ca1dcad060cdd1d1bddc8142104e3ab1c970716c8408d113df16b158a",
+      "memoria-de-calculo.json.gz": "c381fabdb2ab055a5195db9240ad1f0ee34cef44a602b1ec6fd1a2768cb68eb9",
+      "ranking.csv": "b523b250f35a6dd16da6174ede5c6affa9b531b42b8f8f76652f801595a05e62",
+      "sem-ebitda-positivo.csv": "2413192234c628c31faa56898ba2ef0326774f911a80e1082bd0e194ae806c17",
+      "exclusoes.csv": "c7850f9a796fcac5bad6caee3d2f7e62e44fb66f8402127b21c5ddbeb24a9365"
+    }
+  },
+  "fontes": [
+    {
+      "papel": "Insumos congelados da auditoria completa das ações baratas (demonstrações da CVM)",
+      "url": "auditoria/acoes-baratas/2026-11-30/insumos.json.gz (neste repositório)",
+      "sha256": "404cfe7ab10aed2e9401e6b5edeb83bc29d6c711034dd453040634a878c27cff"
+    },
+    {
+      "papel": "Histórico de preços da B3 (Boletim BVBG.086)",
+      "url": "historico/acoes.json (neste repositório)",
+      "ultimoPregao": "2026-11-30"
+    }
+  ],
+  "contagens": {
+    "universo": 229,
+    "avaliadas": 130,
+    "noRanking": 112,
+    "semEbitdaPositivo": 0,
+    "exclusoes": 117,
+    "etapas": [
+      {
+        "id": "universo",
+        "descricao": "Setor fora do escopo (bancos, seguros, bolsa/holdings), duplicidade econômica, empresa sem CNPJ mapeado ou sem preço",
+        "entram": 229,
+        "saem": 53
+      },
+      {
+        "id": "liquidez",
+        "descricao": "Liquidez média diária do emissor abaixo de R$ 3.000.000 (21 pregões)",
+        "entram": 176,
+        "saem": 45
+      },
+      {
+        "id": "dados_contabeis",
+        "descricao": "Demonstrações da CVM completas, atuais e coerentes (balanço fecha, DRE fecha, descrição das contas, capital plausível)",
+        "entram": 131,
+        "saem": 1
+      },
+      {
+        "id": "endividamento",
+        "descricao": "Sem EBITDA calculável (DVA sem a linha de depreciação) ou com caixa maior que a dívida (dívida líquida ≤ 0)",
+        "entram": 130,
+        "saem": 18
+      },
+      {
+        "id": "ranking",
+        "descricao": "Dívida líquida ÷ EBITDA, ordem decrescente (EBITDA positivo); EBITDA zero ou negativo vai para a lista à parte",
+        "entram": 112,
+        "saem": 0
+      }
+    ]
+  },
+  "publicadoNoApp": true
+}

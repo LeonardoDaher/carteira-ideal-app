@@ -1,16 +1,16 @@
 {
   "publicado": true,
   "versaoMetodologia": "1.1.0",
-  "geradoEm": "2026-11-28T10:55:16.127Z",
-  "dataExecucao": "2026-11-28",
-  "dataPrecos": "2026-11-27",
-  "dataCorte": "2026-10-30",
-  "pastaAuditoria": "auditoria/acoes-endividadas/2026-11-03",
-  "hashResultado": "0cc3e30c1946eba859320ca8b68dc3a42ee45dcb793170568f84e8f6192338ff",
-  "hashInsumos": "4b32638dacf573c512369b33f34407f4182759e257b5e7103423d30d30ae798e",
+  "geradoEm": "2026-12-01T19:56:35.099Z",
+  "dataExecucao": "2026-12-01",
+  "dataPrecos": "2026-11-30",
+  "dataCorte": "2026-11-30",
+  "pastaAuditoria": "auditoria/acoes-endividadas/2026-12-01",
+  "hashResultado": "273eb31fcdcd33443ecec6dfdc345ab53c65b82d7d4d66c188322b9f8d4e2701",
+  "hashInsumos": "20576c6be2f2290f7c24aab104d6c662288d9a8e8b95d444348ee850909a5259",
   "hashConfig": "e8f089bcce1bda9a815d3b7e05fd86e7e743768be098abcd2ee67e50b24fee7c",
-  "modoAuditoria": "diaria",
-  "auditoriaCompletaEm": "2026-11-03",
+  "modoAuditoria": "completa",
+  "auditoriaCompletaEm": "2026-12-01",
   "tamanhoDaLista": 15,
   "universo": 229,
   "avaliadas": 130,
@@ -27,22 +27,22 @@
     ]
   },
   "contagens": {
-    "ranking": 110,
+    "ranking": 112,
     "semEbitdaPositivo": 0,
-    "exclusoes": 119
+    "exclusoes": 117
   },
   "etapas": [
     {
       "id": "universo",
       "descricao": "Setor fora do escopo (bancos, seguros, bolsa/holdings), duplicidade econômica, empresa sem CNPJ mapeado ou sem preço",
       "entram": 229,
-      "saem": 52
+      "saem": 53
     },
     {
       "id": "liquidez",
       "descricao": "Liquidez média diária do emissor abaixo de R$ 3.000.000 (21 pregões)",
-      "entram": 177,
-      "saem": 46
+      "entram": 176,
+      "saem": 45
     },
     {
       "id": "dados_contabeis",
@@ -54,162 +54,232 @@
       "id": "endividamento",
       "descricao": "Sem EBITDA calculável (DVA sem a linha de depreciação) ou com caixa maior que a dívida (dívida líquida ≤ 0)",
       "entram": 130,
-      "saem": 20
+      "saem": 18
     },
     {
       "id": "ranking",
       "descricao": "Dívida líquida ÷ EBITDA, ordem decrescente (EBITDA positivo); EBITDA zero ou negativo vai para a lista à parte",
-      "entram": 110,
+      "entram": 112,
       "saem": 0
     }
   ],
   "ranking": [
     {
-      "ticker": "AGRO3",
-      "nome": "BrasilAgro",
-      "setor": "Agronegócio, açúcar e etanol",
-      "cotacao": 17.46,
-      "dataCotacao": "2026-11-27",
-      "dlEbitda": 35.2712,
-      "dividaLiquida": 1247013000,
-      "dividaBruta": 1431865000,
-      "caixa": 184852000,
-      "ebitda": 35355000,
-      "ebitAjustado": -44185000,
-      "plControladores": 2025309000,
-      "mktcap": 1739285879.22,
-      "coberturaJuros": -0.0748,
+      "ticker": "AMER3",
+      "nome": "Americanas",
+      "setor": "Varejo de eletro, móveis e e-commerce",
+      "cotacao": 4.28,
+      "dataCotacao": "2026-11-30",
+      "dlEbitda": 11.7125,
+      "dividaLiquida": 1874000000,
+      "dividaBruta": 2328000000,
+      "caixa": 454000000,
+      "ebitda": 160000000,
+      "ebitAjustado": -580000000,
+      "plControladores": 3804000000,
+      "mktcap": 857049567.28,
+      "coberturaJuros": -0.5202,
       "semDespesaFinanceira": false,
       "alertas": [],
       "demonstracao": {
-        "doc": "DFP",
-        "dtRefer": "2026-06-30",
-        "dtReceb": "2026-09-03",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=161221",
+        "doc": "ITR",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-11-11",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162351",
         "consolidacao": "consolidada"
       },
       "calculo": {
         "dividaCurta": {
           "cd": "2.01.04",
-          "valor": 558631000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 206000000,
+          "formula": "saldo em 2026-09-30"
         },
         "dividaLonga": {
           "cd": "2.02.01",
-          "valor": 873234000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 2122000000,
+          "formula": "saldo em 2026-09-30"
         },
         "caixaEEquivalentes": {
           "cd": "1.01.01",
-          "valor": 168499000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 266000000,
+          "formula": "saldo em 2026-09-30"
         },
         "aplicacoesFinanceiras": {
           "cd": "1.01.02",
-          "valor": 16353000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 188000000,
+          "formula": "saldo em 2026-09-30"
         },
         "ebit": {
           "cd": "3.05",
-          "valor": -52924000,
-          "formula": "exercício 2026 (12 meses, DFP)"
+          "valor": -248000000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "depreciacaoEAmortizacao": {
           "cd": "7.04.01",
-          "valor": -79540000,
-          "formula": "exercício 2026 (12 meses, DFP)"
+          "valor": -740000000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "ebitAjustado": {
-          "formula": "EBIT (3.05) + equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
-          "valor": -44185000
+          "formula": "EBIT (3.05) + equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) − outras despesas operacionais (3.04.05)",
+          "valor": -580000000
         },
         "ebitda": {
           "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 35355000
+          "valor": 160000000
         },
         "dividaLiquida": {
           "formula": "dívida bruta − caixa",
-          "valor": 1247013000
+          "valor": 1874000000
         }
       },
       "posicao": 1
     },
     {
-      "ticker": "AMER3",
-      "nome": "Americanas",
-      "setor": "Varejo de eletro, móveis e e-commerce",
-      "cotacao": 4.18,
-      "dataCotacao": "2026-11-27",
-      "dlEbitda": 24.2286,
-      "dividaLiquida": 1696000000,
-      "dividaBruta": 2152000000,
-      "caixa": 456000000,
-      "ebitda": 70000000,
-      "ebitAjustado": -697000000,
-      "plControladores": 4155000000,
-      "mktcap": 837024956.9,
-      "coberturaJuros": -0.6174,
+      "ticker": "LOGG3",
+      "nome": "LOG Commercial Properties",
+      "setor": "Shoppings e imóveis comerciais",
+      "cotacao": 22.26,
+      "dataCotacao": "2026-11-30",
+      "dlEbitda": 11.2996,
+      "dividaLiquida": 2118899000,
+      "dividaBruta": 2157235000,
+      "caixa": 38336000,
+      "ebitda": 187520000,
+      "ebitAjustado": 181714000,
+      "plControladores": 3618699000,
+      "mktcap": 1937710740,
+      "coberturaJuros": 0.581,
       "semDespesaFinanceira": false,
       "alertas": [],
       "demonstracao": {
         "doc": "ITR",
-        "dtRefer": "2026-06-30",
-        "dtReceb": "2026-08-12",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=160550",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-11-09",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162143",
         "consolidacao": "consolidada"
       },
       "calculo": {
         "dividaCurta": {
           "cd": "2.01.04",
-          "valor": 13000000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 452682000,
+          "formula": "saldo em 2026-09-30"
         },
         "dividaLonga": {
           "cd": "2.02.01",
-          "valor": 2139000000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 1704553000,
+          "formula": "saldo em 2026-09-30"
         },
         "caixaEEquivalentes": {
           "cd": "1.01.01",
-          "valor": 267000000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 23026000,
+          "formula": "saldo em 2026-09-30"
         },
         "aplicacoesFinanceiras": {
           "cd": "1.01.02",
-          "valor": 189000000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 15310000,
+          "formula": "saldo em 2026-09-30"
         },
         "ebit": {
           "cd": "3.05",
-          "valor": 234000000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": 586257000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "depreciacaoEAmortizacao": {
           "cd": "7.04.01",
-          "valor": -767000000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": -5806000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "ebitAjustado": {
-          "formula": "EBIT (3.05) + equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) − outras despesas operacionais (3.04.05)",
-          "valor": -697000000
+          "formula": "EBIT (3.05) − equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) − outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
+          "valor": 181714000
         },
         "ebitda": {
           "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 70000000
+          "valor": 187520000
         },
         "dividaLiquida": {
           "formula": "dívida bruta − caixa",
-          "valor": 1696000000
+          "valor": 2118899000
         }
       },
       "posicao": 2
     },
     {
+      "ticker": "AGRO3",
+      "nome": "BrasilAgro",
+      "setor": "Agronegócio, açúcar e etanol",
+      "cotacao": 17.03,
+      "dataCotacao": "2026-11-30",
+      "dlEbitda": 10.7036,
+      "dividaLiquida": 1192278000,
+      "dividaBruta": 1487440000,
+      "caixa": 295162000,
+      "ebitda": 111390000,
+      "ebitAjustado": 34466000,
+      "plControladores": 2026369000,
+      "mktcap": 1696451232.71,
+      "coberturaJuros": 0.0726,
+      "semDespesaFinanceira": false,
+      "alertas": [],
+      "demonstracao": {
+        "doc": "ITR",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-11-03",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=161952",
+        "consolidacao": "consolidada"
+      },
+      "calculo": {
+        "dividaCurta": {
+          "cd": "2.01.04",
+          "valor": 594739000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "dividaLonga": {
+          "cd": "2.02.01",
+          "valor": 892701000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "caixaEEquivalentes": {
+          "cd": "1.01.01",
+          "valor": 277787000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "aplicacoesFinanceiras": {
+          "cd": "1.01.02",
+          "valor": 17375000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "ebit": {
+          "cd": "3.05",
+          "valor": 21924000,
+          "formula": "exercício 2026-06-30 + acumulado 2026-07-01→2026-09-30 − acumulado 2025-07-01→2025-09-30"
+        },
+        "depreciacaoEAmortizacao": {
+          "cd": "7.04.01",
+          "valor": -76924000,
+          "formula": "exercício 2026-06-30 + acumulado 2026-07-01→2026-09-30 − acumulado 2025-07-01→2025-09-30"
+        },
+        "ebitAjustado": {
+          "formula": "EBIT (3.05) + equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
+          "valor": 34466000
+        },
+        "ebitda": {
+          "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
+          "valor": 111390000
+        },
+        "dividaLiquida": {
+          "formula": "dívida bruta − caixa",
+          "valor": 1192278000
+        }
+      },
+      "posicao": 3
+    },
+    {
       "ticker": "ONCO3",
       "nome": "Oncoclínicas",
       "setor": "Hospitais, planos e diagnósticos",
-      "cotacao": 0.66,
-      "dataCotacao": "2026-11-27",
+      "cotacao": 0.63,
+      "dataCotacao": "2026-11-30",
       "dlEbitda": 9.7035,
       "dividaLiquida": 3671814000,
       "dividaBruta": 3817084000,
@@ -217,7 +287,7 @@
       "ebitda": 378400000,
       "ebitAjustado": 84222000,
       "plControladores": 16457000,
-      "mktcap": 740928001.44,
+      "mktcap": 707249455.92,
       "coberturaJuros": 0.0602,
       "semDespesaFinanceira": false,
       "alertas": [
@@ -274,144 +344,74 @@
           "valor": 3671814000
         }
       },
-      "posicao": 3
-    },
-    {
-      "ticker": "LOGG3",
-      "nome": "LOG Commercial Properties",
-      "setor": "Shoppings e imóveis comerciais",
-      "cotacao": 21.98,
-      "dataCotacao": "2026-11-27",
-      "dlEbitda": 8.6103,
-      "dividaLiquida": 1700745000,
-      "dividaBruta": 2130316000,
-      "caixa": 429571000,
-      "ebitda": 197525000,
-      "ebitAjustado": 191662000,
-      "plControladores": 3519573000,
-      "mktcap": 1921953180,
-      "coberturaJuros": 0.5668,
-      "semDespesaFinanceira": false,
-      "alertas": [],
-      "demonstracao": {
-        "doc": "ITR",
-        "dtRefer": "2026-06-30",
-        "dtReceb": "2026-08-06",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=160248",
-        "consolidacao": "consolidada"
-      },
-      "calculo": {
-        "dividaCurta": {
-          "cd": "2.01.04",
-          "valor": 550269000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "dividaLonga": {
-          "cd": "2.02.01",
-          "valor": 1580047000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "caixaEEquivalentes": {
-          "cd": "1.01.01",
-          "valor": 250199000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "aplicacoesFinanceiras": {
-          "cd": "1.01.02",
-          "valor": 179372000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "ebit": {
-          "cd": "3.05",
-          "valor": 599921000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
-        },
-        "depreciacaoEAmortizacao": {
-          "cd": "7.04.01",
-          "valor": -5863000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
-        },
-        "ebitAjustado": {
-          "formula": "EBIT (3.05) − equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) − outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
-          "valor": 191662000
-        },
-        "ebitda": {
-          "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 197525000
-        },
-        "dividaLiquida": {
-          "formula": "dívida bruta − caixa",
-          "valor": 1700745000
-        }
-      },
       "posicao": 4
     },
     {
-      "ticker": "BRKM5",
-      "nome": "Braskem",
-      "setor": "Química e petroquímica",
-      "cotacao": 2.03,
-      "dataCotacao": "2026-11-27",
-      "dlEbitda": 7.5729,
-      "dividaLiquida": 43408000000,
-      "dividaBruta": 49336000000,
-      "caixa": 5928000000,
-      "ebitda": 5732000000,
-      "ebitAjustado": 1158000000,
-      "plControladores": -12586000000,
-      "mktcap": 2083550504.96,
-      "coberturaJuros": 0.3037,
+      "ticker": "EVEN3",
+      "nome": "Even",
+      "setor": "Construção civil e incorporação",
+      "cotacao": 3.57,
+      "dataCotacao": "2026-11-30",
+      "dlEbitda": 6.6385,
+      "dividaLiquida": 738881000,
+      "dividaBruta": 1471234000,
+      "caixa": 732353000,
+      "ebitda": 111303000,
+      "ebitAjustado": 106843000,
+      "plControladores": 1944757000,
+      "mktcap": 708304486.26,
+      "coberturaJuros": 2.4296,
       "semDespesaFinanceira": false,
       "alertas": [],
       "demonstracao": {
         "doc": "ITR",
-        "dtRefer": "2026-06-30",
-        "dtReceb": "2026-08-14",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=160732",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-11-12",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162412",
         "consolidacao": "consolidada"
       },
       "calculo": {
         "dividaCurta": {
           "cd": "2.01.04",
-          "valor": 9100000000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 225974000,
+          "formula": "saldo em 2026-09-30"
         },
         "dividaLonga": {
           "cd": "2.02.01",
-          "valor": 40236000000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 1245260000,
+          "formula": "saldo em 2026-09-30"
         },
         "caixaEEquivalentes": {
           "cd": "1.01.01",
-          "valor": 3931000000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 666000,
+          "formula": "saldo em 2026-09-30"
         },
         "aplicacoesFinanceiras": {
           "cd": "1.01.02",
-          "valor": 1997000000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 731687000,
+          "formula": "saldo em 2026-09-30"
         },
         "ebit": {
           "cd": "3.05",
-          "valor": 2261000000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": 119319000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "depreciacaoEAmortizacao": {
           "cd": "7.04.01",
-          "valor": -4574000000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": -4460000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "ebitAjustado": {
-          "formula": "EBIT (3.05) + equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) − outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
-          "valor": 1158000000
+          "formula": "EBIT (3.05) − equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) − outras despesas operacionais (3.04.05)",
+          "valor": 106843000
         },
         "ebitda": {
           "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 5732000000
+          "valor": 111303000
         },
         "dividaLiquida": {
           "formula": "dívida bruta − caixa",
-          "valor": 43408000000
+          "valor": 738881000
         }
       },
       "posicao": 5
@@ -420,148 +420,218 @@
       "ticker": "AURE3",
       "nome": "Auren Energia",
       "setor": "Energia elétrica: geração",
-      "cotacao": 13.16,
-      "dataCotacao": "2026-11-27",
-      "dlEbitda": 7.5298,
-      "dividaLiquida": 20015416000,
-      "dividaBruta": 23654224000,
-      "caixa": 3638808000,
-      "ebitda": 2658146000,
-      "ebitAjustado": 1105142000,
-      "plControladores": 11507333000,
-      "mktcap": 13747396600,
-      "coberturaJuros": 0.3123,
+      "cotacao": 13.28,
+      "dataCotacao": "2026-11-30",
+      "dlEbitda": 6.4886,
+      "dividaLiquida": 19955350000,
+      "dividaBruta": 23487723000,
+      "caixa": 3532373000,
+      "ebitda": 3075433000,
+      "ebitAjustado": 1526368000,
+      "plControladores": 11557190000,
+      "mktcap": 13872752800,
+      "coberturaJuros": 0.483,
       "semDespesaFinanceira": false,
       "alertas": [],
       "demonstracao": {
         "doc": "ITR",
-        "dtRefer": "2026-06-30",
-        "dtReceb": "2026-08-05",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=160171",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-11-10",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162234",
         "consolidacao": "consolidada"
       },
       "calculo": {
         "dividaCurta": {
           "cd": "2.01.04",
-          "valor": 1936154000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 1784578000,
+          "formula": "saldo em 2026-09-30"
         },
         "dividaLonga": {
           "cd": "2.02.01",
-          "valor": 21718070000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 21703145000,
+          "formula": "saldo em 2026-09-30"
         },
         "caixaEEquivalentes": {
           "cd": "1.01.01",
-          "valor": 2949774000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 3184271000,
+          "formula": "saldo em 2026-09-30"
         },
         "aplicacoesFinanceiras": {
           "cd": "1.01.02",
-          "valor": 689034000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 348102000,
+          "formula": "saldo em 2026-09-30"
         },
         "ebit": {
           "cd": "3.05",
-          "valor": 1604331000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": 1970005000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "depreciacaoEAmortizacao": {
           "cd": "7.04.01",
-          "valor": -1553004000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": -1549065000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "ebitAjustado": {
           "formula": "EBIT (3.05) − equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) − outras despesas operacionais (3.04.05)",
-          "valor": 1105142000
+          "valor": 1526368000
         },
         "ebitda": {
           "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 2658146000
+          "valor": 3075433000
         },
         "dividaLiquida": {
           "formula": "dívida bruta − caixa",
-          "valor": 20015416000
+          "valor": 19955350000
         }
       },
       "posicao": 6
     },
     {
-      "ticker": "TTEN3",
-      "nome": "3tentos",
-      "setor": "Agronegócio, açúcar e etanol",
-      "cotacao": 11.81,
-      "dataCotacao": "2026-11-27",
-      "dlEbitda": 6.9087,
-      "dividaLiquida": 3699114000,
-      "dividaBruta": 5121164000,
-      "caixa": 1422050000,
-      "ebitda": 535432000,
-      "ebitAjustado": 390812000,
-      "plControladores": 5000523000,
-      "mktcap": 5910201679.07,
-      "coberturaJuros": 1.0806,
+      "ticker": "OPCT3",
+      "nome": "OceanPact",
+      "setor": "Petróleo e gás",
+      "cotacao": 8.89,
+      "dataCotacao": "2026-11-30",
+      "dlEbitda": 6.46,
+      "dividaLiquida": 5066654000,
+      "dividaBruta": 5732578000,
+      "caixa": 665924000,
+      "ebitda": 784315000,
+      "ebitAjustado": 403143000,
+      "plControladores": 3935532000,
+      "mktcap": 4211376916.32,
+      "coberturaJuros": 1.121,
       "semDespesaFinanceira": false,
       "alertas": [],
       "demonstracao": {
         "doc": "ITR",
-        "dtRefer": "2026-06-30",
-        "dtReceb": "2026-08-13",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=160613",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-11-09",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162193",
         "consolidacao": "consolidada"
       },
       "calculo": {
         "dividaCurta": {
           "cd": "2.01.04",
-          "valor": 2162826000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 1266320000,
+          "formula": "saldo em 2026-09-30"
         },
         "dividaLonga": {
           "cd": "2.02.01",
-          "valor": 2958338000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 4466258000,
+          "formula": "saldo em 2026-09-30"
         },
         "caixaEEquivalentes": {
           "cd": "1.01.01",
-          "valor": 1309345000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 394357000,
+          "formula": "saldo em 2026-09-30"
         },
         "aplicacoesFinanceiras": {
           "cd": "1.01.02",
-          "valor": 112705000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 271567000,
+          "formula": "saldo em 2026-09-30"
         },
         "ebit": {
           "cd": "3.05",
-          "valor": 362191000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": 373064000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "depreciacaoEAmortizacao": {
           "cd": "7.04.01",
-          "valor": -144620000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": -381172000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "ebitAjustado": {
           "formula": "EBIT (3.05) + equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) − outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
-          "valor": 390812000
+          "valor": 403143000
         },
         "ebitda": {
           "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 535432000
+          "valor": 784315000
         },
         "dividaLiquida": {
           "formula": "dívida bruta − caixa",
-          "valor": 3699114000
+          "valor": 5066654000
         }
       },
       "posicao": 7
     },
     {
+      "ticker": "BRKM5",
+      "nome": "Braskem",
+      "setor": "Química e petroquímica",
+      "cotacao": 1.98,
+      "dataCotacao": "2026-11-30",
+      "dlEbitda": 6.1103,
+      "dividaLiquida": 44550000000,
+      "dividaBruta": 52405000000,
+      "caixa": 7855000000,
+      "ebitda": 7291000000,
+      "ebitAjustado": 2580000000,
+      "plControladores": -13616000000,
+      "mktcap": 2061756862.04,
+      "coberturaJuros": 0.5981,
+      "semDespesaFinanceira": false,
+      "alertas": [],
+      "demonstracao": {
+        "doc": "ITR",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-11-12",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162480",
+        "consolidacao": "consolidada"
+      },
+      "calculo": {
+        "dividaCurta": {
+          "cd": "2.01.04",
+          "valor": 52400000000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "dividaLonga": {
+          "cd": "2.02.01",
+          "valor": 5000000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "caixaEEquivalentes": {
+          "cd": "1.01.01",
+          "valor": 6010000000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "aplicacoesFinanceiras": {
+          "cd": "1.01.02",
+          "valor": 1845000000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "ebit": {
+          "cd": "3.05",
+          "valor": 4574000000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
+        },
+        "depreciacaoEAmortizacao": {
+          "cd": "7.04.01",
+          "valor": -4711000000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
+        },
+        "ebitAjustado": {
+          "formula": "EBIT (3.05) + equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) − outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
+          "valor": 2580000000
+        },
+        "ebitda": {
+          "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
+          "valor": 7291000000
+        },
+        "dividaLiquida": {
+          "formula": "dívida bruta − caixa",
+          "valor": 44550000000
+        }
+      },
+      "posicao": 8
+    },
+    {
       "ticker": "CAML3",
       "nome": "Camil",
       "setor": "Alimentos e bebidas",
-      "cotacao": 5.46,
-      "dataCotacao": "2026-11-27",
+      "cotacao": 5.51,
+      "dataCotacao": "2026-11-30",
       "dlEbitda": 5.7621,
       "dividaLiquida": 4371318000,
       "dividaBruta": 6225035000,
@@ -569,7 +639,7 @@
       "ebitda": 758632000,
       "ebitAjustado": 463345000,
       "plControladores": 3051642000,
-      "mktcap": 1862248926.72,
+      "mktcap": 1879302488.32,
       "coberturaJuros": 0.4963,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -624,494 +694,424 @@
           "valor": 4371318000
         }
       },
-      "posicao": 8
-    },
-    {
-      "ticker": "ECOR3",
-      "nome": "Ecorodovias",
-      "setor": "Transporte e infraestrutura",
-      "cotacao": 7.72,
-      "dataCotacao": "2026-11-27",
-      "dlEbitda": 4.2817,
-      "dividaLiquida": 23724203000,
-      "dividaBruta": 28851494000,
-      "caixa": 5127291000,
-      "ebitda": 5540793000,
-      "ebitAjustado": 3921017000,
-      "plControladores": 4113688000,
-      "mktcap": 5370194120,
-      "coberturaJuros": 1.1229,
-      "semDespesaFinanceira": false,
-      "alertas": [],
-      "demonstracao": {
-        "doc": "ITR",
-        "dtRefer": "2026-06-30",
-        "dtReceb": "2026-07-30",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=159824",
-        "consolidacao": "consolidada"
-      },
-      "calculo": {
-        "dividaCurta": {
-          "cd": "2.01.04",
-          "valor": 896052000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "dividaLonga": {
-          "cd": "2.02.01",
-          "valor": 27955442000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "caixaEEquivalentes": {
-          "cd": "1.01.01",
-          "valor": 3205802000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "aplicacoesFinanceiras": {
-          "cd": "1.01.02",
-          "valor": 1921489000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "ebit": {
-          "cd": "3.05",
-          "valor": 4146966000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
-        },
-        "depreciacaoEAmortizacao": {
-          "cd": "7.04.01",
-          "valor": -1619776000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
-        },
-        "ebitAjustado": {
-          "formula": "EBIT (3.05) + equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) − outras despesas operacionais (3.04.05)",
-          "valor": 3921017000
-        },
-        "ebitda": {
-          "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 5540793000
-        },
-        "dividaLiquida": {
-          "formula": "dívida bruta − caixa",
-          "valor": 23724203000
-        }
-      },
       "posicao": 9
-    },
-    {
-      "ticker": "HBRE3",
-      "nome": "HBR Realty",
-      "setor": "Shoppings e imóveis comerciais",
-      "cotacao": 1.28,
-      "dataCotacao": "2026-11-27",
-      "dlEbitda": 4.1576,
-      "dividaLiquida": 1549776000,
-      "dividaBruta": 1708548000,
-      "caixa": 158772000,
-      "ebitda": 372761000,
-      "ebitAjustado": 365892000,
-      "plControladores": 1783261000,
-      "mktcap": 131822202.88,
-      "coberturaJuros": 1.6775,
-      "semDespesaFinanceira": false,
-      "alertas": [],
-      "demonstracao": {
-        "doc": "ITR",
-        "dtRefer": "2026-06-30",
-        "dtReceb": "2026-08-06",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=160239",
-        "consolidacao": "consolidada"
-      },
-      "calculo": {
-        "dividaCurta": {
-          "cd": "2.01.04",
-          "valor": 188423000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "dividaLonga": {
-          "cd": "2.02.01",
-          "valor": 1520125000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "caixaEEquivalentes": {
-          "cd": "1.01.01",
-          "valor": 15871000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "aplicacoesFinanceiras": {
-          "cd": "1.01.02",
-          "valor": 142901000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "ebit": {
-          "cd": "3.05",
-          "valor": 367924000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
-        },
-        "depreciacaoEAmortizacao": {
-          "cd": "7.04.01",
-          "valor": -6869000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
-        },
-        "ebitAjustado": {
-          "formula": "EBIT (3.05) − equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
-          "valor": 365892000
-        },
-        "ebitda": {
-          "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 372761000
-        },
-        "dividaLiquida": {
-          "formula": "dívida bruta − caixa",
-          "valor": 1549776000
-        }
-      },
-      "posicao": 10
-    },
-    {
-      "ticker": "EQTL3",
-      "nome": "Equatorial",
-      "setor": "Energia elétrica: distribuição",
-      "cotacao": 38.46,
-      "dataCotacao": "2026-11-27",
-      "dlEbitda": 4.1328,
-      "dividaLiquida": 54149470000,
-      "dividaBruta": 63369492000,
-      "caixa": 9220022000,
-      "ebitda": 13102446000,
-      "ebitAjustado": 10132312000,
-      "plControladores": 26126664000,
-      "mktcap": 48268502836.5,
-      "coberturaJuros": 0.8428,
-      "semDespesaFinanceira": false,
-      "alertas": [],
-      "demonstracao": {
-        "doc": "ITR",
-        "dtRefer": "2026-06-30",
-        "dtReceb": "2026-08-12",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=160526",
-        "consolidacao": "consolidada"
-      },
-      "calculo": {
-        "dividaCurta": {
-          "cd": "2.01.04",
-          "valor": 3893131000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "dividaLonga": {
-          "cd": "2.02.01",
-          "valor": 59476361000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "caixaEEquivalentes": {
-          "cd": "1.01.01",
-          "valor": 5075274000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "aplicacoesFinanceiras": {
-          "cd": "1.01.02",
-          "valor": 4144748000,
-          "formula": "saldo em 2026-06-30"
-        },
-        "ebit": {
-          "cd": "3.05",
-          "valor": 8089375000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
-        },
-        "depreciacaoEAmortizacao": {
-          "cd": "7.04.01",
-          "valor": -2970134000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
-        },
-        "ebitAjustado": {
-          "formula": "EBIT (3.05) − equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
-          "valor": 10132312000
-        },
-        "ebitda": {
-          "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 13102446000
-        },
-        "dividaLiquida": {
-          "formula": "dívida bruta − caixa",
-          "valor": 54149470000
-        }
-      },
-      "posicao": 11
     },
     {
       "ticker": "TAEE11",
       "nome": "Taesa",
       "setor": "Energia elétrica: transmissão",
-      "cotacao": 41.29,
-      "dataCotacao": "2026-11-27",
-      "dlEbitda": 4.1279,
-      "dividaLiquida": 10413735000,
-      "dividaBruta": 10957895000,
-      "caixa": 544160000,
-      "ebitda": 2522791000,
-      "ebitAjustado": 2438663000,
-      "plControladores": 8070915000,
-      "mktcap": 14247475600,
-      "coberturaJuros": 1.9085,
+      "cotacao": 41.53,
+      "dataCotacao": "2026-11-30",
+      "dlEbitda": 5.094,
+      "dividaLiquida": 13324171000,
+      "dividaBruta": 13586328000,
+      "caixa": 262157000,
+      "ebitda": 2615669000,
+      "ebitAjustado": 2527654000,
+      "plControladores": 8224860000,
+      "mktcap": 14312423840,
+      "coberturaJuros": 1.9436,
       "semDespesaFinanceira": false,
       "alertas": [],
       "demonstracao": {
         "doc": "ITR",
-        "dtRefer": "2026-06-30",
-        "dtReceb": "2026-08-11",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=160451",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-11-11",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162336",
         "consolidacao": "consolidada"
       },
       "calculo": {
         "dividaCurta": {
           "cd": "2.01.04",
-          "valor": 185470000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 508299000,
+          "formula": "saldo em 2026-09-30"
         },
         "dividaLonga": {
           "cd": "2.02.01",
-          "valor": 10772425000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 13078029000,
+          "formula": "saldo em 2026-09-30"
         },
         "caixaEEquivalentes": {
           "cd": "1.01.01",
-          "valor": 208359000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 262157000,
+          "formula": "saldo em 2026-09-30"
         },
         "aplicacoesFinanceiras": {
           "cd": "1.01.02",
-          "valor": 335801000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 0,
+          "formula": "saldo em 2026-09-30"
         },
         "ebit": {
           "cd": "3.05",
-          "valor": 2909886000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": 2998959000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "depreciacaoEAmortizacao": {
           "cd": "7.04.01",
-          "valor": -84128000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": -88015000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "ebitAjustado": {
           "formula": "EBIT (3.05) − equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
-          "valor": 2438663000
+          "valor": 2527654000
         },
         "ebitda": {
           "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 2522791000
+          "valor": 2615669000
         },
         "dividaLiquida": {
           "formula": "dívida bruta − caixa",
-          "valor": 10413735000
+          "valor": 13324171000
+        }
+      },
+      "posicao": 10
+    },
+    {
+      "ticker": "SOJA3",
+      "nome": "Boa Safra Sementes",
+      "setor": "Agronegócio, açúcar e etanol",
+      "cotacao": 5.22,
+      "dataCotacao": "2026-11-30",
+      "dlEbitda": 4.6501,
+      "dividaLiquida": 1084949000,
+      "dividaBruta": 1927608000,
+      "caixa": 842659000,
+      "ebitda": 233318000,
+      "ebitAjustado": 187760000,
+      "plControladores": 1368756000,
+      "mktcap": 736343107.56,
+      "coberturaJuros": 0.5064,
+      "semDespesaFinanceira": false,
+      "alertas": [],
+      "demonstracao": {
+        "doc": "ITR",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-11-12",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162363",
+        "consolidacao": "consolidada"
+      },
+      "calculo": {
+        "dividaCurta": {
+          "cd": "2.01.04",
+          "valor": 162466000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "dividaLonga": {
+          "cd": "2.02.01",
+          "valor": 1765142000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "caixaEEquivalentes": {
+          "cd": "1.01.01",
+          "valor": 117115000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "aplicacoesFinanceiras": {
+          "cd": "1.01.02",
+          "valor": 725544000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "ebit": {
+          "cd": "3.05",
+          "valor": 187881000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
+        },
+        "depreciacaoEAmortizacao": {
+          "cd": "7.04.01",
+          "valor": -45558000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
+        },
+        "ebitAjustado": {
+          "formula": "EBIT (3.05) + equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) − outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
+          "valor": 187760000
+        },
+        "ebitda": {
+          "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
+          "valor": 233318000
+        },
+        "dividaLiquida": {
+          "formula": "dívida bruta − caixa",
+          "valor": 1084949000
+        }
+      },
+      "posicao": 11
+    },
+    {
+      "ticker": "ECOR3",
+      "nome": "Ecorodovias",
+      "setor": "Transporte e infraestrutura",
+      "cotacao": 8.24,
+      "dataCotacao": "2026-11-30",
+      "dlEbitda": 4.4748,
+      "dividaLiquida": 24650023000,
+      "dividaBruta": 30817882000,
+      "caixa": 6167859000,
+      "ebitda": 5508646000,
+      "ebitAjustado": 3904681000,
+      "plControladores": 4521071000,
+      "mktcap": 5731917040,
+      "coberturaJuros": 1.1407,
+      "semDespesaFinanceira": false,
+      "alertas": [],
+      "demonstracao": {
+        "doc": "ITR",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-11-09",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162149",
+        "consolidacao": "consolidada"
+      },
+      "calculo": {
+        "dividaCurta": {
+          "cd": "2.01.04",
+          "valor": 1761002000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "dividaLonga": {
+          "cd": "2.02.01",
+          "valor": 29056880000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "caixaEEquivalentes": {
+          "cd": "1.01.01",
+          "valor": 2982688000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "aplicacoesFinanceiras": {
+          "cd": "1.01.02",
+          "valor": 3185171000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "ebit": {
+          "cd": "3.05",
+          "valor": 3930512000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
+        },
+        "depreciacaoEAmortizacao": {
+          "cd": "7.04.01",
+          "valor": -1603965000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
+        },
+        "ebitAjustado": {
+          "formula": "EBIT (3.05) + equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) − outras despesas operacionais (3.04.05)",
+          "valor": 3904681000
+        },
+        "ebitda": {
+          "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
+          "valor": 5508646000
+        },
+        "dividaLiquida": {
+          "formula": "dívida bruta − caixa",
+          "valor": 24650023000
         }
       },
       "posicao": 12
     },
     {
-      "ticker": "TUPY3",
-      "nome": "Tupy",
-      "setor": "Máquinas, equipamentos e aeroespacial",
-      "cotacao": 20.64,
-      "dataCotacao": "2026-11-27",
-      "dlEbitda": 4.0814,
-      "dividaLiquida": 1904545000,
-      "dividaBruta": 3941316000,
-      "caixa": 2036771000,
-      "ebitda": 466639000,
-      "ebitAjustado": 88517000,
-      "plControladores": 2287507000,
-      "mktcap": 2705511840,
-      "coberturaJuros": 0.2042,
+      "ticker": "CSNA3",
+      "nome": "CSN",
+      "setor": "Siderurgia e metalurgia",
+      "cotacao": 4.01,
+      "dataCotacao": "2026-11-30",
+      "dlEbitda": 4.4602,
+      "dividaLiquida": 41692489000,
+      "dividaBruta": 52388529000,
+      "caixa": 10696040000,
+      "ebitda": 9347651000,
+      "ebitAjustado": 4930517000,
+      "plControladores": 10782827000,
+      "mktcap": 5317636727.47,
+      "coberturaJuros": 0.6843,
       "semDespesaFinanceira": false,
       "alertas": [],
       "demonstracao": {
         "doc": "ITR",
-        "dtRefer": "2026-06-30",
-        "dtReceb": "2026-08-06",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=160242",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-11-12",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162507",
         "consolidacao": "consolidada"
       },
       "calculo": {
         "dividaCurta": {
           "cd": "2.01.04",
-          "valor": 188508000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 9162560000,
+          "formula": "saldo em 2026-09-30"
         },
         "dividaLonga": {
           "cd": "2.02.01",
-          "valor": 3752808000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 43225969000,
+          "formula": "saldo em 2026-09-30"
         },
         "caixaEEquivalentes": {
           "cd": "1.01.01",
-          "valor": 2036771000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 10148951000,
+          "formula": "saldo em 2026-09-30"
         },
         "aplicacoesFinanceiras": {
           "cd": "1.01.02",
-          "valor": 0,
-          "formula": "saldo em 2026-06-30"
+          "valor": 547089000,
+          "formula": "saldo em 2026-09-30"
         },
         "ebit": {
           "cd": "3.05",
-          "valor": -359658000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": 1050535000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "depreciacaoEAmortizacao": {
           "cd": "7.04.01",
-          "valor": -378122000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": -4417134000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "ebitAjustado": {
-          "formula": "EBIT (3.05) + equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
-          "valor": 88517000
+          "formula": "EBIT (3.05) − equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) − outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
+          "valor": 4930517000
         },
         "ebitda": {
           "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 466639000
+          "valor": 9347651000
         },
         "dividaLiquida": {
           "formula": "dívida bruta − caixa",
-          "valor": 1904545000
+          "valor": 41692489000
         }
       },
       "posicao": 13
     },
     {
-      "ticker": "ORVR3",
-      "nome": "Orizon",
-      "setor": "Saneamento e resíduos",
-      "cotacao": 19.65,
-      "dataCotacao": "2026-11-27",
-      "dlEbitda": 4.0616,
-      "dividaLiquida": 2227039000,
-      "dividaBruta": 3762090000,
-      "caixa": 1535051000,
-      "ebitda": 548316000,
-      "ebitAjustado": 349456000,
-      "plControladores": 4851724000,
-      "mktcap": 10793666400,
-      "coberturaJuros": 1.0164,
+      "ticker": "HBRE3",
+      "nome": "HBR Realty",
+      "setor": "Shoppings e imóveis comerciais",
+      "cotacao": 1.43,
+      "dataCotacao": "2026-11-30",
+      "dlEbitda": 4.4039,
+      "dividaLiquida": 1680602000,
+      "dividaBruta": 1785783000,
+      "caixa": 105181000,
+      "ebitda": 381615000,
+      "ebitAjustado": 375053000,
+      "plControladores": 1754284000,
+      "mktcap": 147270117.28,
+      "coberturaJuros": 1.6893,
       "semDespesaFinanceira": false,
       "alertas": [],
       "demonstracao": {
         "doc": "ITR",
-        "dtRefer": "2026-06-30",
-        "dtReceb": "2026-08-14",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=160749",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-11-05",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162047",
         "consolidacao": "consolidada"
       },
       "calculo": {
         "dividaCurta": {
           "cd": "2.01.04",
-          "valor": 0,
-          "formula": "saldo em 2026-06-30"
+          "valor": 206254000,
+          "formula": "saldo em 2026-09-30"
         },
         "dividaLonga": {
           "cd": "2.02.01",
-          "valor": 3762090000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 1579529000,
+          "formula": "saldo em 2026-09-30"
         },
         "caixaEEquivalentes": {
           "cd": "1.01.01",
-          "valor": 1535051000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 10115000,
+          "formula": "saldo em 2026-09-30"
         },
         "aplicacoesFinanceiras": {
           "cd": "1.01.02",
-          "valor": 0,
-          "formula": "saldo em 2026-06-30"
+          "valor": 95066000,
+          "formula": "saldo em 2026-09-30"
         },
         "ebit": {
           "cd": "3.05",
-          "valor": 347764000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": 377997000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "depreciacaoEAmortizacao": {
           "cd": "7.04.01",
-          "valor": -198860000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": -6562000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "ebitAjustado": {
-          "formula": "EBIT (3.05) + equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) − outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
-          "valor": 349456000
+          "formula": "EBIT (3.05) − equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
+          "valor": 375053000
         },
         "ebitda": {
           "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 548316000
+          "valor": 381615000
         },
         "dividaLiquida": {
           "formula": "dívida bruta − caixa",
-          "valor": 2227039000
+          "valor": 1680602000
         }
       },
       "posicao": 14
     },
     {
-      "ticker": "MRVE3",
-      "nome": "MRV",
-      "setor": "Construção civil e incorporação",
-      "cotacao": 5.92,
-      "dataCotacao": "2026-11-27",
-      "dlEbitda": 3.9438,
-      "dividaLiquida": 8208109000,
-      "dividaBruta": 8646395000,
-      "caixa": 438286000,
-      "ebitda": 2081261000,
-      "ebitAjustado": 1846292000,
-      "plControladores": 4578040000,
-      "mktcap": 3331983200,
-      "coberturaJuros": 1.0339,
+      "ticker": "EQTL3",
+      "nome": "Equatorial",
+      "setor": "Energia elétrica: distribuição",
+      "cotacao": 38.85,
+      "dataCotacao": "2026-11-30",
+      "dlEbitda": 3.8797,
+      "dividaLiquida": 54691650000,
+      "dividaBruta": 64120886000,
+      "caixa": 9429236000,
+      "ebitda": 14096882000,
+      "ebitAjustado": 10888288000,
+      "plControladores": 26898916000,
+      "mktcap": 48690782738.85,
+      "coberturaJuros": 0.9472,
       "semDespesaFinanceira": false,
       "alertas": [],
       "demonstracao": {
         "doc": "ITR",
-        "dtRefer": "2026-06-30",
-        "dtReceb": "2026-08-12",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=160562",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-11-11",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=162294",
         "consolidacao": "consolidada"
       },
       "calculo": {
         "dividaCurta": {
           "cd": "2.01.04",
-          "valor": 1652319000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 4876946000,
+          "formula": "saldo em 2026-09-30"
         },
         "dividaLonga": {
           "cd": "2.02.01",
-          "valor": 6994076000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 59243940000,
+          "formula": "saldo em 2026-09-30"
         },
         "caixaEEquivalentes": {
           "cd": "1.01.01",
-          "valor": 438286000,
-          "formula": "saldo em 2026-06-30"
+          "valor": 4721141000,
+          "formula": "saldo em 2026-09-30"
         },
         "aplicacoesFinanceiras": {
           "cd": "1.01.02",
-          "valor": 0,
-          "formula": "saldo em 2026-06-30"
+          "valor": 4708095000,
+          "formula": "saldo em 2026-09-30"
         },
         "ebit": {
           "cd": "3.05",
-          "valor": 876223000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": 8595552000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "depreciacaoEAmortizacao": {
           "cd": "7.04.01",
-          "valor": -234969000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-06-30 − acumulado 2025-01-01→2025-06-30"
+          "valor": -3208594000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
         },
         "ebitAjustado": {
-          "formula": "EBIT (3.05) + equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
-          "valor": 1846292000
+          "formula": "EBIT (3.05) − equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
+          "valor": 10888288000
         },
         "ebitda": {
           "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 2081261000
+          "valor": 14096882000
         },
         "dividaLiquida": {
           "formula": "dívida bruta − caixa",
-          "valor": 8208109000
+          "valor": 54691650000
         }
       },
       "posicao": 15
@@ -1119,312 +1119,312 @@
   ],
   "restante": [
     {
-      "ticker": "CSNA3",
-      "nome": "CSN",
-      "setor": "Siderurgia e metalurgia",
+      "ticker": "SUZB3",
+      "nome": "Suzano",
+      "setor": "Papel, celulose e madeira",
       "posicao": 16,
-      "dlEbitda": 3.635
+      "dlEbitda": 3.8641
+    },
+    {
+      "ticker": "ISAE4",
+      "nome": "ISA Energia",
+      "setor": "Energia elétrica: transmissão",
+      "posicao": 17,
+      "dlEbitda": 3.7009
     },
     {
       "ticker": "KLBN11",
       "nome": "Klabin",
       "setor": "Papel, celulose e madeira",
-      "posicao": 17,
+      "posicao": 18,
       "dlEbitda": 3.6278
     },
     {
       "ticker": "CSAN3",
       "nome": "Cosan",
       "setor": "Petróleo e gás",
-      "posicao": 18,
-      "dlEbitda": 3.5793
-    },
-    {
-      "ticker": "SOJA3",
-      "nome": "Boa Safra Sementes",
-      "setor": "Agronegócio, açúcar e etanol",
       "posicao": 19,
-      "dlEbitda": 3.5656
+      "dlEbitda": 3.594
     },
     {
-      "ticker": "ISAE4",
-      "nome": "ISA Energia",
-      "setor": "Energia elétrica: transmissão",
+      "ticker": "ORVR3",
+      "nome": "Orizon",
+      "setor": "Saneamento e resíduos",
       "posicao": 20,
-      "dlEbitda": 3.5565
+      "dlEbitda": 3.585
     },
     {
-      "ticker": "AXIA3",
-      "nome": "Axia Energia (ex-Eletrobras)",
-      "setor": "Energia elétrica: geração",
+      "ticker": "MRVE3",
+      "nome": "MRV",
+      "setor": "Construção civil e incorporação",
       "posicao": 21,
-      "dlEbitda": 3.4694
-    },
-    {
-      "ticker": "SIMH3",
-      "nome": "Simpar",
-      "setor": "Locação de veículos e frotas",
-      "posicao": 22,
-      "dlEbitda": 3.4353
+      "dlEbitda": 3.5177
     },
     {
       "ticker": "ENEV3",
       "nome": "Eneva",
       "setor": "Energia elétrica: geração",
+      "posicao": 22,
+      "dlEbitda": 3.4237
+    },
+    {
+      "ticker": "SIMH3",
+      "nome": "Simpar",
+      "setor": "Locação de veículos e frotas",
       "posicao": 23,
-      "dlEbitda": 3.4222
-    },
-    {
-      "ticker": "SUZB3",
-      "nome": "Suzano",
-      "setor": "Papel, celulose e madeira",
-      "posicao": 24,
-      "dlEbitda": 3.3878
-    },
-    {
-      "ticker": "ENGI11",
-      "nome": "Energisa",
-      "setor": "Energia elétrica: distribuição",
-      "posicao": 25,
-      "dlEbitda": 3.3874
-    },
-    {
-      "ticker": "JSLG3",
-      "nome": "JSL",
-      "setor": "Transporte e infraestrutura",
-      "posicao": 26,
-      "dlEbitda": 3.3233
+      "dlEbitda": 3.4065
     },
     {
       "ticker": "EGIE3",
       "nome": "Engie Brasil",
       "setor": "Energia elétrica: geração",
-      "posicao": 27,
-      "dlEbitda": 3.3079
+      "posicao": 24,
+      "dlEbitda": 3.3502
     },
     {
-      "ticker": "MOTV3",
-      "nome": "Motiva (ex-CCR)",
+      "ticker": "JSLG3",
+      "nome": "JSL",
       "setor": "Transporte e infraestrutura",
-      "posicao": 28,
-      "dlEbitda": 3.2565
-    },
-    {
-      "ticker": "EVEN3",
-      "nome": "Even",
-      "setor": "Construção civil e incorporação",
-      "posicao": 29,
-      "dlEbitda": 3.2184
-    },
-    {
-      "ticker": "SLCE3",
-      "nome": "SLC Agrícola",
-      "setor": "Agronegócio, açúcar e etanol",
-      "posicao": 30,
-      "dlEbitda": 3.1139
-    },
-    {
-      "ticker": "ARML3",
-      "nome": "Armac",
-      "setor": "Locação de veículos e frotas",
-      "posicao": 31,
-      "dlEbitda": 2.9905
-    },
-    {
-      "ticker": "MOVI3",
-      "nome": "Movida",
-      "setor": "Locação de veículos e frotas",
-      "posicao": 32,
-      "dlEbitda": 2.9897
+      "posicao": 25,
+      "dlEbitda": 3.3233
     },
     {
       "ticker": "BEEF3",
       "nome": "Minerva",
       "setor": "Carnes e proteínas",
-      "posicao": 33,
-      "dlEbitda": 2.9865
+      "posicao": 26,
+      "dlEbitda": 3.2676
     },
     {
-      "ticker": "LIGT3",
-      "nome": "Light",
+      "ticker": "MOTV3",
+      "nome": "Motiva (ex-CCR)",
+      "setor": "Transporte e infraestrutura",
+      "posicao": 27,
+      "dlEbitda": 3.2565
+    },
+    {
+      "ticker": "ENGI11",
+      "nome": "Energisa",
       "setor": "Energia elétrica: distribuição",
-      "posicao": 34,
-      "dlEbitda": 2.9736
+      "posicao": 28,
+      "dlEbitda": 3.2404
     },
     {
-      "ticker": "VAMO3",
-      "nome": "Vamos",
-      "setor": "Locação de veículos e frotas",
-      "posicao": 35,
-      "dlEbitda": 2.9415
+      "ticker": "CLSC4",
+      "nome": "Celesc",
+      "setor": "Energia elétrica: distribuição",
+      "posicao": 29,
+      "dlEbitda": 3.2114
     },
     {
       "ticker": "ALUP11",
       "nome": "Alupar",
       "setor": "Energia elétrica: transmissão",
+      "posicao": 30,
+      "dlEbitda": 3.1288
+    },
+    {
+      "ticker": "TTEN3",
+      "nome": "3tentos",
+      "setor": "Agronegócio, açúcar e etanol",
+      "posicao": 31,
+      "dlEbitda": 3.0578
+    },
+    {
+      "ticker": "ARML3",
+      "nome": "Armac",
+      "setor": "Locação de veículos e frotas",
+      "posicao": 32,
+      "dlEbitda": 3.0187
+    },
+    {
+      "ticker": "MOVI3",
+      "nome": "Movida",
+      "setor": "Locação de veículos e frotas",
+      "posicao": 33,
+      "dlEbitda": 2.9897
+    },
+    {
+      "ticker": "VAMO3",
+      "nome": "Vamos",
+      "setor": "Locação de veículos e frotas",
+      "posicao": 34,
+      "dlEbitda": 2.9415
+    },
+    {
+      "ticker": "TUPY3",
+      "nome": "Tupy",
+      "setor": "Máquinas, equipamentos e aeroespacial",
+      "posicao": 35,
+      "dlEbitda": 2.8957
+    },
+    {
+      "ticker": "CPLE3",
+      "nome": "Copel",
+      "setor": "Energia elétrica: distribuição",
       "posicao": 36,
-      "dlEbitda": 2.9323
+      "dlEbitda": 2.7698
     },
     {
       "ticker": "RAPT4",
       "nome": "Randon",
       "setor": "Autopeças e veículos",
       "posicao": 37,
-      "dlEbitda": 2.9165
+      "dlEbitda": 2.7408
     },
     {
-      "ticker": "CPLE3",
-      "nome": "Copel",
-      "setor": "Energia elétrica: distribuição",
+      "ticker": "SLCE3",
+      "nome": "SLC Agrícola",
+      "setor": "Agronegócio, açúcar e etanol",
       "posicao": 38,
-      "dlEbitda": 2.8573
-    },
-    {
-      "ticker": "HBSA3",
-      "nome": "Hidrovias do Brasil",
-      "setor": "Transporte e infraestrutura",
-      "posicao": 39,
-      "dlEbitda": 2.7461
-    },
-    {
-      "ticker": "DASA3",
-      "nome": "Dasa",
-      "setor": "Hospitais, planos e diagnósticos",
-      "posicao": 40,
-      "dlEbitda": 2.6607
+      "dlEbitda": 2.7321
     },
     {
       "ticker": "CYRE3",
       "nome": "Cyrela",
       "setor": "Construção civil e incorporação",
-      "posicao": 41,
-      "dlEbitda": 2.6283
-    },
-    {
-      "ticker": "MYPK3",
-      "nome": "Iochpe-Maxion",
-      "setor": "Máquinas, equipamentos e aeroespacial",
-      "posicao": 42,
-      "dlEbitda": 2.5591
-    },
-    {
-      "ticker": "CMIG4",
-      "nome": "Cemig",
-      "setor": "Energia elétrica: transmissão",
-      "posicao": 43,
-      "dlEbitda": 2.5473
-    },
-    {
-      "ticker": "HAPV3",
-      "nome": "Hapvida",
-      "setor": "Hospitais, planos e diagnósticos",
-      "posicao": 44,
-      "dlEbitda": 2.525
-    },
-    {
-      "ticker": "ANIM3",
-      "nome": "Ânima",
-      "setor": "Educação",
-      "posicao": 45,
-      "dlEbitda": 2.5135
-    },
-    {
-      "ticker": "YDUQ3",
-      "nome": "Yduqs",
-      "setor": "Educação",
-      "posicao": 46,
-      "dlEbitda": 2.4887
-    },
-    {
-      "ticker": "CSMG3",
-      "nome": "Copasa",
-      "setor": "Saneamento e resíduos",
-      "posicao": 47,
-      "dlEbitda": 2.4178
-    },
-    {
-      "ticker": "RENT3",
-      "nome": "Localiza",
-      "setor": "Locação de veículos e frotas",
-      "posicao": 48,
-      "dlEbitda": 2.3422
-    },
-    {
-      "ticker": "DXCO3",
-      "nome": "Dexco",
-      "setor": "Materiais de construção e acabamento",
-      "posicao": 49,
-      "dlEbitda": 2.3255
+      "posicao": 39,
+      "dlEbitda": 2.6643
     },
     {
       "ticker": "UNIP6",
       "nome": "Unipar",
       "setor": "Química e petroquímica",
-      "posicao": 50,
-      "dlEbitda": 2.3227
+      "posicao": 40,
+      "dlEbitda": 2.6554
     },
     {
-      "ticker": "PRNR3",
-      "nome": "Priner",
-      "setor": "Serviços e locação de equipamentos",
-      "posicao": 51,
-      "dlEbitda": 2.292
+      "ticker": "HAPV3",
+      "nome": "Hapvida",
+      "setor": "Hospitais, planos e diagnósticos",
+      "posicao": 41,
+      "dlEbitda": 2.5991
     },
     {
-      "ticker": "SBSP3",
-      "nome": "Sabesp",
+      "ticker": "HBSA3",
+      "nome": "Hidrovias do Brasil",
+      "setor": "Transporte e infraestrutura",
+      "posicao": 42,
+      "dlEbitda": 2.5334
+    },
+    {
+      "ticker": "DASA3",
+      "nome": "Dasa",
+      "setor": "Hospitais, planos e diagnósticos",
+      "posicao": 43,
+      "dlEbitda": 2.503
+    },
+    {
+      "ticker": "LIGT3",
+      "nome": "Light",
+      "setor": "Energia elétrica: distribuição",
+      "posicao": 44,
+      "dlEbitda": 2.4136
+    },
+    {
+      "ticker": "CSMG3",
+      "nome": "Copasa",
       "setor": "Saneamento e resíduos",
-      "posicao": 52,
-      "dlEbitda": 2.2555
+      "posicao": 45,
+      "dlEbitda": 2.3928
     },
     {
       "ticker": "POSI3",
       "nome": "Positivo",
       "setor": "Hardware e eletrônicos",
-      "posicao": 53,
-      "dlEbitda": 2.2024
+      "posicao": 46,
+      "dlEbitda": 2.3901
+    },
+    {
+      "ticker": "AXIA3",
+      "nome": "Axia Energia (ex-Eletrobras)",
+      "setor": "Energia elétrica: geração",
+      "posicao": 47,
+      "dlEbitda": 2.3874
+    },
+    {
+      "ticker": "SBSP3",
+      "nome": "Sabesp",
+      "setor": "Saneamento e resíduos",
+      "posicao": 48,
+      "dlEbitda": 2.3644
+    },
+    {
+      "ticker": "MYPK3",
+      "nome": "Iochpe-Maxion",
+      "setor": "Máquinas, equipamentos e aeroespacial",
+      "posicao": 49,
+      "dlEbitda": 2.3525
     },
     {
       "ticker": "RAIL3",
       "nome": "Rumo",
       "setor": "Transporte e infraestrutura",
-      "posicao": 54,
-      "dlEbitda": 2.179
+      "posicao": 50,
+      "dlEbitda": 2.345
     },
     {
-      "ticker": "PNVL3",
-      "nome": "Panvel (Dimed)",
-      "setor": "Farmácias, higiene e beleza",
-      "posicao": 55,
-      "dlEbitda": 2.1749
+      "ticker": "CMIG4",
+      "nome": "Cemig",
+      "setor": "Energia elétrica: transmissão",
+      "posicao": 51,
+      "dlEbitda": 2.3445
+    },
+    {
+      "ticker": "ANIM3",
+      "nome": "Ânima",
+      "setor": "Educação",
+      "posicao": 52,
+      "dlEbitda": 2.3379
+    },
+    {
+      "ticker": "YDUQ3",
+      "nome": "Yduqs",
+      "setor": "Educação",
+      "posicao": 53,
+      "dlEbitda": 2.3345
+    },
+    {
+      "ticker": "RENT3",
+      "nome": "Localiza",
+      "setor": "Locação de veículos e frotas",
+      "posicao": 54,
+      "dlEbitda": 2.2113
     },
     {
       "ticker": "SMTO3",
       "nome": "São Martinho",
       "setor": "Agronegócio, açúcar e etanol",
+      "posicao": 55,
+      "dlEbitda": 2.1574
+    },
+    {
+      "ticker": "PNVL3",
+      "nome": "Panvel (Dimed)",
+      "setor": "Farmácias, higiene e beleza",
       "posicao": 56,
-      "dlEbitda": 2.0157
+      "dlEbitda": 2.1256
     },
     {
-      "ticker": "OPCT3",
-      "nome": "OceanPact",
-      "setor": "Petróleo e gás",
+      "ticker": "DESK3",
+      "nome": "Desktop",
+      "setor": "Telecomunicações",
       "posicao": 57,
-      "dlEbitda": 2.0079
+      "dlEbitda": 2.054
     },
     {
-      "ticker": "CPFE3",
-      "nome": "CPFL Energia",
-      "setor": "Energia elétrica: distribuição",
+      "ticker": "DXCO3",
+      "nome": "Dexco",
+      "setor": "Materiais de construção e acabamento",
       "posicao": 58,
-      "dlEbitda": 1.9774
+      "dlEbitda": 2.0066
     },
     {
-      "ticker": "IGTI11",
-      "nome": "Iguatemi",
-      "setor": "Shoppings e imóveis comerciais",
+      "ticker": "PRNR3",
+      "nome": "Priner",
+      "setor": "Serviços e locação de equipamentos",
       "posicao": 59,
-      "dlEbitda": 1.976
+      "dlEbitda": 1.9811
     },
     {
       "ticker": "HYPE3",
@@ -1434,221 +1434,221 @@
       "dlEbitda": 1.9542
     },
     {
-      "ticker": "CBAV3",
-      "nome": "CBA (Companhia Brasileira de Alumínio)",
-      "setor": "Mineração",
+      "ticker": "CPFE3",
+      "nome": "CPFL Energia",
+      "setor": "Energia elétrica: distribuição",
       "posicao": 61,
-      "dlEbitda": 1.8623
-    },
-    {
-      "ticker": "DESK3",
-      "nome": "Desktop",
-      "setor": "Telecomunicações",
-      "posicao": 62,
-      "dlEbitda": 1.8482
+      "dlEbitda": 1.9502
     },
     {
       "ticker": "COGN3",
       "nome": "Cogna",
       "setor": "Educação",
+      "posicao": 62,
+      "dlEbitda": 1.8192
+    },
+    {
+      "ticker": "BHIA3",
+      "nome": "Casas Bahia",
+      "setor": "Varejo de eletro, móveis e e-commerce",
       "posicao": 63,
-      "dlEbitda": 1.7807
+      "dlEbitda": 1.7174
     },
     {
       "ticker": "BRAV3",
       "nome": "Brava Energia",
       "setor": "Petróleo e gás",
       "posicao": 64,
-      "dlEbitda": 1.7657
-    },
-    {
-      "ticker": "BHIA3",
-      "nome": "Casas Bahia",
-      "setor": "Varejo de eletro, móveis e e-commerce",
-      "posicao": 65,
-      "dlEbitda": 1.7174
+      "dlEbitda": 1.7141
     },
     {
       "ticker": "MULT3",
       "nome": "Multiplan",
       "setor": "Shoppings e imóveis comerciais",
-      "posicao": 66,
+      "posicao": 65,
       "dlEbitda": 1.6916
-    },
-    {
-      "ticker": "VBBR3",
-      "nome": "Vibra Energia",
-      "setor": "Distribuição de combustíveis e etanol",
-      "posicao": 67,
-      "dlEbitda": 1.6853
-    },
-    {
-      "ticker": "PRIO3",
-      "nome": "PRIO",
-      "setor": "Petróleo e gás",
-      "posicao": 68,
-      "dlEbitda": 1.6848
     },
     {
       "ticker": "RANI3",
       "nome": "Irani",
       "setor": "Papel, celulose e madeira",
-      "posicao": 69,
+      "posicao": 66,
       "dlEbitda": 1.675
+    },
+    {
+      "ticker": "IGTI11",
+      "nome": "Iguatemi",
+      "setor": "Shoppings e imóveis comerciais",
+      "posicao": 67,
+      "dlEbitda": 1.5802
+    },
+    {
+      "ticker": "CBAV3",
+      "nome": "CBA (Companhia Brasileira de Alumínio)",
+      "setor": "Mineração",
+      "posicao": 68,
+      "dlEbitda": 1.573
+    },
+    {
+      "ticker": "LAVV3",
+      "nome": "Lavvi",
+      "setor": "Construção civil e incorporação",
+      "posicao": 69,
+      "dlEbitda": 1.5285
     },
     {
       "ticker": "FLRY3",
       "nome": "Fleury",
       "setor": "Hospitais, planos e diagnósticos",
       "posicao": 70,
-      "dlEbitda": 1.5334
+      "dlEbitda": 1.4416
     },
     {
       "ticker": "AZZA3",
       "nome": "Azzas 2154",
       "setor": "Moda e vestuário",
       "posicao": 71,
-      "dlEbitda": 1.4866
-    },
-    {
-      "ticker": "LAVV3",
-      "nome": "Lavvi",
-      "setor": "Construção civil e incorporação",
-      "posicao": 72,
-      "dlEbitda": 1.4851
-    },
-    {
-      "ticker": "ASAI3",
-      "nome": "Assaí",
-      "setor": "Varejo alimentar",
-      "posicao": 73,
-      "dlEbitda": 1.3941
+      "dlEbitda": 1.4386
     },
     {
       "ticker": "PCAR3",
       "nome": "Grupo Pão de Açúcar",
       "setor": "Varejo alimentar",
-      "posicao": 74,
-      "dlEbitda": 1.3246
-    },
-    {
-      "ticker": "NATU3",
-      "nome": "Natura",
-      "setor": "Farmácias, higiene e beleza",
-      "posicao": 75,
-      "dlEbitda": 1.2667
-    },
-    {
-      "ticker": "MILS3",
-      "nome": "Mills",
-      "setor": "Serviços e locação de equipamentos",
-      "posicao": 76,
-      "dlEbitda": 1.2138
+      "posicao": 72,
+      "dlEbitda": 1.3436
     },
     {
       "ticker": "POMO4",
       "nome": "Marcopolo",
       "setor": "Autopeças e veículos",
-      "posicao": 77,
-      "dlEbitda": 1.1857
+      "posicao": 73,
+      "dlEbitda": 1.3245
+    },
+    {
+      "ticker": "ASAI3",
+      "nome": "Assaí",
+      "setor": "Varejo alimentar",
+      "posicao": 74,
+      "dlEbitda": 1.2728
     },
     {
       "ticker": "FRAS3",
       "nome": "Fras-le",
       "setor": "Autopeças e veículos",
-      "posicao": 78,
-      "dlEbitda": 1.1742
+      "posicao": 75,
+      "dlEbitda": 1.242
     },
     {
-      "ticker": "SMFT3",
-      "nome": "Smart Fit",
-      "setor": "Turismo, lazer e restaurantes",
-      "posicao": 79,
-      "dlEbitda": 1.1642
-    },
-    {
-      "ticker": "MGLU3",
-      "nome": "Magazine Luiza",
-      "setor": "Varejo de eletro, móveis e e-commerce",
-      "posicao": 80,
-      "dlEbitda": 1.1412
-    },
-    {
-      "ticker": "UGPA3",
-      "nome": "Ultrapar",
+      "ticker": "VBBR3",
+      "nome": "Vibra Energia",
       "setor": "Distribuição de combustíveis e etanol",
-      "posicao": 81,
-      "dlEbitda": 1.0969
-    },
-    {
-      "ticker": "RECV3",
-      "nome": "PetroReconcavo",
-      "setor": "Petróleo e gás",
-      "posicao": 82,
-      "dlEbitda": 1.0865
-    },
-    {
-      "ticker": "LEVE3",
-      "nome": "Mahle Metal Leve",
-      "setor": "Autopeças e veículos",
-      "posicao": 83,
-      "dlEbitda": 1.0343
-    },
-    {
-      "ticker": "TOTS3",
-      "nome": "Totvs",
-      "setor": "Software e serviços de TI",
-      "posicao": 84,
-      "dlEbitda": 1.0242
-    },
-    {
-      "ticker": "PGMN3",
-      "nome": "Pague Menos",
-      "setor": "Farmácias, higiene e beleza",
-      "posicao": 85,
-      "dlEbitda": 0.987
+      "posicao": 76,
+      "dlEbitda": 1.2186
     },
     {
       "ticker": "JHSF3",
       "nome": "JHSF",
       "setor": "Shoppings e imóveis comerciais",
-      "posicao": 86,
-      "dlEbitda": 0.9864
+      "posicao": 77,
+      "dlEbitda": 1.1647
     },
     {
-      "ticker": "PETR4",
-      "nome": "Petrobras",
+      "ticker": "SMFT3",
+      "nome": "Smart Fit",
+      "setor": "Turismo, lazer e restaurantes",
+      "posicao": 78,
+      "dlEbitda": 1.163
+    },
+    {
+      "ticker": "NATU3",
+      "nome": "Natura",
+      "setor": "Farmácias, higiene e beleza",
+      "posicao": 79,
+      "dlEbitda": 1.1455
+    },
+    {
+      "ticker": "UGPA3",
+      "nome": "Ultrapar",
+      "setor": "Distribuição de combustíveis e etanol",
+      "posicao": 80,
+      "dlEbitda": 1.1087
+    },
+    {
+      "ticker": "PRIO3",
+      "nome": "PRIO",
       "setor": "Petróleo e gás",
-      "posicao": 87,
-      "dlEbitda": 0.971
+      "posicao": 81,
+      "dlEbitda": 1.107
+    },
+    {
+      "ticker": "MGLU3",
+      "nome": "Magazine Luiza",
+      "setor": "Varejo de eletro, móveis e e-commerce",
+      "posicao": 82,
+      "dlEbitda": 1.0959
+    },
+    {
+      "ticker": "RECV3",
+      "nome": "PetroReconcavo",
+      "setor": "Petróleo e gás",
+      "posicao": 83,
+      "dlEbitda": 1.0803
+    },
+    {
+      "ticker": "MILS3",
+      "nome": "Mills",
+      "setor": "Serviços e locação de equipamentos",
+      "posicao": 84,
+      "dlEbitda": 1.0774
+    },
+    {
+      "ticker": "TOTS3",
+      "nome": "Totvs",
+      "setor": "Software e serviços de TI",
+      "posicao": 85,
+      "dlEbitda": 1.0451
+    },
+    {
+      "ticker": "PGMN3",
+      "nome": "Pague Menos",
+      "setor": "Farmácias, higiene e beleza",
+      "posicao": 86,
+      "dlEbitda": 0.9782
     },
     {
       "ticker": "QUAL3",
       "nome": "Qualicorp",
       "setor": "Hospitais, planos e diagnósticos",
+      "posicao": 87,
+      "dlEbitda": 0.9395
+    },
+    {
+      "ticker": "PETR4",
+      "nome": "Petrobras",
+      "setor": "Petróleo e gás",
       "posicao": 88,
-      "dlEbitda": 0.928
+      "dlEbitda": 0.8548
+    },
+    {
+      "ticker": "LEVE3",
+      "nome": "Mahle Metal Leve",
+      "setor": "Autopeças e veículos",
+      "posicao": 89,
+      "dlEbitda": 0.8403
     },
     {
       "ticker": "VALE3",
       "nome": "Vale",
       "setor": "Mineração",
-      "posicao": 89,
+      "posicao": 90,
       "dlEbitda": 0.8076
     },
     {
       "ticker": "SAPR11",
       "nome": "Sanepar",
       "setor": "Saneamento e resíduos",
-      "posicao": 90,
-      "dlEbitda": 0.8058
-    },
-    {
-      "ticker": "VULC3",
-      "nome": "Vulcabras",
-      "setor": "Calçados e artigos esportivos",
       "posicao": 91,
-      "dlEbitda": 0.7383
+      "dlEbitda": 0.7438
     },
     {
       "ticker": "GGBR4",
@@ -1658,130 +1658,144 @@
       "dlEbitda": 0.6438
     },
     {
-      "ticker": "RDOR3",
-      "nome": "Rede D'Or",
-      "setor": "Hospitais, planos e diagnósticos",
-      "posicao": 93,
-      "dlEbitda": 0.6098
-    },
-    {
       "ticker": "CSED3",
       "nome": "Cruzeiro do Sul Educacional",
       "setor": "Educação",
+      "posicao": 93,
+      "dlEbitda": 0.6161
+    },
+    {
+      "ticker": "VULC3",
+      "nome": "Vulcabras",
+      "setor": "Calçados e artigos esportivos",
       "posicao": 94,
-      "dlEbitda": 0.5832
-    },
-    {
-      "ticker": "FIQE3",
-      "nome": "Unifique",
-      "setor": "Telecomunicações",
-      "posicao": 95,
-      "dlEbitda": 0.5581
-    },
-    {
-      "ticker": "RADL3",
-      "nome": "RaiaDrogasil",
-      "setor": "Farmácias, higiene e beleza",
-      "posicao": 96,
-      "dlEbitda": 0.5473
-    },
-    {
-      "ticker": "SEER3",
-      "nome": "Ser Educacional",
-      "setor": "Educação",
-      "posicao": 97,
-      "dlEbitda": 0.5399
+      "dlEbitda": 0.5706
     },
     {
       "ticker": "CVCB3",
       "nome": "CVC",
       "setor": "Turismo, lazer e restaurantes",
-      "posicao": 98,
-      "dlEbitda": 0.5276
-    },
-    {
-      "ticker": "ALPA4",
-      "nome": "Alpargatas (Havaianas)",
-      "setor": "Calçados e artigos esportivos",
-      "posicao": 99,
-      "dlEbitda": 0.4714
-    },
-    {
-      "ticker": "DIRR3",
-      "nome": "Direcional",
-      "setor": "Construção civil e incorporação",
-      "posicao": 100,
-      "dlEbitda": 0.4566
-    },
-    {
-      "ticker": "VIVT3",
-      "nome": "Vivo (Telefônica Brasil)",
-      "setor": "Telecomunicações",
-      "posicao": 101,
-      "dlEbitda": 0.4378
-    },
-    {
-      "ticker": "GMAT3",
-      "nome": "Grupo Mateus",
-      "setor": "Varejo alimentar",
-      "posicao": 102,
-      "dlEbitda": 0.4298
-    },
-    {
-      "ticker": "TEND3",
-      "nome": "Tenda",
-      "setor": "Construção civil e incorporação",
-      "posicao": 103,
-      "dlEbitda": 0.3335
-    },
-    {
-      "ticker": "MDNE3",
-      "nome": "Moura Dubeux",
-      "setor": "Construção civil e incorporação",
-      "posicao": 104,
-      "dlEbitda": 0.3243
-    },
-    {
-      "ticker": "EMBJ3",
-      "nome": "Embraer",
-      "setor": "Máquinas, equipamentos e aeroespacial",
-      "posicao": 105,
-      "dlEbitda": 0.2527
-    },
-    {
-      "ticker": "PLPL3",
-      "nome": "Plano&Plano",
-      "setor": "Construção civil e incorporação",
-      "posicao": 106,
-      "dlEbitda": 0.2041
+      "posicao": 95,
+      "dlEbitda": 0.5545
     },
     {
       "ticker": "CMIN3",
       "nome": "CSN Mineração",
       "setor": "Mineração",
+      "posicao": 96,
+      "dlEbitda": 0.5464
+    },
+    {
+      "ticker": "RADL3",
+      "nome": "RaiaDrogasil",
+      "setor": "Farmácias, higiene e beleza",
+      "posicao": 97,
+      "dlEbitda": 0.5447
+    },
+    {
+      "ticker": "RDOR3",
+      "nome": "Rede D'Or",
+      "setor": "Hospitais, planos e diagnósticos",
+      "posicao": 98,
+      "dlEbitda": 0.5375
+    },
+    {
+      "ticker": "VIVT3",
+      "nome": "Vivo (Telefônica Brasil)",
+      "setor": "Telecomunicações",
+      "posicao": 99,
+      "dlEbitda": 0.5363
+    },
+    {
+      "ticker": "FIQE3",
+      "nome": "Unifique",
+      "setor": "Telecomunicações",
+      "posicao": 100,
+      "dlEbitda": 0.5287
+    },
+    {
+      "ticker": "MDNE3",
+      "nome": "Moura Dubeux",
+      "setor": "Construção civil e incorporação",
+      "posicao": 101,
+      "dlEbitda": 0.5185
+    },
+    {
+      "ticker": "PLPL3",
+      "nome": "Plano&Plano",
+      "setor": "Construção civil e incorporação",
+      "posicao": 102,
+      "dlEbitda": 0.479
+    },
+    {
+      "ticker": "DIRR3",
+      "nome": "Direcional",
+      "setor": "Construção civil e incorporação",
+      "posicao": 103,
+      "dlEbitda": 0.4789
+    },
+    {
+      "ticker": "SEER3",
+      "nome": "Ser Educacional",
+      "setor": "Educação",
+      "posicao": 104,
+      "dlEbitda": 0.4465
+    },
+    {
+      "ticker": "GMAT3",
+      "nome": "Grupo Mateus",
+      "setor": "Varejo alimentar",
+      "posicao": 105,
+      "dlEbitda": 0.4389
+    },
+    {
+      "ticker": "TEND3",
+      "nome": "Tenda",
+      "setor": "Construção civil e incorporação",
+      "posicao": 106,
+      "dlEbitda": 0.3646
+    },
+    {
+      "ticker": "LJQQ3",
+      "nome": "Lojas Quero-Quero",
+      "setor": "Varejo de eletro, móveis e e-commerce",
       "posicao": 107,
-      "dlEbitda": 0.1655
+      "dlEbitda": 0.3417
+    },
+    {
+      "ticker": "ALPA4",
+      "nome": "Alpargatas (Havaianas)",
+      "setor": "Calçados e artigos esportivos",
+      "posicao": 108,
+      "dlEbitda": 0.3087
+    },
+    {
+      "ticker": "EZTC3",
+      "nome": "EZTEC",
+      "setor": "Construção civil e incorporação",
+      "posicao": 109,
+      "dlEbitda": 0.2531
     },
     {
       "ticker": "CEAB3",
       "nome": "C&A",
       "setor": "Moda e vestuário",
-      "posicao": 108,
-      "dlEbitda": 0.1252
+      "posicao": 110,
+      "dlEbitda": 0.1476
     },
     {
       "ticker": "VIVA3",
       "nome": "Vivara",
       "setor": "Moda e vestuário",
-      "posicao": 109,
-      "dlEbitda": 0.1012
+      "posicao": 111,
+      "dlEbitda": 0.1156
     },
     {
       "ticker": "TGMA3",
       "nome": "Tegma",
       "setor": "Transporte e infraestrutura",
-      "posicao": 110,
-      "dlEbitda": 0.0734
+      "posicao": 112,
+      "dlEbitda": 0.0107
     }
   ],
   "semEbitdaPositivo": [],
@@ -1792,7 +1806,7 @@
       "setor": "Hospitais, planos e diagnósticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 186.192 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 174.472 abaixo do mínimo."
     },
     {
       "ticker": "ABCB4",
@@ -1816,7 +1830,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 317.412 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 309.536 abaixo do mínimo."
     },
     {
       "ticker": "AESB3",
@@ -1840,7 +1854,7 @@
       "setor": "Shoppings e imóveis comerciais",
       "etapa": "endividamento",
       "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -3.202.392.000 (não positiva): o caixa cobre a dívida bruta de R$ 0."
+      "motivo": "Dívida líquida de R$ -2.808.749.000 (não positiva): o caixa cobre a dívida bruta de R$ 0."
     },
     {
       "ticker": "AMAR3",
@@ -1854,9 +1868,9 @@
       "ticker": "AMBP3",
       "nome": "Ambipar",
       "setor": "Serviços e locação de equipamentos",
-      "etapa": "liquidez",
-      "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 118.246 abaixo do mínimo."
+      "etapa": "universo",
+      "codigo": "sem_preco",
+      "motivo": "Sem preço recente: último negócio em 2026-11-19, há mais de 10 dias do último pregão (2026-11-30)."
     },
     {
       "ticker": "APER3",
@@ -1872,7 +1886,7 @@
       "setor": "Transporte e infraestrutura",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2025-12-22, há mais de 10 dias do último pregão (2026-11-27)."
+      "motivo": "Sem preço recente: último negócio em 2025-12-22, há mais de 10 dias do último pregão (2026-11-30)."
     },
     {
       "ticker": "B3SA3",
@@ -1928,7 +1942,7 @@
       "setor": "Medicamentos e saúde animal",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 699.478 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 757.229 abaixo do mínimo."
     },
     {
       "ticker": "BLAU3",
@@ -1936,7 +1950,7 @@
       "setor": "Medicamentos e saúde animal",
       "etapa": "endividamento",
       "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -31.777.000 (não positiva): o caixa cobre a dívida bruta de R$ 853.093.000."
+      "motivo": "Dívida líquida de R$ -67.647.000 (não positiva): o caixa cobre a dívida bruta de R$ 940.910.000."
     },
     {
       "ticker": "BMGB4",
@@ -1952,7 +1966,7 @@
       "setor": "Software e serviços de TI",
       "etapa": "endividamento",
       "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -286.765.000 (não positiva): o caixa cobre a dívida bruta de R$ 41.200.000."
+      "motivo": "Dívida líquida de R$ -277.822.000 (não positiva): o caixa cobre a dívida bruta de R$ 41.449.000."
     },
     {
       "ticker": "BNBR3",
@@ -1984,7 +1998,7 @@
       "setor": "Mineração",
       "etapa": "endividamento",
       "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -254.451.000 (não positiva): o caixa cobre a dívida bruta de R$ 0."
+      "motivo": "Dívida líquida de R$ -515.150.000 (não positiva): o caixa cobre a dívida bruta de R$ 0."
     },
     {
       "ticker": "BRIT3",
@@ -2016,7 +2030,7 @@
       "setor": "Calçados e artigos esportivos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 291.202 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 284.770 abaixo do mínimo."
     },
     {
       "ticker": "CASH3",
@@ -2032,7 +2046,7 @@
       "setor": "Saneamento e resíduos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.434 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.334 abaixo do mínimo."
     },
     {
       "ticker": "CEEB3",
@@ -2040,7 +2054,7 @@
       "setor": "Energia elétrica: distribuição",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 89.664 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 86.730 abaixo do mínimo."
     },
     {
       "ticker": "CGAS5",
@@ -2048,7 +2062,7 @@
       "setor": "Distribuição de combustíveis e etanol",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 99.840 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 94.249 abaixo do mínimo."
     },
     {
       "ticker": "CGRA4",
@@ -2056,15 +2070,7 @@
       "setor": "Moda e vestuário",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 219.752 abaixo do mínimo."
-    },
-    {
-      "ticker": "CLSC4",
-      "nome": "Celesc",
-      "setor": "Energia elétrica: distribuição",
-      "etapa": "liquidez",
-      "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 2.955.265 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 208.949 abaixo do mínimo."
     },
     {
       "ticker": "CRFB3",
@@ -2080,7 +2086,7 @@
       "setor": "Química e petroquímica",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 32.921 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 33.735 abaixo do mínimo."
     },
     {
       "ticker": "CTNM4",
@@ -2096,7 +2102,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "endividamento",
       "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -290.551.000 (não positiva): o caixa cobre a dívida bruta de R$ 1.343.155.000."
+      "motivo": "Dívida líquida de R$ -312.709.000 (não positiva): o caixa cobre a dívida bruta de R$ 1.778.977.000."
     },
     {
       "ticker": "CXSE3",
@@ -2128,7 +2134,7 @@
       "setor": "Software e serviços de TI",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 188.384 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 186.457 abaixo do mínimo."
     },
     {
       "ticker": "EALT4",
@@ -2136,7 +2142,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 156.344 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 148.650 abaixo do mínimo."
     },
     {
       "ticker": "EKTR4",
@@ -2144,7 +2150,15 @@
       "setor": "Energia elétrica: distribuição",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 17.390 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 15.591 abaixo do mínimo."
+    },
+    {
+      "ticker": "EMBJ3",
+      "nome": "Embraer",
+      "setor": "Máquinas, equipamentos e aeroespacial",
+      "etapa": "endividamento",
+      "codigo": "caixa_liquido",
+      "motivo": "Dívida líquida de R$ -1.427.305.000 (não positiva): o caixa cobre a dívida bruta de R$ 11.936.433.000."
     },
     {
       "ticker": "ENJU3",
@@ -2152,7 +2166,7 @@
       "setor": "Varejo de eletro, móveis e e-commerce",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 899.839 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 870.885 abaixo do mínimo."
     },
     {
       "ticker": "ENMT3",
@@ -2160,7 +2174,7 @@
       "setor": "Energia elétrica: distribuição",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 55.969 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 55.526 abaixo do mínimo."
     },
     {
       "ticker": "ESPA3",
@@ -2168,7 +2182,7 @@
       "setor": "Varejo de eletro, móveis e e-commerce",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 455.214 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 367.516 abaixo do mínimo."
     },
     {
       "ticker": "ETER3",
@@ -2176,7 +2190,7 @@
       "setor": "Materiais de construção e acabamento",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 355.750 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 347.456 abaixo do mínimo."
     },
     {
       "ticker": "EUCA4",
@@ -2184,15 +2198,7 @@
       "setor": "Papel, celulose e madeira",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.184.879 abaixo do mínimo."
-    },
-    {
-      "ticker": "EZTC3",
-      "nome": "EZTEC",
-      "setor": "Construção civil e incorporação",
-      "etapa": "endividamento",
-      "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -1.385.000 (não positiva): o caixa cobre a dívida bruta de R$ 1.792.189.000."
+      "motivo": "Volume médio diário de R$ 1.139.256 abaixo do mínimo."
     },
     {
       "ticker": "FESA4",
@@ -2200,7 +2206,7 @@
       "setor": "Siderurgia e metalurgia",
       "etapa": "endividamento",
       "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -443.151.000 (não positiva): o caixa cobre a dívida bruta de R$ 353.236.000."
+      "motivo": "Dívida líquida de R$ -453.611.000 (não positiva): o caixa cobre a dívida bruta de R$ 360.784.000."
     },
     {
       "ticker": "FHER3",
@@ -2208,7 +2214,7 @@
       "setor": "Química e petroquímica",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 13.442 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 13.189 abaixo do mínimo."
     },
     {
       "ticker": "GEPA4",
@@ -2216,7 +2222,7 @@
       "setor": "Energia elétrica: geração",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 40.134 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 40.734 abaixo do mínimo."
     },
     {
       "ticker": "GOAU4",
@@ -2232,7 +2238,7 @@
       "setor": "Calçados e artigos esportivos",
       "etapa": "endividamento",
       "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -356.068.000 (não positiva): o caixa cobre a dívida bruta de R$ 96.582.000."
+      "motivo": "Dívida líquida de R$ -105.903.000 (não positiva): o caixa cobre a dívida bruta de R$ 293.603.000."
     },
     {
       "ticker": "GUAR3",
@@ -2240,7 +2246,7 @@
       "setor": "Moda e vestuário",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-02-04, há mais de 10 dias do último pregão (2026-11-27)."
+      "motivo": "Sem preço recente: último negócio em 2026-02-04, há mais de 10 dias do último pregão (2026-11-30)."
     },
     {
       "ticker": "HBOR3",
@@ -2248,7 +2254,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.438.914 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.418.077 abaixo do mínimo."
     },
     {
       "ticker": "INTB3",
@@ -2288,7 +2294,7 @@
       "setor": "Agronegócio, açúcar e etanol",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 2.176.376 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 2.068.599 abaixo do mínimo."
     },
     {
       "ticker": "JBSS3",
@@ -2304,7 +2310,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "endividamento",
       "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -12.828.000 (não positiva): o caixa cobre a dívida bruta de R$ 341.390.000."
+      "motivo": "Dívida líquida de R$ -12.494.000 (não positiva): o caixa cobre a dívida bruta de R$ 350.094.000."
     },
     {
       "ticker": "KRSA3",
@@ -2315,20 +2321,12 @@
       "motivo": "Código não mapeado para um CNPJ da CVM (conferir config/acoes-baratas-cnpj.json)."
     },
     {
-      "ticker": "LJQQ3",
-      "nome": "Lojas Quero-Quero",
-      "setor": "Varejo de eletro, móveis e e-commerce",
-      "etapa": "endividamento",
-      "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -46.903.000 (não positiva): o caixa cobre a dívida bruta de R$ 554.703.000."
-    },
-    {
       "ticker": "LOGN3",
       "nome": "Log-In",
       "setor": "Transporte e infraestrutura",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 856.294 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 889.839 abaixo do mínimo."
     },
     {
       "ticker": "LREN3",
@@ -2336,7 +2334,7 @@
       "setor": "Moda e vestuário",
       "etapa": "endividamento",
       "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -1.159.155.000 (não positiva): o caixa cobre a dívida bruta de R$ 757.830.000."
+      "motivo": "Dívida líquida de R$ -1.173.549.000 (não positiva): o caixa cobre a dívida bruta de R$ 847.129.000."
     },
     {
       "ticker": "LUPA3",
@@ -2344,7 +2342,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 47.926 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 44.381 abaixo do mínimo."
     },
     {
       "ticker": "LWSA3",
@@ -2352,7 +2350,7 @@
       "setor": "Software e serviços de TI",
       "etapa": "endividamento",
       "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -332.649.000 (não positiva): o caixa cobre a dívida bruta de R$ 71.915.000."
+      "motivo": "Dívida líquida de R$ -363.250.000 (não positiva): o caixa cobre a dívida bruta de R$ 83.552.000."
     },
     {
       "ticker": "MATD3",
@@ -2360,7 +2358,7 @@
       "setor": "Hospitais, planos e diagnósticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.527.440 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.514.398 abaixo do mínimo."
     },
     {
       "ticker": "MBLY3",
@@ -2384,7 +2382,7 @@
       "setor": "Alimentos e bebidas",
       "etapa": "endividamento",
       "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -651.162.000 (não positiva): o caixa cobre a dívida bruta de R$ 1.451.143.000."
+      "motivo": "Dívida líquida de R$ -1.006.010.000 (não positiva): o caixa cobre a dívida bruta de R$ 1.480.484.000."
     },
     {
       "ticker": "MEAL3",
@@ -2392,7 +2390,7 @@
       "setor": "Turismo, lazer e restaurantes",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 258.751 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 378.956 abaixo do mínimo."
     },
     {
       "ticker": "MELK3",
@@ -2400,7 +2398,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 2.302.321 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 2.229.727 abaixo do mínimo."
     },
     {
       "ticker": "MERC4",
@@ -2416,7 +2414,7 @@
       "setor": "Hardware e eletrônicos",
       "etapa": "endividamento",
       "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -405.947.000 (não positiva): o caixa cobre a dívida bruta de R$ 371.503.000."
+      "motivo": "Dívida líquida de R$ -652.866.000 (não positiva): o caixa cobre a dívida bruta de R$ 317.813.000."
     },
     {
       "ticker": "MNPR3",
@@ -2424,7 +2422,7 @@
       "setor": "Alimentos e bebidas",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 61.506 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 61.155 abaixo do mínimo."
     },
     {
       "ticker": "MTRE3",
@@ -2432,7 +2430,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 2.663.324 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 2.518.222 abaixo do mínimo."
     },
     {
       "ticker": "MTSA4",
@@ -2440,7 +2438,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 34.146 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 37.128 abaixo do mínimo."
     },
     {
       "ticker": "MWET4",
@@ -2456,7 +2454,7 @@
       "setor": "Energia elétrica: distribuição",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-05-04, há mais de 10 dias do último pregão (2026-11-27)."
+      "motivo": "Sem preço recente: último negócio em 2026-05-04, há mais de 10 dias do último pregão (2026-11-30)."
     },
     {
       "ticker": "NGRD3",
@@ -2464,7 +2462,7 @@
       "setor": "Software e serviços de TI",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-07-13, há mais de 10 dias do último pregão (2026-11-27)."
+      "motivo": "Sem preço recente: último negócio em 2026-07-13, há mais de 10 dias do último pregão (2026-11-30)."
     },
     {
       "ticker": "ODER4",
@@ -2480,7 +2478,7 @@
       "setor": "Hospitais, planos e diagnósticos",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-05-04, há mais de 10 dias do último pregão (2026-11-27)."
+      "motivo": "Sem preço recente: último negócio em 2026-05-04, há mais de 10 dias do último pregão (2026-11-30)."
     },
     {
       "ticker": "OFSA3",
@@ -2488,7 +2486,7 @@
       "setor": "Medicamentos e saúde animal",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 137.681 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 137.482 abaixo do mínimo."
     },
     {
       "ticker": "PDTC3",
@@ -2496,7 +2494,7 @@
       "setor": "Hardware e eletrônicos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 108.525 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 111.674 abaixo do mínimo."
     },
     {
       "ticker": "PETZ3",
@@ -2504,7 +2502,7 @@
       "setor": "Varejo de eletro, móveis e e-commerce",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-01-02, há mais de 10 dias do último pregão (2026-11-27)."
+      "motivo": "Sem preço recente: último negócio em 2026-01-02, há mais de 10 dias do último pregão (2026-11-30)."
     },
     {
       "ticker": "PFRM3",
@@ -2512,7 +2510,7 @@
       "setor": "Medicamentos e saúde animal",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.777.392 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.722.928 abaixo do mínimo."
     },
     {
       "ticker": "PINE4",
@@ -2536,7 +2534,7 @@
       "setor": "Materiais de construção e acabamento",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 757.448 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 684.342 abaixo do mínimo."
     },
     {
       "ticker": "RAIZ4",
@@ -2544,7 +2542,7 @@
       "setor": "Distribuição de combustíveis e etanol",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-10-30, há mais de 10 dias do último pregão (2026-11-27)."
+      "motivo": "Sem preço recente: último negócio em 2026-10-30, há mais de 10 dias do último pregão (2026-11-30)."
     },
     {
       "ticker": "RDNI3",
@@ -2552,7 +2550,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2025-12-16, há mais de 10 dias do último pregão (2026-11-27)."
+      "motivo": "Sem preço recente: último negócio em 2025-12-16, há mais de 10 dias do último pregão (2026-11-30)."
     },
     {
       "ticker": "ROMI3",
@@ -2560,7 +2558,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.568.379 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.449.740 abaixo do mínimo."
     },
     {
       "ticker": "RPMG3",
@@ -2568,7 +2566,7 @@
       "setor": "Petróleo e gás",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-08-10, há mais de 10 dias do último pregão (2026-11-27)."
+      "motivo": "Sem preço recente: último negócio em 2026-08-10, há mais de 10 dias do último pregão (2026-11-30)."
     },
     {
       "ticker": "RSUL4",
@@ -2576,7 +2574,7 @@
       "setor": "Autopeças e veículos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 189.844 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 173.430 abaixo do mínimo."
     },
     {
       "ticker": "SANB11",
@@ -2592,15 +2590,15 @@
       "setor": "Turismo, lazer e restaurantes",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-09-01, há mais de 10 dias do último pregão (2026-11-27)."
+      "motivo": "Sem preço recente: último negócio em 2026-09-01, há mais de 10 dias do último pregão (2026-11-30)."
     },
     {
       "ticker": "SHUL4",
       "nome": "Schulz",
       "setor": "Máquinas, equipamentos e aeroespacial",
-      "etapa": "endividamento",
-      "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -180.908.000 (não positiva): o caixa cobre a dívida bruta de R$ 881.537.000."
+      "etapa": "liquidez",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume médio diário de R$ 2.902.997 abaixo do mínimo."
     },
     {
       "ticker": "SRNA3",
@@ -2608,7 +2606,7 @@
       "setor": "Energia elétrica: geração",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2025-11-13, há mais de 10 dias do último pregão (2026-11-27)."
+      "motivo": "Sem preço recente: último negócio em 2025-11-13, há mais de 10 dias do último pregão (2026-11-30)."
     },
     {
       "ticker": "STBP3",
@@ -2624,7 +2622,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 230.591 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 228.744 abaixo do mínimo."
     },
     {
       "ticker": "TEKA4",
@@ -2640,7 +2638,7 @@
       "setor": "Telecomunicações",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 56.596 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 52.274 abaixo do mínimo."
     },
     {
       "ticker": "TFCO4",
@@ -2656,7 +2654,7 @@
       "setor": "Telecomunicações",
       "etapa": "endividamento",
       "codigo": "caixa_liquido",
-      "motivo": "Dívida líquida de R$ -1.880.690.000 (não positiva): o caixa cobre a dívida bruta de R$ 2.649.163.000."
+      "motivo": "Dívida líquida de R$ -3.204.543.000 (não positiva): o caixa cobre a dívida bruta de R$ 1.975.228.000."
     },
     {
       "ticker": "TKNO4",
@@ -2664,7 +2662,7 @@
       "setor": "Siderurgia e metalurgia",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-04-22, há mais de 10 dias do último pregão (2026-11-27)."
+      "motivo": "Sem preço recente: último negócio em 2026-04-22, há mais de 10 dias do último pregão (2026-11-30)."
     },
     {
       "ticker": "TRIS3",
@@ -2672,7 +2670,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.383.057 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.451.809 abaixo do mínimo."
     },
     {
       "ticker": "TXRX4",
@@ -2680,7 +2678,7 @@
       "setor": "Têxtil e eletrodomésticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 390 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 359 abaixo do mínimo."
     },
     {
       "ticker": "USIM5",
@@ -2696,7 +2694,7 @@
       "setor": "Química e petroquímica",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.619.076 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.603.628 abaixo do mínimo."
     },
     {
       "ticker": "VVEO3",
@@ -2704,7 +2702,7 @@
       "setor": "Hospitais, planos e diagnósticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 879.749 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 868.402 abaixo do mínimo."
     },
     {
       "ticker": "WEGE3",
@@ -2720,7 +2718,7 @@
       "setor": "Têxtil e eletrodomésticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 67.629 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 66.293 abaixo do mínimo."
     },
     {
       "ticker": "WIZC3",
@@ -2736,7 +2734,7 @@
       "setor": "Turismo, lazer e restaurantes",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2025-12-02, há mais de 10 dias do último pregão (2026-11-27)."
+      "motivo": "Sem preço recente: último negócio em 2025-12-02, há mais de 10 dias do último pregão (2026-11-30)."
     }
   ]
 }
