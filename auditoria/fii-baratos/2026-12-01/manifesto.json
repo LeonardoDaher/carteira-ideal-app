@@ -1,0 +1,98 @@
+{
+  "esquema": 1,
+  "versaoMetodologia": "1.5.0",
+  "geradoEm": "2026-12-01T18:11:49.217Z",
+  "dataExecucao": "2026-12-01",
+  "dataCotacoes": "2026-11-23",
+  "competenciaReferencia": "2026-10",
+  "ambiente": {
+    "node": "v22.23.5",
+    "plataforma": "linux",
+    "commit": "49170a7be90884a88d0a94c88fcd6db99e3db522",
+    "execucao": "46711802247"
+  },
+  "codigo": {
+    "calculoSha256": "174646b22b60a79300b4ff6576c0d713e5974ad46c455317597f8b8bce644569",
+    "extracaoSha256": "d4544dca5e5e497a7810ad0b79baa40446ec267a4415d8cb2b3007e6023f8d3a"
+  },
+  "hashes": {
+    "config": "52e4151b4f1891858892ad3aecd873f6f47676f67503d261015a6cec375abec7",
+    "insumos": "b6b9c3ed5c922c4656f584c746597878b5a683c08bf644f6dd9caf98e37a1599",
+    "resultado": "530822c04835d3738b5bfcd3d683e9deb59e02b6e961fd4052cf43075f845129",
+    "memoria": "3f7c1c672de7992aed3ef8dc6945d1732f8f2444d90539a9372bd7fd55e86fa4",
+    "arquivos": {
+      "insumos.json.gz": "da0b13ba76159ef985c9b9969f9a0d34514b1d0078b08db6d9707df74ba0c075",
+      "config.json": "b844be0709a25d4d9ce7197c2abd79da6945358feb1310f503ebd3a497e97e8c",
+      "resultado.json": "3ea8ee559ef09beb9359f3c1974c39b6446e928b5347d0a6d188f3625661c216",
+      "memoria-de-calculo.json.gz": "99d6ce768eac4d682246d064217bcbdda785097110a7a7b236f945300afa2d6b",
+      "ranking-tijolo.csv": "b820048b00806316ad0ca18606d3e19813be9c8708bf15f7c678a77b63f03e66",
+      "ranking-papel.csv": "77f97c44b653e2bf2901182d490e7a80a0d17da62707c54a70be5bdb8f831a48",
+      "a-conferir.csv": "d19dfba193b48d50d7b79cc73ab4252856ed6e8ef0985d4ea9138f559e9a2570",
+      "exclusoes.csv": "f1d7c57e4f3f744d6e764267f04ee0c031e15ce164673c30e45b8d6cc49c1d99"
+    }
+  },
+  "fontes": [
+    {
+      "papel": "Informe Mensal de FII 2025",
+      "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2025.zip",
+      "arquivo": "inf_mensal_fii_2025.zip",
+      "bytes": 1522527,
+      "sha256": "9cf39f5e43b5b2ff1fe2798f516f640cea0c8ec9d70f36f9782c3a52f7d52dc7",
+      "baixadoEm": "2026-12-01T18:11:47.987Z"
+    },
+    {
+      "papel": "Informe Mensal de FII 2026",
+      "url": "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS/inf_mensal_fii_2026.zip",
+      "arquivo": "inf_mensal_fii_2026.zip",
+      "bytes": 1405412,
+      "sha256": "ad8b3eeaf642b0f8bc0886050a4367dd2893f25865ef4b8d04393b38e1729e4f",
+      "baixadoEm": "2026-12-01T18:11:48.093Z"
+    },
+    {
+      "papel": "Histórico de preço diário dos FIIs (B3, boletim BVBG.086)",
+      "url": "historico/fiis.json (neste repositório)",
+      "arquivo": "fiis.json",
+      "bytes": 426800,
+      "sha256": "1cf79977313c5beff31a2050789a1b981049eee2dc8868faca467b98b1b21b21",
+      "pregoes": 80,
+      "ultimoPregao": "2026-11-30"
+    },
+    {
+      "papel": "Cotação e volume dos FIIs (job de FIIs)",
+      "url": "webapp-src/src/data/rendimentosFii.json (neste repositório)",
+      "dataCotacoes": "2026-11-23"
+    }
+  ],
+  "contagens": {
+    "universo": 216,
+    "tijolo": 30,
+    "papel": 16,
+    "aConferir": 7,
+    "exclusoes": 163,
+    "etapas": [
+      {
+        "etapa": "universo e preço",
+        "entram": 216,
+        "ficam": 190
+      },
+      {
+        "etapa": "dados do informe",
+        "entram": 190,
+        "ficam": 186
+      },
+      {
+        "etapa": "classificação e filtros",
+        "entram": 186,
+        "tijolo": 37,
+        "papel": 16
+      },
+      {
+        "etapa": "a conferir",
+        "aConferir": 7,
+        "tijolo": 30,
+        "papel": 16
+      }
+    ]
+  },
+  "publicadoNoApp": true
+}
