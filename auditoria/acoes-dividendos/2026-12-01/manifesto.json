@@ -1,0 +1,76 @@
+{
+  "esquema": 1,
+  "versaoMetodologia": "1.1.0",
+  "geradoEm": "2026-12-01T21:04:55.023Z",
+  "dataExecucao": "2026-12-01",
+  "dataPrecos": "2026-11-30",
+  "ambiente": {
+    "node": "v22.23.5",
+    "plataforma": "linux",
+    "commit": "d22a2ae07c05b36fcb2d8f083785f41454694f44",
+    "execucao": "46744823690"
+  },
+  "codigo": {
+    "calculoSha256": "d2f1e99bce9a06b39b6db80e6720dba746f9b5e843251298fdee6e91131bd86e"
+  },
+  "hashes": {
+    "config": "f484e5d2dfa904f32eb1a3d137e710ecb515a1e5f96a46c9c18ea953516979c4",
+    "insumos": "9f36dbbf77195e25a5ef3dd7b5878c4a97459225ec71a5a6b25ee4ebf7a9d0ae",
+    "resultado": "25572937541cdfbb4d4ec4ebb61e5022b0637c98c7a0ec9dfc7270bb5f88e23e",
+    "memoria": "3da0eabac1765d6335865398ab4a0b659d23a917e924a625e655a1d7e4060013",
+    "arquivos": {
+      "insumos.json.gz": "830152bffb1ae9001932ab2d95255b2e7b4ccd4ed2c1d862f996d78964cf102c",
+      "config.json": "4508a4c468cd24a17e753b348b3bdc4f1028025d9dafac5a8dbbe64958c786fe",
+      "resultado.json": "f486b2457cabddf4b3fa0488a4d1fb6d0fe4b7a5cbe034f088737bdd6d1d8450",
+      "memoria-de-calculo.json.gz": "c47ae3dc52218dd21620244c8222b1af58d386a5cfaa5fd50e511ea22191f794",
+      "ranking.csv": "af420b091b987519b5050f44bd157671ac756c15e98757fe4fce3283a9d00ace",
+      "proventos.csv": "0396f41c0281111f875c3800581e320a6bf024a817410fa48aa841379464e971",
+      "exclusoes.csv": "7a5c1462d164db2b761ed2b89ff6c944367f58b0d74f64b4bfcb52540405dfa6"
+    }
+  },
+  "fontes": [
+    {
+      "papel": "Proventos em dinheiro por ação",
+      "url": "B3, sistemaswebb3-listados.b3.com.br (GetListedSupplementCompany e GetListedCashDividends)",
+      "empresasComProventos": 149
+    },
+    {
+      "papel": "Preço de fechamento (Boletim BVBG.086 da B3)",
+      "url": "historico/acoes.json (neste repositório)",
+      "ultimoPregao": "2026-11-30"
+    }
+  ],
+  "contagens": {
+    "universo": 229,
+    "avaliadas": 115,
+    "noRanking": 100,
+    "exclusoes": 114,
+    "etapas": [
+      {
+        "id": "preco",
+        "descricao": "Sem preço de fechamento recente na B3",
+        "entram": 229,
+        "saem": 30
+      },
+      {
+        "id": "liquidez",
+        "descricao": "Negocia menos de R$ 3.000.000 por dia (média de 21 pregões)",
+        "entram": 199,
+        "saem": 49
+      },
+      {
+        "id": "dados_b3",
+        "descricao": "A B3 não tem proventos publicados para a empresa",
+        "entram": 150,
+        "saem": 32
+      },
+      {
+        "id": "proventos",
+        "descricao": "Não pagou proventos em dinheiro nos últimos 365 dias (2025-11-30 a 2026-11-30)",
+        "entram": 118,
+        "saem": 3
+      }
+    ]
+  },
+  "publicadoNoApp": true
+}
