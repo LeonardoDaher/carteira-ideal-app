@@ -1,5 +1,6 @@
 import { useId, useState } from 'react'
 import type { ClasseCarteira } from '../../domain/classificadorAtivo'
+import type { PosicaoAbertaOpcao } from '../../domain/extratoOpcoesB3'
 import type { CategoriaPosicao } from '../../domain/importacao/planilha'
 import { agruparPosicoes } from '../../domain/painelCarteira'
 import type { LinhaPosicao, OrigemPrecoMedio } from '../../domain/painelCarteira'
@@ -72,6 +73,49 @@ function LinhaDoAtivo({ l, onEditar, onVerLancamentos }: { l: LinhaPosicao; onEd
   )
 }
 
+/** Opções e futuros ainda não zerados no extrato. Não têm preço atual aqui, por isso ficam fora do patrimônio. */
+function GrupoDerivativos({ posicoes, aberto }: { posicoes: PosicaoAbertaOpcao[]; aberto: boolean }) {
+  const { reais, quantidade: quantidadeBR, oculto } = useValores()
+  return (
+    <details className="mc-grupo" open={aberto} data-testid="posicoes-derivativos">
+      <summary aria-label={`Opções e futuros: ${posicoes.length} posição(ões) em aberto`}>
+        <span />
+        <span className="mc-grupo-nome">Opções e futuros</span>
+        <span className="mc-grupo-valor" />
+        <span className="mc-grupo-info">{posicoes.length} em aberto · fora do patrimônio</span>
+        <ChevronDownIcon size={18} className="mc-grupo-seta" />
+      </summary>
+      <ul className="mc-posicoes">
+        {posicoes.map((p) => (
+          <li key={p.codigo} className="mc-posicao">
+            <div className="mc-pos-topo">
+              <strong>{p.codigo}</strong>
+              <span className="mc-nota">{quantidadeBR(p.quantidade)} {p.futuro ? 'contrato(s)' : 'un.'}</span>
+              <span className="mc-selo neutro">{p.futuro ? (p.lado === 'comprada' ? 'Comprado' : 'Vendido') : p.lado === 'comprada' ? 'Comprada' : 'Vendida'}</span>
+            </div>
+            <div className="mc-pos-numeros">
+              <div className="mc-pos-num">
+                <span className="mc-nota">Preço médio</span>
+                <span>{p.futuro ? (oculto ? '****' : `${p.precoMedio.toLocaleString('pt-BR')} pontos`) : reais(p.precoMedio)}</span>
+              </div>
+              {!p.futuro && (
+                <div className="mc-pos-num">
+                  <span className="mc-nota">{p.lado === 'comprada' ? 'Prêmio pago' : 'Prêmio recebido'}</span>
+                  <span>{reais(p.quantidade * p.precoMedio)}</span>
+                </div>
+              )}
+              <div className="mc-pos-num">
+                <span className="mc-nota">Vencimento</span>
+                <span>{p.vencimento ? dataCurta(p.vencimento) : '—'}</span>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </details>
+  )
+}
+
 /**
  * Posições agrupadas como na Área do Investidor da B3 ("Produtos da sua carteira"): um bloco por tipo de
  * ativo, com quantos ativos tem, a fatia da carteira e o valor. Em cada ativo, o lápis abre o painel de
@@ -87,6 +131,7 @@ export function CartaoPosicoes({
   onVerLancamentos,
   excluidos = [],
   onRestaurar,
+  derivativos = [],
 }: {
   linhas: LinhaPosicao[]
   /** Data da Posição da B3 (AAAA-MM-DD), quando há uma. */
@@ -101,6 +146,8 @@ export function CartaoPosicoes({
   /** Ativos da B3 que a pessoa excluiu da lista. */
   excluidos?: string[]
   onRestaurar?: (ativo: string) => void
+  /** Opções e futuros em aberto. */
+  derivativos?: PosicaoAbertaOpcao[]
 }) {
   const idTitulo = useId()
   const { reais } = useValores()
@@ -137,7 +184,7 @@ export function CartaoPosicoes({
       )}
       {semPreco > 0 && <div className="mc-nota">{semPreco} ativo(s) sem preço médio. Toque no lápis do ativo para informar.</div>}
 
-      {linhas.length === 0 && <p className="mc-texto">Nenhuma posição ainda. Importe os extratos da B3 ou adicione uma posição à mão.</p>}
+      {linhas.length === 0 && derivativos.length === 0 && <p className="mc-texto">Nenhuma posição ainda. Importe os extratos da B3 ou adicione uma posição à mão.</p>}
 
       {excluidos.length > 0 && onRestaurar && (
         <details className="mc-detalhes">
@@ -187,6 +234,7 @@ export function CartaoPosicoes({
             )}
           </details>
         ))}
+        {derivativos.length > 0 && <GrupoDerivativos posicoes={derivativos} aberto={grupos.length === 0} />}
       </div>
 
       {editando === 'novo' && (

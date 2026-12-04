@@ -1320,3 +1320,133 @@ describe('Meus Ativos: valores escondidos por padrão (olho)', () => {
     expect(screen.getByRole('button', { name: 'Mostrar valores' })).toBeTruthy()
   })
 })
+
+describe('MinhaCarteira: imposto sobre opções', () => {
+  const csv = [
+    'Data do Negócio;Tipo de Movimentação;Mercado;Prazo/Vencimento;Instituição;Código de Negociação;Quantidade;Preço;Valor',
+    '05/09/2026;Venda;Opção de Compra;-;XP;PETRK600;100;2,00;200,00',
+    '15/09/2026;Compra;Opção de Compra;-;XP;PETRK600;100;0,50;50,00',
+  ].join('\n')
+
+  it('leva o prejuízo de um mês para abater o lucro dos meses seguintes', async () => {
+    const meses = [
+      'Data do Negócio;Tipo de Movimentação;Mercado;Prazo/Vencimento;Instituição;Código de Negociação;Quantidade;Preço;Valor',
+      '06/07/2026;Compra;Opção de Compra;-;XP;PETRK600;100;3,00;300,00',
+      '15/07/2026;Venda;Opção de Compra;-;XP;PETRK600;100;1,00;100,00',
+      '05/08/2026;Venda;Opção de Compra;-;XP;PETRK610;100;2,00;200,00',
+      '17/08/2026;Compra;Opção de Compra;-;XP;PETRK610;100;0,50;50,00',
+      '08/09/2026;Venda;Opção de Compra;-;XP;PETRK620;100;4,00;400,00',
+      '18/09/2026;Compra;Opção de Compra;-;XP;PETRK620;100;1,00;100,00',
+    ].join('\n')
+    render(<MinhaCarteira valoresVisiveis ctx={ctx} hoje={hoje} />)
+    await screen.findByText('Seus gráficos vão aparecer aqui')
+    await enviarArquivo('negociacao.csv', meses)
+    const julho = txt(await screen.findByTestId('ir-mes-2026-07'))
+    expect(julho).toContain('Prejuízo: sem imposto')
+    expect(julho).toContain('Prejuízo a compensar nos próximos meses: de opções e futuros R$ 200,00')
+    const agosto = txt(screen.getByTestId('ir-mes-2026-08'))
+    expect(agosto).toContain('Abatido de meses anteriores: R$ 150,00 de prejuízo com opções')
+    expect(agosto).toContain('Prejuízo a compensar nos próximos meses: de opções e futuros R$ 50,00')
+    const setembro = txt(screen.getByTestId('ir-mes-2026-09'))
+    expect(setembro).toContain('Abatido de meses anteriores: R$ 50,00 de prejuízo com opções')
+    expect(setembro).toContain('DARF R$ 37,46')
+    expect(setembro).not.toContain('a compensar nos próximos meses')
+  })
+
+  it('calcula mini índice e mini dólar, com o prejuízo de day trade abatendo o mês seguinte', async () => {
+    const minis = [
+      'Data do Negócio;Tipo de Movimentação;Mercado;Prazo/Vencimento;Instituição;Código de Negociação;Quantidade;Preço;Valor',
+      '05/08/2026;Compra;Futuro;14/10/2026;XP;WINV26;1;180000;36000,00',
+      '05/08/2026;Venda;Futuro;14/10/2026;XP;WINV26;1;179000;35800,00',
+      '10/09/2026;Compra;Futuro;01/10/2026;XP;WDOV26;1;5000,00;50000,00',
+      '10/09/2026;Venda;Futuro;01/10/2026;XP;WDOV26;1;5050,00;50500,00',
+    ].join('\n')
+    render(<MinhaCarteira valoresVisiveis ctx={ctx} hoje={hoje} />)
+    await screen.findByText('Seus gráficos vão aparecer aqui')
+    await enviarArquivo('negociacao.csv', minis)
+    expect(txt(await screen.findByTestId('ir-mes-2026-08'))).toContain('Prejuízo a compensar nos próximos meses: de day trade R$ 200,00')
+    const setembro = txt(screen.getByTestId('ir-mes-2026-09'))
+    expect(setembro).toContain('Day trade (opções e futuros): lucro de R$ 500,00')
+    expect(setembro).toContain('Prejuízo de meses anteriores abatido: R$ 200,00')
+    expect(setembro).toContain('DARF R$ 55,00')
+    expect(txt(document.body)).not.toContain('fora do escopo')
+  })
+
+  it('lista em Posições as opções e os futuros ainda em aberto', async () => {
+    const abertas = [
+      'Data do Negócio;Tipo de Movimentação;Mercado;Prazo/Vencimento;Instituição;Código de Negociação;Quantidade;Preço;Valor',
+      '10/09/2026;Venda;Opção de Venda;18/12/2026;XP;BBASX13;1000;0,20;200,00',
+      '10/09/2026;Compra;Futuro;14/10/2026;XP;WINV26;2;180000;72000,00',
+    ].join('\n')
+    render(<MinhaCarteira valoresVisiveis ctx={ctx} hoje={hoje} />)
+    await screen.findByText('Seus gráficos vão aparecer aqui')
+    await enviarArquivo('negociacao.csv', abertas)
+    const grupo = txt(await screen.findByTestId('posicoes-derivativos'))
+    expect(grupo).toContain('2 em aberto')
+    expect(grupo).toContain('BBASX13')
+    expect(grupo).toContain('Prêmio recebidoR$ 200,00')
+    expect(grupo).toContain('WINV26')
+    expect(grupo).toContain('180.000 pontos')
+  })
+
+  it('mostra o DARF das opções do extrato de Negociação, sem duplicar no reenvio, e apaga junto com os dados', async () => {
+    render(<MinhaCarteira valoresVisiveis ctx={ctx} hoje={hoje} />)
+    await screen.findByText('Seus gráficos vão aparecer aqui')
+    await enviarArquivo('negociacao.csv', csv)
+    expect(txt(await screen.findByTestId('ir-mes-2026-09'))).toContain('DARF R$ 22,49')
+    expect(txt(document.body)).toContain('2 negócio(s) com opções')
+    await enviarArquivo('negociacao.csv', csv)
+    expect(txt(screen.getByTestId('ir-mes-2026-09'))).toContain('DARF R$ 22,49')
+    fireEvent.click(screen.getByRole('button', { name: 'Apagar todos os dados' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Sim, apagar tudo' }))
+    expect(screen.queryByTestId('ir-mes-2026-09')).toBeNull()
+  })
+})
+
+describe('MinhaCarteira: saldo de prejuízo de anos anteriores', () => {
+  it('abate o saldo informado, grava no aparelho e permite remover', async () => {
+    const csv = [
+      'Data do Negócio;Tipo de Movimentação;Mercado;Prazo/Vencimento;Instituição;Código de Negociação;Quantidade;Preço;Valor',
+      '05/09/2026;Venda;Opção de Compra;-;XP;PETRK600;1000;2,00;2000,00',
+      '15/09/2026;Compra;Opção de Compra;-;XP;PETRK600;1000;0,50;500,00',
+    ].join('\n')
+    render(<MinhaCarteira valoresVisiveis ctx={ctx} hoje={hoje} />)
+    await screen.findByText('Seus gráficos vão aparecer aqui')
+    await enviarArquivo('negociacao.csv', csv)
+    const campo = await screen.findByLabelText(/^Operações comuns/)
+    expect((screen.getByLabelText('Saldo em 31/12 de') as HTMLSelectElement).value).toBe('2025')
+    fireEvent.change(campo, { target: { value: '1.000,00' } })
+    fireEvent.click(screen.getByRole('button', { name: 'Salvar saldo' }))
+    const mes = () => txt(screen.getByTestId('ir-mes-2026-09'))
+    expect(mes()).toContain('Abatido do saldo de anos anteriores: R$ 1.000,00')
+    expect(mes()).toContain('DARF R$ 74,90')
+    await waitFor(() => expect(lerSalvo().saldoPrejuizo).toEqual({ ano: '2025', comum: 1000, daytrade: 0, fii: 0 }))
+    fireEvent.click(screen.getByRole('button', { name: 'Remover saldo' }))
+    expect(mes()).toContain('DARF R$ 224,90')
+  })
+})
+
+describe('MinhaCarteira: units e outros futuros', () => {
+  it('conta unit já vendida como ação e os futuros de boi e dólar cheio no imposto', async () => {
+    const csv = [
+      'Data do Negócio;Tipo de Movimentação;Mercado;Prazo/Vencimento;Instituição;Código de Negociação;Quantidade;Preço;Valor',
+      '03/08/2026;Compra;Mercado à Vista;-;XP;SANB11;1000;30,00;30000,00',
+      '20/08/2026;Venda;Mercado à Vista;-;XP;SANB11;1000;29,00;29000,00',
+      '08/09/2026;Compra;Futuro;30/12/2026;XP;BGIZ26;1;300,00;99000,00',
+      '09/09/2026;Venda;Futuro;30/12/2026;XP;BGIZ26;1;310,00;102300,00',
+      '10/09/2026;Compra;Futuro;01/10/2026;XP;DOLV26;5;5000,00;1250000,00',
+      '10/09/2026;Venda;Futuro;01/10/2026;XP;DOLV26;5;5001,00;1250250,00',
+    ].join('\n')
+    render(<MinhaCarteira valoresVisiveis ctx={ctx} hoje={hoje} />)
+    await screen.findByText('Seus gráficos vão aparecer aqui')
+    await enviarArquivo('negociacao.csv', csv)
+    expect(txt(await screen.findByTestId('ir-mes-2026-08'))).toContain('de ações, ETFs e BDRs R$ 1.000,00')
+    const setembro = txt(screen.getByTestId('ir-mes-2026-09'))
+    expect(setembro).toContain('Opções e futuros: lucro de R$ 3.300,00')
+    expect(setembro).toContain('Day trade (opções e futuros): lucro de R$ 250,00')
+    expect(setembro).toContain('Abatido de meses anteriores: R$ 1.000,00 de prejuízo com ações')
+    expect(txt(document.body)).not.toContain('não sabemos se são ação')
+    expect(txt(document.body)).not.toContain('fora do escopo')
+  })
+})
+

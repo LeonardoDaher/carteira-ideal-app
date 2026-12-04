@@ -8,6 +8,8 @@ import { ativoDoTexto } from './importacao/planilha'
 import type { EventoFuturo, ItemPosicaoB3, ResultadoImportacao } from './importacao/planilha'
 import { desfazerProventosEmPares, ehProdutoDeOpcao, mesclarLancamentos, somarDiasUteis, validarLancamento, type Lancamento, type OrigemLancamento, type SubtipoProvento, type TipoLancamento } from './lancamentos'
 
+import type { SaldoPrejuizo } from './impostoRenda'
+
 export const CHAVE_CARTEIRA = 'carteiraideal.carteira'
 export const VERSAO_CARTEIRA = 1
 
@@ -27,6 +29,8 @@ export interface CarteiraSalva {
   ativosManuais: AtivoManual[]
   /** Ativos da B3 que a pessoa tirou da lista de Posições (ex.: direito de subscrição vencido). O histórico de lançamentos e proventos fica. */
   ativosExcluidos: string[]
+  /** Prejuízo de anos anteriores informado pela pessoa, para o imposto de renda. */
+  saldoPrejuizo?: SaldoPrejuizo
 }
 
 export const CARTEIRA_VAZIA: CarteiraSalva = { lancamentos: [], excluidas: [], posicao: null, dataPosicao: null, eventosFuturos: [], classes: {}, precosMedios: {}, ativosManuais: [], ativosExcluidos: [] }
@@ -128,6 +132,14 @@ function lerAtivosManuais(x: unknown): AtivoManual[] {
   return saida
 }
 
+function lerSaldoPrejuizo(x: unknown): SaldoPrejuizo | null {
+  if (!x || typeof x !== 'object') return null
+  const o = x as Record<string, unknown>
+  const valor = (v: unknown) => (num(v) && v > 0 ? v : 0)
+  if (typeof o.ano !== 'string' || !/^\d{4}$/.test(o.ano)) return null
+  return { ano: o.ano, comum: valor(o.comum), daytrade: valor(o.daytrade), fii: valor(o.fii) }
+}
+
 /** Preços médios gravados: só valores numéricos maiores que zero. */
 function lerPrecos(x: unknown): Record<string, number> {
   const saida: Record<string, number> = {}
@@ -210,7 +222,9 @@ export function lerCarteiraSalva(bruto: string | null): CarteiraSalva | null {
     if (o?.versao !== VERSAO_CARTEIRA || !o.carteira || typeof o.carteira !== 'object') return null
     const c = o.carteira
     const posicao = Array.isArray(c.posicao) ? lista(c.posicao, itemPosicaoValido) : null
+    const saldoPrejuizo = lerSaldoPrejuizo(c.saldoPrejuizo)
     return limparProventosEmPares(canonizarAtivos({
+      ...(saldoPrejuizo ? { saldoPrejuizo } : {}),
       // Carteiras gravadas antes de a importação ignorar opções trazem contratos já vencidos como "posição".
       lancamentos: lista(c.lancamentos, lancamentoValido).filter((l) => !ehProdutoDeOpcao(l.ativo)),
       excluidas: Array.isArray(c.excluidas) ? c.excluidas.filter(txt) : [],
@@ -249,6 +263,8 @@ export interface ResumoArquivo {
   cobertos: number
   posicaoItens: number
   eventosFuturos: number
+  /** Negócios com opções lidos do arquivo (vão para o imposto, não para a carteira). */
+  opcoes?: number
   erros: number
   avisos: string[]
   erroGeral?: string
@@ -279,6 +295,7 @@ export function aplicarImportacao(carteira: CarteiraSalva, arquivos: ArquivoImpo
       eventosFuturos: r.eventosFuturos?.length ?? 0,
       erros: r.erros.length,
       avisos: r.avisos,
+      ...(r.negociosOpcoes?.length ? { opcoes: r.negociosOpcoes.length } : {}),
       ...(r.erroGeral ? { erroGeral: r.erroGeral } : {}),
     })
   }

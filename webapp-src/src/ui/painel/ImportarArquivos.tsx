@@ -46,6 +46,7 @@ function descreverResumo(r: ResumoArquivo): string {
   if (r.substituidos + r.cobertos) partes.push(`${r.substituidos + r.cobertos} substituído(s) por fonte mais precisa`)
   if (r.posicaoItens) partes.push(`posição com ${r.posicaoItens} ativo(s)`)
   if (r.eventosFuturos) partes.push(`${r.eventosFuturos} provento(s) a receber`)
+  if (r.opcoes) partes.push(`${r.opcoes} negócio(s) com opções e futuros (veja Imposto de renda)`)
   return partes.length ? partes.join(' · ') : 'nada novo para importar'
 }
 

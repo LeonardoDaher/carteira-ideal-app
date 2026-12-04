@@ -1,4 +1,4 @@
-// Leitura do extrato de Negociação da B3 (Área do Investidor) só para opções, e apuração dos resultados que alimentam o
+// Leitura do extrato de Negociação da B3 (Área do Investidor) para opções, contratos futuros (WIN, WDO, IND, DOL, BIT, CCM e BGI), e apuração dos resultados que alimentam o
 // imposto mensal. Contas puras; o arquivo é lido no navegador e nunca sai do aparelho.
 //
 // Como o resultado é apurado, por código de opção (série):
@@ -7,6 +7,9 @@
 //    resultado pelo preço médio. Vale para posição comprada e para vendida (lançada).
 //  - Posição que ficou aberta e cujo vencimento já passou: sem informação de exercício, considera-se que venceu sem valor
 //    (comprada perde o prêmio, vendida fica com ele). Se foi exercida, a pessoa marca e a série sai da conta.
+// Nos futuros a conta é a mesma, sobre o valor financeiro de cada negócio (a coluna Valor, já com o multiplicador do contrato):
+// a diferença entre venda e compra equivale à soma dos ajustes diários até o encerramento. Contrato que venceu sem
+// encerramento no extrato fica fora da conta (o preço de liquidação não vem no arquivo), e não há IRRF sobre o valor vendido.
 // Corretagem e emolumentos não vêm no extrato e ficam de fora.
 import { lerData, lerNumero, lerTexto, normalizarCabecalho } from './importacao/celulas'
 import type { Matriz } from './importacao/celulas'
@@ -22,7 +25,13 @@ export interface NegocioOpcao {
   valor: number
   /** Vencimento, se o extrato trouxer (AAAA-MM-DD). */
   vencimento: string | null
+  /** Contrato futuro; ausente = opção. */
+  futuro?: boolean
 }
+
+/** Reais por ponto (ou por unidade de cotação) de cada futuro aceito. O DI fica de fora: o ajuste dele não é a diferença de preços. */
+const MULTIPLICADOR: Record<string, number> = { WIN: 0.2, WDO: 10, IND: 1, DOL: 50, BIT: 0.1, CCM: 450, BGI: 330 }
+const CONTRATO_FUTURO = /^(WIN|WDO|IND|DOL|BIT|CCM|BGI)[FGHJKMNQUVXZ]\d{2}$/
 
 export interface LeituraExtrato {
   reconhecido: boolean
@@ -43,7 +52,7 @@ export async function lerMatrizesDoArquivo(nome: string, bytes: ArrayBuffer): Pr
   throw new Error('Formato não suportado. Envie o extrato de Negociação da B3 em .xlsx ou .csv.')
 }
 
-/** Lê as linhas de opções de uma aba do extrato de Negociação. Se a aba não tem o cabeçalho esperado, `reconhecido` é falso. */
+/** Lê as linhas de opções e futuros de uma aba do extrato de Negociação. Se a aba não tem o cabeçalho esperado, `reconhecido` é falso. */
 export function lerNegociosOpcoes(matriz: Matriz): LeituraExtrato {
   const vazio: LeituraExtrato = { reconhecido: false, negocios: [], ignoradas: 0, erros: [] }
   let cab = -1
@@ -73,7 +82,9 @@ export function lerNegociosOpcoes(matriz: Matriz): LeituraExtrato {
     const linha = matriz[i]
     if (linha.every((c) => lerTexto(c) === '')) continue
     const n = i + 1
-    if (!/OPCAO/.test(normalizarCabecalho(linha[iMercado]))) {
+    const mercado = normalizarCabecalho(linha[iMercado])
+    const futuro = mercado.startsWith('FUTURO') && CONTRATO_FUTURO.test(lerTexto(linha[iCodigo]).toUpperCase())
+    if (!futuro && !/OPCAO/.test(mercado)) {
       r.ignoradas++
       continue
     }
@@ -90,8 +101,9 @@ export function lerNegociosOpcoes(matriz: Matriz): LeituraExtrato {
     const q = Math.abs(quantidade)
     const valor = iValor >= 0 ? lerNumero(linha[iValor]) : null
     r.negocios.push({
-      data, codigo, lado, quantidade: q, preco: Math.abs(preco), valor: Math.abs(valor ?? q * preco),
+      data, codigo, lado, quantidade: q, preco: Math.abs(preco), valor: Math.abs(valor ?? q * preco * (futuro ? MULTIPLICADOR[codigo.slice(0, 3)] : 1)),
       vencimento: iVenc >= 0 ? lerData(linha[iVenc]) : null,
+      ...(futuro ? { futuro } : {}),
     })
   }
   return r
@@ -145,6 +157,8 @@ export interface PosicaoAbertaOpcao {
   vencida: boolean
   /** A pessoa marcou que a série foi exercida: não entra no imposto como opção. */
   exercida: boolean
+  /** Futuro: o preço médio está em pontos. */
+  futuro?: boolean
 }
 
 export interface ApuracaoExtrato {
@@ -213,18 +227,20 @@ export function apurarNegocios(negocios: NegocioOpcao[], hoje: string, exercidas
       const dt = Math.min(qC, qV)
       if (dt > 0) soma(dia, 'daytrade', codigo, dt * (pmV - pmC))
       const vendidoDoSwing = vV - dt * pmV
-      if (vendidoDoSwing > 0.005) vendidoSwing.set(dia, (vendidoSwing.get(dia) ?? 0) + vendidoDoSwing)
+      if (vendidoDoSwing > 0.005 && !doDia[0].futuro) vendidoSwing.set(dia, (vendidoSwing.get(dia) ?? 0) + vendidoDoSwing)
       if (qC > dt) soma(dia, 'swing', codigo, aplicar(pos, qC - dt, pmC))
       else if (qV > dt) soma(dia, 'swing', codigo, aplicar(pos, -(qV - dt), pmV))
     }
     if (pos.qtd !== 0) {
       const ultima = lista[lista.length - 1].data
-      const vencimento = lista.find((n) => n.vencimento)?.vencimento ?? vencimentoInferido(codigo, ultima)
+      const futuro = lista[0].futuro === true
+      const vencimento = lista.find((n) => n.vencimento)?.vencimento ?? (futuro ? null : vencimentoInferido(codigo, ultima))
       const vencida = vencimento !== null && vencimento < hoje
-      const exercida = vencida && exercidas.has(codigo)
+      const exercida = vencida && !futuro && exercidas.has(codigo)
       const quantidade = Math.abs(pos.qtd)
-      abertas.push({ codigo, lado: pos.qtd > 0 ? 'comprada' : 'vendida', quantidade, precoMedio: arred(pos.pm), vencimento, vencida, exercida })
-      if (vencida && !exercida && vencimento) soma(vencimento, 'swing', codigo, pos.qtd > 0 ? -quantidade * pos.pm : quantidade * pos.pm)
+      const precoMedio = arred(futuro ? pos.pm / MULTIPLICADOR[codigo.slice(0, 3)] : pos.pm)
+      abertas.push({ codigo, lado: pos.qtd > 0 ? 'comprada' : 'vendida', quantidade, precoMedio, vencimento, vencida, exercida, ...(futuro ? { futuro } : {}) })
+      if (vencida && !exercida && !futuro && vencimento) soma(vencimento, 'swing', codigo, pos.qtd > 0 ? -quantidade * pos.pm : quantidade * pos.pm)
     }
   }
 

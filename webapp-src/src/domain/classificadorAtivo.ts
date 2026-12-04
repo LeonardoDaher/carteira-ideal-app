@@ -128,6 +128,12 @@ function classificarCategoriaEtf(nome: string, categoria: string): Classificacao
   }
 }
 
+/** Units da B3 (pacotes de ações ON e PN): terminam em 11, mas são ações. Inclui as que já saíram da bolsa, por causa do histórico. */
+const UNITS: ReadonlySet<string> = new Set([
+  'ALUP11', 'BIDI11', 'BPAC11', 'BRBI11', 'CPLE11', 'ENGI11', 'GETT11', 'IGTI11', 'KLBN11', 'MODL11', 'PPLA11', 'RNEW11',
+  'SANB11', 'SAPR11', 'SULA11', 'TAEE11', 'TIET11', 'VVAR11',
+])
+
 function classificarTicker(ticker: string, cat: CatalogoAtivos): Classificacao | null {
   const etf = cat.etfs.get(ticker)
   if (etf) return classificarCategoriaEtf(etf.nome, etf.categoria)
@@ -139,6 +145,8 @@ function classificarTicker(ticker: string, cat: CatalogoAtivos): Classificacao |
     return r('bdrs', 'alta', 'BDR: recibo de ação estrangeira.')
   }
   if (cat.fiis.has(ticker)) return r('fiis', 'alta', 'Está na lista de fundos imobiliários.')
+
+  if (UNITS.has(ticker)) return r('acoesETFs', 'alta', 'Unit: pacote de ações negociado com terminação 11.')
 
   const m = ticker.match(/^[A-Z][A-Z0-9]{3}(\d{1,2})$/)
   if (!m) return null

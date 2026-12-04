@@ -5,7 +5,7 @@
 //  - Day trade: 20% sobre o ganho líquido do mês, apurado separadamente.
 //  - Prejuízo do mês e de meses anteriores abate ganhos futuros da mesma categoria (swing com swing, day trade com day trade).
 //  - IRRF ("dedo-duro"): 0,005% sobre o valor das vendas nas operações comuns; 1% sobre o ganho diário líquido no day trade.
-//    É abatido do imposto do mês, e a sobra fica de crédito para os meses seguintes.
+//    É abatido do imposto do mês, e a sobra fica de crédito para os meses seguintes do mesmo ano.
 //  - DARF abaixo de R$ 10,00 não é pago: o valor se acumula para o mês seguinte.
 //  - Vencimento: último dia útil do mês seguinte (aqui só se desconta sábado e domingo; feriados ficam de fora).
 // Simplificações: o resultado de cada operação é informado já líquido de corretagem e emolumentos; exercício de opção
@@ -90,7 +90,13 @@ export function apurarMeses(operacoes: OperacaoIr[]): MesIr[] {
   let prejDt = 0
   let credito = 0
   let acumulado = 0
+  let ano = ''
   return meses.map((mes) => {
+    // Sobra de IRRF só abate imposto dentro do mesmo ano; o que sobrar vai para a declaração anual.
+    if (mes.slice(0, 4) !== ano) {
+      ano = mes.slice(0, 4)
+      credito = 0
+    }
     const doMes = operacoes.filter((o) => mesDe(o.data) === mes)
     const swing = doMes.filter((o) => o.categoria === 'swing')
     const dt = doMes.filter((o) => o.categoria === 'daytrade')

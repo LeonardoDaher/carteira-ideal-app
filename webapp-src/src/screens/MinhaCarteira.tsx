@@ -2,6 +2,10 @@ import { useId, useMemo, useRef, useState } from 'react'
 import { CATALOGO_ATIVOS } from '../data/catalogoAtivos'
 import { classificarPosicoes } from '../domain/classesDaCarteira'
 import { classificarAtivo } from '../domain/classificadorAtivo'
+import { apurarNegocios } from '../domain/extratoOpcoesB3'
+import { EXTRATO_VAZIO, acrescentarNegocios, gravarExtratoSalvo, lerExtratoSalvo, lerOperacoesManuais } from '../domain/extratoOpcoesSalvo'
+import type { ArquivoImportado } from '../domain/carteiraSalva'
+import { apurarMeses } from '../domain/impostoOpcoes'
 import type { ClasseCarteira } from '../domain/classificadorAtivo'
 import { apurarImpostoRenda, categoriaIR } from '../domain/impostoRenda'
 import { capitalAplicadoPorMes, composicaoDasLinhas, montarPainel, proventosDoMes, proventosMensais, proximosProventos, resumoDeProventos } from '../domain/painelCarteira'
@@ -106,8 +110,42 @@ export function MinhaCarteira({ ctx, hoje, valoresVisiveis = false }: { ctx: App
     () => (ativo: string) => categoriaIR(ativo, classesEfetivas[ativo] ?? classificarAtivo(ativo, CATALOGO_ATIVOS).classe, CATALOGO_ATIVOS),
     [classesEfetivas],
   )
-  const apuracaoIR = useMemo(() => apurarImpostoRenda(c.lancamentos, categoriaDoAtivo), [c.lancamentos, categoriaDoAtivo])
   const temDados = c.lancamentos.length > 0 || !!c.posicao || c.ativosManuais.length > 0
+
+  // Opções e futuros ficam fora da carteira; o imposto delas usa o mesmo que a aba Imposto do Simule Opções guarda.
+  const [extratoOpcoes, setExtratoOpcoes] = useState(lerExtratoSalvo)
+  const [opcoesManuais] = useState(lerOperacoesManuais)
+  const opcoes = useMemo(() => {
+    const a = apurarNegocios(extratoOpcoes.negocios, hojeISO, new Set(extratoOpcoes.exercidas))
+    return {
+      meses: apurarMeses([...opcoesManuais, ...a.operacoes]),
+      emAberto: a.abertas.filter((p) => !p.vencida),
+      abertas: a.abertas.filter((p) => !p.vencida).length,
+      vencidas: a.abertas.filter((p) => p.vencida && !p.exercida && !p.futuro).length,
+      futurosSemEncerramento: a.abertas.filter((p) => p.vencida && p.futuro).length,
+    }
+  }, [extratoOpcoes, opcoesManuais, hojeISO])
+
+  // Ações e opções numa conta só: o prejuízo de um lado abate o lucro do outro.
+  const apuracaoIR = useMemo(
+    () => apurarImpostoRenda(
+      c.lancamentos,
+      categoriaDoAtivo,
+      opcoes.meses.map((m) => ({ mes: m.mes, swing: m.resultadoSwing, daytrade: m.resultadoDayTrade, irrf: m.irrfSwing + m.irrfDayTrade })),
+      c.saldoPrejuizo ?? null,
+    ),
+    [c.lancamentos, categoriaDoAtivo, opcoes, c.saldoPrejuizo],
+  )
+
+  function importar(arquivos: ArquivoImportado[]) {
+    let extrato = lerExtratoSalvo()
+    for (const { nome, resultado } of arquivos) {
+      if (resultado.negociosOpcoes?.length) extrato = acrescentarNegocios(extrato, resultado.negociosOpcoes, nome)
+    }
+    gravarExtratoSalvo(extrato)
+    setExtratoOpcoes(extrato)
+    return h.importarArquivos(arquivos)
+  }
 
   /** "Lançamento direto": rola até a lista e abre o formulário de novo lançamento. */
   function abrirLancamento() {
@@ -143,7 +181,7 @@ export function MinhaCarteira({ ctx, hoje, valoresVisiveis = false }: { ctx: App
       </div>
       {oculto && temDados && <p className="mc-nota">Valores ocultos (****). Toque no olho para ver.</p>}
 
-      <ImportarArquivos onImportar={h.importarArquivos} onLancarDireto={abrirLancamento} />
+      <ImportarArquivos onImportar={importar} onLancarDireto={abrirLancamento} />
 
       {h.hidratado && !temDados && (
         <>
@@ -193,10 +231,11 @@ export function MinhaCarteira({ ctx, hoje, valoresVisiveis = false }: { ctx: App
           onVerLancamentos={verLancamentosDe}
           excluidos={c.ativosExcluidos}
           onRestaurar={h.restaurarAtivo}
+          derivativos={opcoes.emAberto}
         />
       )}
 
-      {h.hidratado && temDados && <CartaoImpostoRenda apuracao={apuracaoIR} />}
+      {h.hidratado && (temDados || opcoes.meses.length > 0 || !!c.saldoPrejuizo) && <CartaoImpostoRenda apuracao={apuracaoIR} opcoes={opcoes} saldo={c.saldoPrejuizo ?? null} onSaldo={h.definirSaldoPrejuizo} anoAtual={Number(hojeISO.slice(0, 4))} />}
 
       {h.hidratado && temDados && <CartaoPosicaoDeclaracao lancamentos={c.lancamentos} hoje={hojeISO} categoriaDe={categoriaDoAtivo} />}
 
@@ -231,12 +270,14 @@ export function MinhaCarteira({ ctx, hoje, valoresVisiveis = false }: { ctx: App
             </label>
             {apagando ? (
               <>
-                <span className="mc-nota">Apagar todos os lançamentos e a Posição deste aparelho?</span>
+                <span className="mc-nota">Apagar todos os lançamentos, a Posição e o extrato de opções e futuros deste aparelho?</span>
                 <button
                   type="button"
                   className="btn btn-secondary mc-btn mc-perigo"
                   onClick={() => {
                     h.limpar()
+                    gravarExtratoSalvo(EXTRATO_VAZIO)
+                    setExtratoOpcoes(EXTRATO_VAZIO)
                     setApagando(false)
                     setAviso({ tipo: 'ok', texto: 'Dados apagados deste aparelho.' })
                   }}

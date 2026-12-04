@@ -6,6 +6,7 @@ import { adicionarLancamento, corrigirLancamento, excluirLancamento } from '../d
 import { chaveDoAtivoManual, validarAtivoManual } from '../domain/ativosManuais'
 import type { AtivoManual } from '../domain/ativosManuais'
 import type { ClasseCarteira } from '../domain/classificadorAtivo'
+import type { SaldoPrejuizo } from '../domain/impostoRenda'
 import type { LancamentoNovo, ProblemaLancamento } from '../domain/lancamentos'
 
 /**
@@ -137,6 +138,15 @@ export function useCarteiraReal(hoje: string) {
     [aplicar],
   )
 
+  /** Guarda (ou, com null, apaga) o saldo de prejuízo de anos anteriores. */
+  const definirSaldoPrejuizo = useCallback(
+    (saldo: SaldoPrejuizo | null) => {
+      const { saldoPrejuizo: _antigo, ...resto } = ref.current
+      aplicar(saldo ? { ...resto, saldoPrejuizo: saldo } : resto)
+    },
+    [aplicar],
+  )
+
   const definirDataPosicao = useCallback((dataPosicao: string) => aplicar({ ...ref.current, dataPosicao }), [aplicar])
   const limpar = useCallback(() => aplicar(carteiraVazia()), [aplicar])
   const exportarBackup = useCallback(() => serializarCarteira(ref.current), [])
@@ -152,7 +162,7 @@ export function useCarteiraReal(hoje: string) {
     [aplicar],
   )
 
-  return { carteira, hidratado, importarArquivos, adicionar, corrigir, excluir, definirClasse, definirPrecoMedio, salvarAtivoManual, removerAtivoManual, excluirAtivo, restaurarAtivo, definirDataPosicao, limpar, exportarBackup, restaurarBackup }
+  return { carteira, hidratado, importarArquivos, adicionar, corrigir, excluir, definirClasse, definirPrecoMedio, salvarAtivoManual, removerAtivoManual, excluirAtivo, restaurarAtivo, definirSaldoPrejuizo, definirDataPosicao, limpar, exportarBackup, restaurarBackup }
 }
 
 export type CarteiraReal = ReturnType<typeof useCarteiraReal>

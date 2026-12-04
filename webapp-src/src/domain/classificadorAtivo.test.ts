@@ -109,7 +109,7 @@ describe('Ticker', () => {
     expect(precisaConfirmar(c)).toBe(confirmar)
   })
   it('terminação 11 desconhecida não é adivinhada', () => {
-    const c = classe('KLBN11')
+    const c = classe('XPTO11')
     expect(c.classe).toBeNull()
     expect(c.alternativas).toEqual(expect.arrayContaining(['fiis', 'acoesETFs']))
   })

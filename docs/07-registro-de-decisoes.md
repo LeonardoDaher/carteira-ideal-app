@@ -2426,3 +2426,11 @@ Pedido do responsável: o 3T26 do BBAS3 já tinha sido divulgado e a fundamental
 **Efeito nos dados de 26/11/2026** (teto de Bazin / Graham / valor justo): SAPR11 R$ 9,21 / 39,53 / sem cálculo; TAEE11 52,07 / 23,83 / 43,11; KLBN11 15,05 / não se aplica / 26,93; ENGI11 8,33 / 56,71 / 48,78; ALUP11 16,50 / 45,43 / 41,56; SANB11 36,21 / 51,81 / 19,61 (verde, com alerta); IGTI11 5,06 / 26,75 / 7,82. BPAC11 não tem fundamentos no arquivo e continua sem análise.
 
 **Não alterado:** os rankings Top 15 de valor usam outro cálculo (auditado) e não foram revisados nesta decisão.
+
+## D143 (04/12/2026): opções, mini índice e mini dólar em Meus Ativos
+
+**Pedido** do responsável: o extrato de Negociação enviado em Meus Ativos deve calcular o imposto das opções, do WIN e do WDO, compensar prejuízos nos meses seguintes e listar as posições em aberto.
+
+**Decisões.** Os negócios ficam no mesmo armazenamento da aba Imposto do Simule Opções (`domain/extratoOpcoesSalvo.ts`); reenviar o mesmo período não duplica. As posições em aberto aparecem em Posições, fora do patrimônio (sem preço atual). Minicontrato vencido sem encerramento no extrato fica fora da conta. Em Meus Ativos a apuração é uma só (IN RFB 1585/2015, art. 64; confirmado pelo responsável): prejuízo em operação comum com ações, ETFs e BDRs abate lucro com opções e minicontratos, e o contrário, com o abatimento informado mês a mês. Day trade só abate day trade e FII só FII. A aba Imposto do Simule Opções continua considerando só opções e minicontratos. Em Meus Ativos a pessoa pode informar o saldo de prejuízo no fim de um ano (comum, day trade e FII); ele vale a partir de janeiro seguinte, substitui o calculado até ali e entra no backup. O backup de Meus Ativos não inclui esse extrato.
+
+**Complemento** (04/12/2026). Entram na conta os futuros WIN, WDO, IND, DOL, BIT, CCM e BGI (o DI fica de fora). Units (SANB11, TAEE11, SAPR11, TIET11, SULA11 e outras) são classificadas como ações, mesmo já vendidas.

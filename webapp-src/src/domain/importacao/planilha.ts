@@ -20,6 +20,7 @@
 // Regra de transparência: linha que não dá para ler NÃO some em silêncio; vira um erro com o
 // número da linha. Tipos de movimentação que ignoramos de propósito viram um aviso agregado.
 import { normalizarBusca } from '../rendaFii'
+import type { NegocioOpcao } from '../extratoOpcoesB3'
 import type { LancamentoNovo, OrigemLancamento, SubtipoProvento, TipoLancamento } from '../lancamentos'
 import { PADRAO_TICKER, desfazerProventosEmPares, ehProdutoDeOpcao, ehTickerDeBolsa, validarLancamento } from '../lancamentos'
 import { lerData, lerNumero, lerTexto, linhaVazia, normalizarCabecalho, type Celula, type Matriz } from './celulas'
@@ -81,6 +82,8 @@ export interface ResultadoImportacao {
   posicao?: ItemPosicaoB3[]
   /** Só nos perfis b3-proventos-a-receber. */
   eventosFuturos?: EventoFuturo[]
+  /** Negócios com opções e futuros do extrato de Negociação: não viram lançamento, só alimentam o imposto. */
+  negociosOpcoes?: NegocioOpcao[]
 }
 
 type Campo =

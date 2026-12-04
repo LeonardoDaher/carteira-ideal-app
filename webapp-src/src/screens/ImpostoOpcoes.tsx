@@ -1,29 +1,16 @@
 import { useEffect, useMemo, useState } from 'react'
 import { apurarNegocios, juntarLeituras, lerMatrizesDoArquivo, lerNegociosOpcoes } from '../domain/extratoOpcoesB3'
-import type { NegocioOpcao } from '../domain/extratoOpcoesB3'
+import { CHAVE_OPCOES_MANUAIS, EXTRATO_VAZIO, gravarExtratoSalvo, lerExtratoSalvo, lerOperacoesManuais } from '../domain/extratoOpcoesSalvo'
+import type { ExtratoSalvo } from '../domain/extratoOpcoesSalvo'
 import { apurarMeses, ALIQUOTA, DARF_MINIMO, IRRF_DAYTRADE, IRRF_SWING } from '../domain/impostoOpcoes'
 import type { CategoriaIr, OperacaoIr } from '../domain/impostoOpcoes'
 import { formatarData } from '../domain/rendaFii'
 import { reais } from '../domain/mercadoOficial'
 import { CampoReais } from '../ui/CampoReais'
 
-const CHAVE = 'carteira-ideal:imposto-opcoes:v1'
 const dinheiro = (v: number) => (v < 0 ? `−${reais(-v)}` : reais(v))
 const NOMES_MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
 const nomeMes = (mes: string) => `${NOMES_MESES[Number(mes.slice(5, 7)) - 1]} de ${mes.slice(0, 4)}`
-
-const CHAVE_B3 = 'carteira-ideal:imposto-opcoes-b3:v1'
-interface ExtratoSalvo { negocios: NegocioOpcao[]; exercidas: string[]; ignoradas: number; arquivos: string[]; avisos: string[] }
-const EXTRATO_VAZIO: ExtratoSalvo = { negocios: [], exercidas: [], ignoradas: 0, arquivos: [], avisos: [] }
-
-function lerExtrato(): ExtratoSalvo {
-  try {
-    const b = JSON.parse(window.localStorage.getItem(CHAVE_B3) ?? 'null')
-    return b && Array.isArray(b.negocios) ? { ...EXTRATO_VAZIO, ...b } : EXTRATO_VAZIO
-  } catch {
-    return EXTRATO_VAZIO
-  }
-}
 
 async function bytesDe(f: File): Promise<ArrayBuffer> {
   if (typeof f.arrayBuffer === 'function') return f.arrayBuffer()
@@ -35,23 +22,14 @@ async function bytesDe(f: File): Promise<ArrayBuffer> {
   })
 }
 
-function ler(): OperacaoIr[] {
-  try {
-    const bruto = JSON.parse(window.localStorage.getItem(CHAVE) ?? '[]')
-    return Array.isArray(bruto) ? bruto.filter((o) => o && typeof o.data === 'string' && Number.isFinite(o.resultado)) : []
-  } catch {
-    return []
-  }
-}
-
 /**
  * Aba "Imposto": o usuário lança o resultado de cada operação encerrada com opções (ganho ou prejuízo) e o app apura mês a
  * mês o imposto de renda: 15% no swing trade, 20% no day trade, compensação de prejuízos, IRRF e DARF com vencimento.
  * Os lançamentos ficam só neste aparelho (localStorage). Educacional: não substitui contador nem a apuração da corretora.
  */
 export function ImpostoOpcoes() {
-  const [manuais, setOperacoes] = useState<OperacaoIr[]>(ler)
-  const [extrato, setExtrato] = useState<ExtratoSalvo>(lerExtrato)
+  const [manuais, setOperacoes] = useState<OperacaoIr[]>(lerOperacoesManuais)
+  const [extrato, setExtrato] = useState<ExtratoSalvo>(lerExtratoSalvo)
   const [lendo, setLendo] = useState(false)
   const [erroArquivo, setErroArquivo] = useState<string | null>(null)
   const [data, setData] = useState(() => new Date().toISOString().slice(0, 10))
@@ -62,11 +40,9 @@ export function ImpostoOpcoes() {
   const [vendido, setVendido] = useState(0)
 
   useEffect(() => {
-    try { window.localStorage.setItem(CHAVE, JSON.stringify(manuais)) } catch { /* sem armazenamento: segue só na memória */ }
+    try { window.localStorage.setItem(CHAVE_OPCOES_MANUAIS, JSON.stringify(manuais)) } catch { /* sem armazenamento: segue só na memória */ }
   }, [manuais])
-  useEffect(() => {
-    try { window.localStorage.setItem(CHAVE_B3, JSON.stringify(extrato)) } catch { /* idem */ }
-  }, [extrato])
+  useEffect(() => gravarExtratoSalvo(extrato), [extrato])
 
   const hoje = new Date().toISOString().slice(0, 10)
   const apuracao = useMemo(() => apurarNegocios(extrato.negocios, hoje, new Set(extrato.exercidas)), [extrato, hoje])
@@ -90,7 +66,7 @@ export function ImpostoOpcoes() {
       if (!junto.reconhecido) {
         setErroArquivo('Não encontrei o extrato de Negociação da B3 neste arquivo. Na Área do Investidor, abra Extratos → Negociação, filtre o período e baixe em Excel.')
       } else if (junto.negocios.length === 0) {
-        setErroArquivo('O extrato foi lido, mas não tem negócios com opções neste período.')
+        setErroArquivo('O extrato foi lido, mas não tem negócios com opções ou futuros neste período.')
       } else {
         setExtrato({ negocios: junto.negocios, exercidas: [], ignoradas: junto.ignoradas, arquivos: arquivos.map((f) => f.name), avisos: junto.erros })
       }
@@ -123,14 +99,15 @@ export function ImpostoOpcoes() {
         <span className="muted small justify">
           Lance o resultado de cada operação encerrada (opção vendida, comprada, desmontada ou que venceu sem valor) e veja, mês a mês, quanto de imposto
           pagar. Swing trade paga <strong>{ALIQUOTA.swing * 100}%</strong> e day trade <strong>{ALIQUOTA.daytrade * 100}%</strong> sobre o ganho líquido do mês, sem a isenção dos R$ 20 mil
-          (que vale só para ações à vista). Prejuízos abatem ganhos futuros da mesma categoria.
+          (que vale só para ações à vista). Prejuízos abatem ganhos futuros da mesma categoria. Prejuízo com ações em swing trade também abate esse lucro:
+          esta aba considera só opções e futuros, e a conta junto com as ações está em Meus Ativos.
         </span>
       </div>
 
       <div className="card col" style={{ gap: 10 }} data-testid="imposto-extrato">
         <span style={{ fontWeight: 700 }}>Enviar o extrato da B3</span>
         <span className="muted small justify">
-          Na Área do Investidor da B3 (Extratos → Negociação), baixe o período inteiro em Excel (.xlsx) ou CSV e envie aqui. O app separa as opções, apura day trade e swing
+          Na Área do Investidor da B3 (Extratos → Negociação), baixe o período inteiro em Excel (.xlsx) ou CSV e envie aqui. O app separa as opções e os futuros, apura day trade e swing
           e calcula o imposto mês a mês. O arquivo é lido no seu aparelho e não é enviado a nenhum servidor.
         </span>
         <label className="chip" style={{ alignSelf: 'flex-start', cursor: 'pointer' }}>
@@ -144,7 +121,7 @@ export function ImpostoOpcoes() {
         {extrato.negocios.length > 0 && (
           <div className="col" style={{ gap: 6 }} data-testid="imposto-resumo-extrato">
             <span className="small">
-              <strong>{extrato.negocios.length}</strong> negócios com opções lidos de {extrato.arquivos.join(', ') || 'extrato salvo'}
+              <strong>{extrato.negocios.length}</strong> negócios com opções e futuros lidos de {extrato.arquivos.join(', ') || 'extrato salvo'}
               {apuracao.periodo ? ` (${formatarData(apuracao.periodo.de)} a ${formatarData(apuracao.periodo.ate)})` : ''}; {extrato.ignoradas} linhas de outros mercados foram ignoradas.
             </span>
             {extrato.avisos.slice(0, 5).map((a) => <span key={a} className="tiny" style={{ color: 'var(--danger)' }}>{a}</span>)}
@@ -154,11 +131,11 @@ export function ImpostoOpcoes() {
                 {apuracao.abertas.map((p) => (
                   <div key={p.codigo} className="row" style={{ gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
                     <span className="small">
-                      {p.codigo}: {p.quantidade.toLocaleString('pt-BR')} {p.lado} a {reais(p.precoMedio)}
+                      {p.codigo}: {p.quantidade.toLocaleString('pt-BR')} {p.lado} a {p.futuro ? `${p.precoMedio.toLocaleString('pt-BR')} pontos` : reais(p.precoMedio)}
                       {p.vencimento ? ` · vence ${formatarData(p.vencimento)}` : ' · vencimento não identificado'}
-                      {p.vencida ? (p.exercida ? ' · exercida (fora da conta)' : ' · venceu sem valor') : ' · em aberto (fora da conta)'}
+                      {p.vencida ? (p.futuro ? ' · vencido sem encerramento (fora da conta)' : p.exercida ? ' · exercida (fora da conta)' : ' · venceu sem valor') : ' · em aberto (fora da conta)'}
                     </span>
-                    {p.vencida && (
+                    {p.vencida && !p.futuro && (
                       <button className="chip" aria-pressed={p.exercida} onClick={() => alternarExercida(p.codigo)}>
                         {p.exercida ? 'Foi sem valor' : 'Foi exercida'}
                       </button>
@@ -248,6 +225,8 @@ export function ImpostoOpcoes() {
                 )}
                 {m.creditoUsado > 0 && <div className="tabela-bdr small"><span className="muted">Crédito de IRRF de meses anteriores</span><span>−{reais(m.creditoUsado)}</span></div>}
                 {m.acumuladoAnterior > 0 && <div className="tabela-bdr small"><span className="muted">DARF acumulado de meses anteriores</span><span>+{reais(m.acumuladoAnterior)}</span></div>}
+                {m.prejuizoSwingSeguinte > 0 && <div className="tabela-bdr small"><span className="muted">Prejuízo swing a compensar nos próximos meses</span><span>{reais(m.prejuizoSwingSeguinte)}</span></div>}
+                {m.prejuizoDayTradeSeguinte > 0 && <div className="tabela-bdr small"><span className="muted">Prejuízo day trade a compensar nos próximos meses</span><span>{reais(m.prejuizoDayTradeSeguinte)}</span></div>}
                 <div className="tabela-bdr" style={{ fontWeight: 700 }}>
                   <span>DARF a pagar (código 6015)</span><span data-testid={`imposto-darf-${m.mes}`}>{reais(m.darf)}</span>
                 </div>

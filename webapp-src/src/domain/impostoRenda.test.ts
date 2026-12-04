@@ -1,3 +1,4 @@
+import { mesclarLancamentos } from './lancamentos'
 import { describe, expect, it } from 'vitest'
 import { apuracaoParaCsv, apurarImpostoRenda, categoriaIR } from './impostoRenda'
 import type { CategoriaIR } from './impostoRenda'
@@ -124,7 +125,7 @@ describe('apuracaoParaCsv', () => {
     )
     const linhas = apuracaoParaCsv(r.meses, '2026').trim().split('\r\n')
     expect(linhas).toHaveLength(2)
-    expect(linhas[1]).toBe('2026-02;60000,00;não;0,00;10000,00;0,00;0,00;0,00;0,00;0,00;1500,00;1500,00;2026-03-31')
+    expect(linhas[1]).toBe('2026-02;60000,00;não;0,00;10000,00;0,00;0,00;0,00;0,00;0,00;0,00;0,00;1500,00;0,00;1500,00;2026-03-31')
     expect(apuracaoParaCsv(r.meses, '2025').trim().split('\r\n')).toHaveLength(1)
   })
 })
@@ -142,3 +143,70 @@ describe('categoriaIR', () => {
     expect(categoriaIR('BOVA11', 'acoesETFs', cat)).toBe('etf')
   })
 })
+
+describe('apurarImpostoRenda com opções e minicontratos', () => {
+  const venda = (data: string, preco: number): Lancamento[] => {
+    const base = { ativo: 'PETR4', quantidade: 1000, taxas: 0, origem: 'b3-negociacao' as const }
+    return mesclarLancamentos([], [
+      { ...base, data: '2026-01-05', tipo: 'compra', preco: 30, valor: 30000 },
+      { ...base, data, tipo: 'venda', preco, valor: preco * 1000 },
+    ]).lancamentos
+  }
+  const acao = () => 'acao' as const
+
+  it('prejuízo de meses anteriores com ações abate o lucro com opções', () => {
+    const r = apurarImpostoRenda(venda('2026-02-10', 29), acao, [{ mes: '2026-03', swing: 3000, daytrade: 0, irrf: 0 }])
+    const [fev, mar] = r.meses
+    expect(fev.aCompensar.acoes).toBe(1000)
+    expect(mar.compensadoDe).toEqual({ acoes: 1000, opcoes: 0 })
+    expect(mar.darf).toBe(300)
+  })
+
+  it('abate no mesmo mês e desconta o IRRF das opções', () => {
+    const r = apurarImpostoRenda(venda('2026-02-10', 29), acao, [{ mes: '2026-02', swing: 3000, daytrade: 0, irrf: 1 }])
+    expect(r.meses[0].abatidoNoMes).toEqual({ acoes: 1000, opcoes: 0 })
+    expect(r.meses[0].darf).toBe(299)
+  })
+
+  it('prejuízo com opções abate lucro tributável com ações, e day trade não se mistura', () => {
+    const r = apurarImpostoRenda(venda('2026-02-10', 32), acao, [{ mes: '2026-01', swing: -500, daytrade: -100, irrf: 0 }])
+    const fev = r.meses[1]
+    expect(fev.compensadoDe).toEqual({ acoes: 0, opcoes: 500 })
+    expect(fev.darf).toBe(225)
+    expect(fev.aCompensar.daytrade).toBe(100)
+  })
+})
+
+describe('apurarImpostoRenda com saldo de prejuízo de anos anteriores', () => {
+  const nada = () => null
+
+  it('substitui o prejuízo calculado até o ano do saldo e abate a partir de janeiro seguinte', () => {
+    const r = apurarImpostoRenda(
+      [],
+      nada,
+      [{ mes: '2025-06', swing: -400, daytrade: 0, irrf: 0 }, { mes: '2026-03', swing: 3000, daytrade: 500, irrf: 0 }],
+      { ano: '2025', comum: 1000, daytrade: 200, fii: 50 },
+    )
+    const mar = r.meses[1]
+    expect(mar.compensadoDoSaldo).toBe(1000)
+    expect(mar.compensadoDe).toEqual({ acoes: 0, opcoes: 0 })
+    expect(mar.darf).toBe(360)
+    expect(r.prejuizoAcumulado).toEqual({ comum: 0, daytrade: 0, fii: 50 })
+  })
+
+  it('sem mês depois do ano, o saldo é o prejuízo a compensar', () => {
+    expect(apurarImpostoRenda([], nada, [], { ano: '2025', comum: 700, daytrade: 0, fii: 0 }).prejuizoAcumulado.comum).toBe(700)
+  })
+})
+
+describe('apurarImpostoRenda: IRRF retido', () => {
+  it('a sobra de IRRF de um ano não abate o imposto do ano seguinte', () => {
+    const r = apurarImpostoRenda([], () => null, [
+      { mes: '2025-11', swing: 0, daytrade: -100, irrf: 50 },
+      { mes: '2026-02', swing: 1000, daytrade: 0, irrf: 0 },
+    ])
+    expect(r.meses[1].irrfAbatido).toBe(0)
+    expect(r.meses[1].darf).toBe(150)
+  })
+})
+
