@@ -1,13 +1,13 @@
 {
   "publicado": true,
   "versaoMetodologia": "1.1.0",
-  "geradoEm": "2026-12-04T03:36:46.434Z",
-  "dataExecucao": "2026-12-04",
-  "dataPrecos": "2026-12-03",
+  "geradoEm": "2026-12-05T11:13:43.192Z",
+  "dataExecucao": "2026-12-05",
+  "dataPrecos": "2026-12-04",
   "dataCorte": "2026-11-30",
   "pastaAuditoria": "auditoria/acoes-endividadas/2026-12-01",
-  "hashResultado": "5963a7eb20c29474c29ae7e5ffa6088ac41ee73da248bdce4d61eb10cbf48313",
-  "hashInsumos": "802847cc568cf745b9ce530fc8399323c7376e12d99516849be446a59d6311bb",
+  "hashResultado": "e9ac1044a2f7164c0ea3e1dc368692da9384e3083c7716bd2c5449368a873c5c",
+  "hashInsumos": "a3e7709520df95c1c4d1117121b370e33feabca7b5835418eba098200e346b89",
   "hashConfig": "e8f089bcce1bda9a815d3b7e05fd86e7e743768be098abcd2ee67e50b24fee7c",
   "modoAuditoria": "diaria",
   "auditoriaCompletaEm": "2026-12-01",
@@ -36,13 +36,13 @@
       "id": "universo",
       "descricao": "Setor fora do escopo (bancos, seguros, bolsa/holdings), duplicidade econômica, empresa sem CNPJ mapeado ou sem preço",
       "entram": 229,
-      "saem": 53
+      "saem": 54
     },
     {
       "id": "liquidez",
       "descricao": "Liquidez média diária do emissor abaixo de R$ 3.000.000 (21 pregões)",
-      "entram": 176,
-      "saem": 47
+      "entram": 175,
+      "saem": 46
     },
     {
       "id": "dados_contabeis",
@@ -68,8 +68,8 @@
       "ticker": "AMER3",
       "nome": "Americanas",
       "setor": "Varejo de eletro, móveis e e-commerce",
-      "cotacao": 4.09,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 4.03,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 11.7125,
       "dividaLiquida": 1874000000,
       "dividaBruta": 2328000000,
@@ -77,7 +77,7 @@
       "ebitda": 160000000,
       "ebitAjustado": -580000000,
       "plControladores": 3804000000,
-      "mktcap": 819002974.34,
+      "mktcap": 806988260.78,
       "coberturaJuros": -0.5202,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -138,8 +138,8 @@
       "ticker": "LOGG3",
       "nome": "LOG Commercial Properties",
       "setor": "Shoppings e imóveis comerciais",
-      "cotacao": 20.79,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 20.32,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 11.2996,
       "dividaLiquida": 2118899000,
       "dividaBruta": 2157235000,
@@ -147,7 +147,7 @@
       "ebitda": 187520000,
       "ebitAjustado": 181714000,
       "plControladores": 3618699000,
-      "mktcap": 1809748710,
+      "mktcap": 1768835680,
       "coberturaJuros": 0.581,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -208,8 +208,8 @@
       "ticker": "AGRO3",
       "nome": "BrasilAgro",
       "setor": "Agronegócio, açúcar e etanol",
-      "cotacao": 16.56,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 16.51,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 10.7036,
       "dividaLiquida": 1192278000,
       "dividaBruta": 1487440000,
@@ -217,7 +217,7 @@
       "ebitda": 111390000,
       "ebitAjustado": 34466000,
       "plControladores": 2026369000,
-      "mktcap": 1649631967.92,
+      "mktcap": 1644651195.07,
       "coberturaJuros": 0.0726,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -278,8 +278,8 @@
       "ticker": "ONCO3",
       "nome": "Oncoclínicas",
       "setor": "Hospitais, planos e diagnósticos",
-      "cotacao": 0.57,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 0.55,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 9.7035,
       "dividaLiquida": 3671814000,
       "dividaBruta": 3817084000,
@@ -287,7 +287,7 @@
       "ebitda": 378400000,
       "ebitAjustado": 84222000,
       "plControladores": 16457000,
-      "mktcap": 639892364.88,
+      "mktcap": 617440001.2,
       "coberturaJuros": 0.0602,
       "semDespesaFinanceira": false,
       "alertas": [
@@ -350,8 +350,8 @@
       "ticker": "EVEN3",
       "nome": "Even",
       "setor": "Construção civil e incorporação",
-      "cotacao": 3.18,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 3.06,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 6.6385,
       "dividaLiquida": 738881000,
       "dividaBruta": 1471234000,
@@ -359,7 +359,7 @@
       "ebitda": 111303000,
       "ebitAjustado": 106843000,
       "plControladores": 1944757000,
-      "mktcap": 630926685.24,
+      "mktcap": 607118131.08,
       "coberturaJuros": 2.4296,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -420,8 +420,8 @@
       "ticker": "AURE3",
       "nome": "Auren Energia",
       "setor": "Energia elétrica: geração",
-      "cotacao": 12.3,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 11.88,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 6.4886,
       "dividaLiquida": 19955350000,
       "dividaBruta": 23487723000,
@@ -429,7 +429,7 @@
       "ebitda": 3075433000,
       "ebitAjustado": 1526368000,
       "plControladores": 11557190000,
-      "mktcap": 12849010500,
+      "mktcap": 12410263800,
       "coberturaJuros": 0.483,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -490,8 +490,8 @@
       "ticker": "OPCT3",
       "nome": "OceanPact",
       "setor": "Petróleo e gás",
-      "cotacao": 8.54,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 8.63,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 6.46,
       "dividaLiquida": 5066654000,
       "dividaBruta": 5732578000,
@@ -499,7 +499,7 @@
       "ebitda": 784315000,
       "ebitAjustado": 403143000,
       "plControladores": 3935532000,
-      "mktcap": 4045574675.52,
+      "mktcap": 4088209537.44,
       "coberturaJuros": 1.121,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -560,8 +560,8 @@
       "ticker": "BRKM5",
       "nome": "Braskem",
       "setor": "Química e petroquímica",
-      "cotacao": 1.93,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 2.02,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 6.1103,
       "dividaLiquida": 44550000000,
       "dividaBruta": 52405000000,
@@ -569,7 +569,7 @@
       "ebitda": 7291000000,
       "ebitAjustado": 2580000000,
       "plControladores": -13616000000,
-      "mktcap": 2089646770.84,
+      "mktcap": 2233662455.36,
       "coberturaJuros": 0.5981,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -630,8 +630,8 @@
       "ticker": "CAML3",
       "nome": "Camil",
       "setor": "Alimentos e bebidas",
-      "cotacao": 5.15,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 5.16,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 5.7621,
       "dividaLiquida": 4371318000,
       "dividaBruta": 6225035000,
@@ -639,7 +639,7 @@
       "ebitda": 758632000,
       "ebitAjustado": 463345000,
       "plControladores": 3051642000,
-      "mktcap": 1756516844.8,
+      "mktcap": 1759927557.12,
       "coberturaJuros": 0.4963,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -700,8 +700,8 @@
       "ticker": "TAEE11",
       "nome": "Taesa",
       "setor": "Energia elétrica: transmissão",
-      "cotacao": 39.68,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 39.15,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 5.094,
       "dividaLiquida": 13324171000,
       "dividaBruta": 13586328000,
@@ -709,7 +709,7 @@
       "ebitda": 2615669000,
       "ebitAjustado": 2527654000,
       "plControladores": 8224860000,
-      "mktcap": 13741062070,
+      "mktcap": 13532903560,
       "coberturaJuros": 1.9436,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -770,8 +770,8 @@
       "ticker": "SOJA3",
       "nome": "Boa Safra Sementes",
       "setor": "Agronegócio, açúcar e etanol",
-      "cotacao": 4.77,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 4.74,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 4.6501,
       "dividaLiquida": 1084949000,
       "dividaBruta": 1927608000,
@@ -779,7 +779,7 @@
       "ebitda": 233318000,
       "ebitAjustado": 187760000,
       "plControladores": 1368756000,
-      "mktcap": 672865253.46,
+      "mktcap": 668633396.52,
       "coberturaJuros": 0.5064,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -840,8 +840,8 @@
       "ticker": "ECOR3",
       "nome": "Ecorodovias",
       "setor": "Transporte e infraestrutura",
-      "cotacao": 7.42,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 7.08,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 4.4748,
       "dividaLiquida": 24650023000,
       "dividaBruta": 30817882000,
@@ -849,7 +849,7 @@
       "ebitda": 5508646000,
       "ebitAjustado": 3904681000,
       "plControladores": 4521071000,
-      "mktcap": 5161507820,
+      "mktcap": 4924996680,
       "coberturaJuros": 1.1407,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -910,8 +910,8 @@
       "ticker": "CSNA3",
       "nome": "CSN",
       "setor": "Siderurgia e metalurgia",
-      "cotacao": 3.47,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 3.37,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 4.4602,
       "dividaLiquida": 41692489000,
       "dividaBruta": 52388529000,
@@ -919,7 +919,7 @@
       "ebitda": 9347651000,
       "ebitAjustado": 4930517000,
       "plControladores": 10782827000,
-      "mktcap": 4601545996.09,
+      "mktcap": 4468936601.39,
       "coberturaJuros": 0.6843,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -980,8 +980,8 @@
       "ticker": "HBRE3",
       "nome": "HBR Realty",
       "setor": "Shoppings e imóveis comerciais",
-      "cotacao": 1.49,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 1.44,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 4.4039,
       "dividaLiquida": 1680602000,
       "dividaBruta": 1785783000,
@@ -989,7 +989,7 @@
       "ebitda": 381615000,
       "ebitAjustado": 375053000,
       "plControladores": 1754284000,
-      "mktcap": 153449283.04,
+      "mktcap": 148299978.24,
       "coberturaJuros": 1.6893,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -1050,8 +1050,8 @@
       "ticker": "EQTL3",
       "nome": "Equatorial",
       "setor": "Energia elétrica: distribuição",
-      "cotacao": 37.12,
-      "dataCotacao": "2026-12-03",
+      "cotacao": 36.54,
+      "dataCotacao": "2026-12-04",
       "dlEbitda": 3.8797,
       "dividaLiquida": 54691650000,
       "dividaBruta": 64120886000,
@@ -1059,7 +1059,7 @@
       "ebitda": 14096882000,
       "ebitAjustado": 10888288000,
       "plControladores": 26898916000,
-      "mktcap": 46522570277.12,
+      "mktcap": 45795655116.54,
       "coberturaJuros": 0.9472,
       "semDespesaFinanceira": false,
       "alertas": [],
@@ -1799,7 +1799,7 @@
       "setor": "Hospitais, planos e diagnósticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 192.361 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 196.227 abaixo do mínimo."
     },
     {
       "ticker": "ABCB4",
@@ -1823,7 +1823,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 332.167 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 328.860 abaixo do mínimo."
     },
     {
       "ticker": "AESB3",
@@ -1839,7 +1839,7 @@
       "setor": "Agronegócio, açúcar e etanol",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 6.520 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 6.349 abaixo do mínimo."
     },
     {
       "ticker": "ALOS3",
@@ -1863,7 +1863,7 @@
       "setor": "Serviços e locação de equipamentos",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-11-19, há mais de 10 dias do último pregão (2026-12-03)."
+      "motivo": "Sem preço recente: último negócio em 2026-11-19, há mais de 10 dias do último pregão (2026-12-04)."
     },
     {
       "ticker": "APER3",
@@ -1879,7 +1879,7 @@
       "setor": "Transporte e infraestrutura",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2025-12-22, há mais de 10 dias do último pregão (2026-12-03)."
+      "motivo": "Sem preço recente: último negócio em 2025-12-22, há mais de 10 dias do último pregão (2026-12-04)."
     },
     {
       "ticker": "B3SA3",
@@ -1935,7 +1935,7 @@
       "setor": "Medicamentos e saúde animal",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 888.798 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 898.549 abaixo do mínimo."
     },
     {
       "ticker": "BLAU3",
@@ -1943,7 +1943,7 @@
       "setor": "Medicamentos e saúde animal",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 2.935.912 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 2.748.471 abaixo do mínimo."
     },
     {
       "ticker": "BMGB4",
@@ -2023,7 +2023,7 @@
       "setor": "Calçados e artigos esportivos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 266.393 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 262.802 abaixo do mínimo."
     },
     {
       "ticker": "CASH3",
@@ -2037,9 +2037,9 @@
       "ticker": "CASN3",
       "nome": "Cesan",
       "setor": "Saneamento e resíduos",
-      "etapa": "liquidez",
-      "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.334 abaixo do mínimo."
+      "etapa": "universo",
+      "codigo": "sem_preco",
+      "motivo": "Sem preço recente: último negócio em 2026-11-23, há mais de 10 dias do último pregão (2026-12-04)."
     },
     {
       "ticker": "CEEB3",
@@ -2047,7 +2047,7 @@
       "setor": "Energia elétrica: distribuição",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 24.924 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 15.963 abaixo do mínimo."
     },
     {
       "ticker": "CGAS5",
@@ -2055,7 +2055,7 @@
       "setor": "Distribuição de combustíveis e etanol",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 80.871 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 80.296 abaixo do mínimo."
     },
     {
       "ticker": "CGRA4",
@@ -2063,7 +2063,7 @@
       "setor": "Moda e vestuário",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 181.138 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 181.597 abaixo do mínimo."
     },
     {
       "ticker": "CLSC4",
@@ -2071,7 +2071,7 @@
       "setor": "Energia elétrica: distribuição",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 2.999.501 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 2.991.837 abaixo do mínimo."
     },
     {
       "ticker": "CRFB3",
@@ -2087,7 +2087,7 @@
       "setor": "Química e petroquímica",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 30.374 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 32.443 abaixo do mínimo."
     },
     {
       "ticker": "CTNM4",
@@ -2135,7 +2135,7 @@
       "setor": "Software e serviços de TI",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 163.951 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 159.715 abaixo do mínimo."
     },
     {
       "ticker": "EALT4",
@@ -2143,7 +2143,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 142.158 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 141.435 abaixo do mínimo."
     },
     {
       "ticker": "EKTR4",
@@ -2151,7 +2151,7 @@
       "setor": "Energia elétrica: distribuição",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 14.930 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 14.719 abaixo do mínimo."
     },
     {
       "ticker": "EMBJ3",
@@ -2167,7 +2167,7 @@
       "setor": "Varejo de eletro, móveis e e-commerce",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 809.103 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 806.699 abaixo do mínimo."
     },
     {
       "ticker": "ENMT3",
@@ -2175,7 +2175,7 @@
       "setor": "Energia elétrica: distribuição",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 53.033 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 46.760 abaixo do mínimo."
     },
     {
       "ticker": "ESPA3",
@@ -2183,7 +2183,7 @@
       "setor": "Varejo de eletro, móveis e e-commerce",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 392.545 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 378.467 abaixo do mínimo."
     },
     {
       "ticker": "ETER3",
@@ -2191,7 +2191,7 @@
       "setor": "Materiais de construção e acabamento",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 352.489 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 340.668 abaixo do mínimo."
     },
     {
       "ticker": "EUCA4",
@@ -2199,7 +2199,7 @@
       "setor": "Papel, celulose e madeira",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.002.252 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 947.266 abaixo do mínimo."
     },
     {
       "ticker": "FESA4",
@@ -2215,7 +2215,7 @@
       "setor": "Química e petroquímica",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 13.917 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 13.220 abaixo do mínimo."
     },
     {
       "ticker": "GEPA4",
@@ -2223,7 +2223,7 @@
       "setor": "Energia elétrica: geração",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 11.267 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 9.666 abaixo do mínimo."
     },
     {
       "ticker": "GOAU4",
@@ -2247,7 +2247,7 @@
       "setor": "Moda e vestuário",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-02-04, há mais de 10 dias do último pregão (2026-12-03)."
+      "motivo": "Sem preço recente: último negócio em 2026-02-04, há mais de 10 dias do último pregão (2026-12-04)."
     },
     {
       "ticker": "HBOR3",
@@ -2255,7 +2255,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.387.473 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.378.981 abaixo do mínimo."
     },
     {
       "ticker": "INTB3",
@@ -2295,7 +2295,7 @@
       "setor": "Agronegócio, açúcar e etanol",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.793.368 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.694.022 abaixo do mínimo."
     },
     {
       "ticker": "JBSS3",
@@ -2327,7 +2327,7 @@
       "setor": "Transporte e infraestrutura",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 817.571 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 745.897 abaixo do mínimo."
     },
     {
       "ticker": "LREN3",
@@ -2343,7 +2343,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 38.491 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 37.490 abaixo do mínimo."
     },
     {
       "ticker": "LWSA3",
@@ -2359,7 +2359,7 @@
       "setor": "Hospitais, planos e diagnósticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.423.263 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.325.675 abaixo do mínimo."
     },
     {
       "ticker": "MBLY3",
@@ -2391,7 +2391,7 @@
       "setor": "Turismo, lazer e restaurantes",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 492.158 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 493.235 abaixo do mínimo."
     },
     {
       "ticker": "MELK3",
@@ -2399,7 +2399,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 2.136.415 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 2.136.605 abaixo do mínimo."
     },
     {
       "ticker": "MERC4",
@@ -2423,7 +2423,7 @@
       "setor": "Alimentos e bebidas",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 63.944 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 66.094 abaixo do mínimo."
     },
     {
       "ticker": "MTRE3",
@@ -2431,7 +2431,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 2.366.056 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 2.386.573 abaixo do mínimo."
     },
     {
       "ticker": "MTSA4",
@@ -2439,7 +2439,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 27.088 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 25.514 abaixo do mínimo."
     },
     {
       "ticker": "MWET4",
@@ -2455,7 +2455,7 @@
       "setor": "Energia elétrica: distribuição",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-05-04, há mais de 10 dias do último pregão (2026-12-03)."
+      "motivo": "Sem preço recente: último negócio em 2026-05-04, há mais de 10 dias do último pregão (2026-12-04)."
     },
     {
       "ticker": "NGRD3",
@@ -2463,7 +2463,7 @@
       "setor": "Software e serviços de TI",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-07-13, há mais de 10 dias do último pregão (2026-12-03)."
+      "motivo": "Sem preço recente: último negócio em 2026-07-13, há mais de 10 dias do último pregão (2026-12-04)."
     },
     {
       "ticker": "ODER4",
@@ -2479,7 +2479,7 @@
       "setor": "Hospitais, planos e diagnósticos",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-05-04, há mais de 10 dias do último pregão (2026-12-03)."
+      "motivo": "Sem preço recente: último negócio em 2026-05-04, há mais de 10 dias do último pregão (2026-12-04)."
     },
     {
       "ticker": "OFSA3",
@@ -2487,7 +2487,7 @@
       "setor": "Medicamentos e saúde animal",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 128.746 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 127.047 abaixo do mínimo."
     },
     {
       "ticker": "PDTC3",
@@ -2495,7 +2495,7 @@
       "setor": "Hardware e eletrônicos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 120.074 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 116.313 abaixo do mínimo."
     },
     {
       "ticker": "PETZ3",
@@ -2503,7 +2503,7 @@
       "setor": "Varejo de eletro, móveis e e-commerce",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-01-02, há mais de 10 dias do último pregão (2026-12-03)."
+      "motivo": "Sem preço recente: último negócio em 2026-01-02, há mais de 10 dias do último pregão (2026-12-04)."
     },
     {
       "ticker": "PFRM3",
@@ -2511,7 +2511,7 @@
       "setor": "Medicamentos e saúde animal",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.713.998 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.692.647 abaixo do mínimo."
     },
     {
       "ticker": "PINE4",
@@ -2535,7 +2535,7 @@
       "setor": "Materiais de construção e acabamento",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 630.815 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 565.392 abaixo do mínimo."
     },
     {
       "ticker": "RAIZ4",
@@ -2543,7 +2543,7 @@
       "setor": "Distribuição de combustíveis e etanol",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-10-30, há mais de 10 dias do último pregão (2026-12-03)."
+      "motivo": "Sem preço recente: último negócio em 2026-10-30, há mais de 10 dias do último pregão (2026-12-04)."
     },
     {
       "ticker": "RDNI3",
@@ -2551,7 +2551,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2025-12-16, há mais de 10 dias do último pregão (2026-12-03)."
+      "motivo": "Sem preço recente: último negócio em 2025-12-16, há mais de 10 dias do último pregão (2026-12-04)."
     },
     {
       "ticker": "ROMI3",
@@ -2559,7 +2559,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.162.555 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.113.169 abaixo do mínimo."
     },
     {
       "ticker": "RPMG3",
@@ -2567,7 +2567,7 @@
       "setor": "Petróleo e gás",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-08-10, há mais de 10 dias do último pregão (2026-12-03)."
+      "motivo": "Sem preço recente: último negócio em 2026-08-10, há mais de 10 dias do último pregão (2026-12-04)."
     },
     {
       "ticker": "RSUL4",
@@ -2575,7 +2575,7 @@
       "setor": "Autopeças e veículos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 143.489 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 129.756 abaixo do mínimo."
     },
     {
       "ticker": "SANB11",
@@ -2591,7 +2591,7 @@
       "setor": "Turismo, lazer e restaurantes",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-09-01, há mais de 10 dias do último pregão (2026-12-03)."
+      "motivo": "Sem preço recente: último negócio em 2026-09-01, há mais de 10 dias do último pregão (2026-12-04)."
     },
     {
       "ticker": "SHUL4",
@@ -2599,7 +2599,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 2.434.407 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 2.387.389 abaixo do mínimo."
     },
     {
       "ticker": "SRNA3",
@@ -2623,7 +2623,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 251.998 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 251.749 abaixo do mínimo."
     },
     {
       "ticker": "TEKA4",
@@ -2639,7 +2639,7 @@
       "setor": "Telecomunicações",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 43.686 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 37.239 abaixo do mínimo."
     },
     {
       "ticker": "TFCO4",
@@ -2663,7 +2663,7 @@
       "setor": "Siderurgia e metalurgia",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2026-04-22, há mais de 10 dias do último pregão (2026-12-03)."
+      "motivo": "Sem preço recente: último negócio em 2026-04-22, há mais de 10 dias do último pregão (2026-12-04)."
     },
     {
       "ticker": "TRIS3",
@@ -2671,7 +2671,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.524.176 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.483.663 abaixo do mínimo."
     },
     {
       "ticker": "TXRX4",
@@ -2679,7 +2679,7 @@
       "setor": "Têxtil e eletrodomésticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 276 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 267 abaixo do mínimo."
     },
     {
       "ticker": "USIM5",
@@ -2695,7 +2695,7 @@
       "setor": "Química e petroquímica",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 1.603.057 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 1.573.585 abaixo do mínimo."
     },
     {
       "ticker": "VVEO3",
@@ -2703,7 +2703,7 @@
       "setor": "Hospitais, planos e diagnósticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 876.077 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 850.635 abaixo do mínimo."
     },
     {
       "ticker": "WEGE3",
@@ -2719,7 +2719,7 @@
       "setor": "Têxtil e eletrodomésticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume médio diário de R$ 61.483 abaixo do mínimo."
+      "motivo": "Volume médio diário de R$ 56.958 abaixo do mínimo."
     },
     {
       "ticker": "WIZC3",
@@ -2735,7 +2735,7 @@
       "setor": "Turismo, lazer e restaurantes",
       "etapa": "universo",
       "codigo": "sem_preco",
-      "motivo": "Sem preço recente: último negócio em 2025-12-02, há mais de 10 dias do último pregão (2026-12-03)."
+      "motivo": "Sem preço recente: último negócio em 2025-12-02, há mais de 10 dias do último pregão (2026-12-04)."
     }
   ]
 }
