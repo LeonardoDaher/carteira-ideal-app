@@ -1,9 +1,9 @@
 {
   "ticker": "VTRU3",
-  "geradoEm": "2026-11-28T15:40:47.509Z",
+  "geradoEm": "2026-12-05T15:47:25.261Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2024-06-10",
-  "ate": "2026-11-27",
+  "ate": "2026-12-04",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -625,6 +625,11 @@
     ["2026-11-24",13.64,14.22,13.53,13.85,10746],
     ["2026-11-25",13.77,13.85,13.4,13.75,19126],
     ["2026-11-26",13.99,14.68,13.89,14.68,16292],
-    ["2026-11-27",15.1,16.2,14.85,15.08,28134]
+    ["2026-11-27",15.1,16.2,14.85,15.08,28134],
+    ["2026-11-30",15.08,15.62,15,15.41,19946],
+    ["2026-12-01",15.55,15.72,15,15.31,20318],
+    ["2026-12-02",15.21,15.22,14.71,14.77,12160],
+    ["2026-12-03",14.77,14.94,14.24,14.5,13663],
+    ["2026-12-04",14.5,14.91,14.42,14.56,16537]
   ]
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "RVEE3",
-  "geradoEm": "2026-11-28T15:40:47.509Z",
+  "geradoEm": "2026-12-05T15:47:25.261Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2025-05-12",
-  "ate": "2026-11-27",
+  "ate": "2026-12-02",
   "ajustes": [{"data":"2025-08-07","fator":10,"origem":"b3"}],
   "saltosRestantes": [{"data":"2025-08-14","de":30,"para":17.01},{"data":"2025-08-15","de":17.01,"para":30},{"data":"2025-09-12","de":12.06,"para":23},{"data":"2025-10-23","de":2.92,"para":5.54}],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -273,6 +273,8 @@
     ["2026-11-24",0.63,0.63,0.63,0.63,0],
     ["2026-11-25",0.63,0.63,0.61,0.62,2],
     ["2026-11-26",0.62,0.62,0.62,0.62,0],
-    ["2026-11-27",0.65,0.65,0.61,0.61,1]
+    ["2026-11-27",0.65,0.65,0.61,0.61,1],
+    ["2026-11-30",0.61,0.61,0.61,0.61,0],
+    ["2026-12-02",0.62,0.62,0.62,0.62,6]
   ]
 }
