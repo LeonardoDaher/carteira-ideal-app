@@ -1,12 +1,12 @@
 {
   "publicado": true,
   "versaoMetodologia": "1.1.0",
-  "geradoEm": "2026-12-08T14:27:00.379Z",
-  "dataExecucao": "2026-12-08",
-  "dataPrecos": "2026-12-07",
+  "geradoEm": "2026-12-09T16:44:18.829Z",
+  "dataExecucao": "2026-12-09",
+  "dataPrecos": "2026-12-08",
   "pastaAuditoria": "auditoria/acoes-dividendos/2026-12-01",
-  "hashResultado": "c4808303bfa09fc03b6fda65ca27f8e338ebc01e71fe92cdc1522e27c56d371a",
-  "hashInsumos": "9dbc4b906645283f070f4628384caa779d93ea5fea1cbbdd475518cce2869819",
+  "hashResultado": "08d6d0e1a80e7b3ba7e7d40ec67b4d4a808080f1ae751e700b66775ad5d153f5",
+  "hashInsumos": "6d23dacb1d814cb499e05693d5ee898a7049f4efae9279c67768bbe069d6051c",
   "hashConfig": "f484e5d2dfa904f32eb1a3d137e710ecb515a1e5f96a46c9c18ea953516979c4",
   "modoAuditoria": "diaria",
   "auditoriaCompletaEm": "2026-12-01",
@@ -17,7 +17,7 @@
   "aviso": "Não é recomendação de investimento. Esta lista ordena as ações da B3 pelo dividend yield dos últimos 12 meses: os proventos em dinheiro por ação (dividendos e juros sobre capital próprio, brutos) com data com nos últimos 12 meses, divididos pelo preço de fechamento mais recente, com dados publicados pela B3, pela mesma fórmula para todas, sem nota nem opinião nossa. Dividend yield alto não quer dizer que a ação é boa nem que o pagamento vai se repetir: pode vir de um provento extraordinário, de preço em queda ou de lucro que não volta. O passado não garante o futuro. Rentabilidade passada não garante rentabilidade futura e investir em ações pode causar perda de parte ou de todo o dinheiro aplicado. Converse com um profissional certificado antes de investir.",
   "parametros": {
     "janelaDias": 365,
-    "janelaInicio": "2025-12-07",
+    "janelaInicio": "2025-12-08",
     "liquidezMinimaDiariaReais": 3000000,
     "sessoesLiquidez": 21,
     "alertaDyAcimaDe": 0.2
@@ -27,219 +27,219 @@
     "exclusoes": 112
   },
   "dyPorTicker": {
-    "PETR4": 0.115358,
-    "BRAV3": 0.010292,
-    "RECV3": 0.172094,
-    "OPCT3": 0.011557,
-    "VBBR3": 0.038176,
-    "UGPA3": 0.064746,
-    "CGAS5": 0.038948,
-    "VALE3": 0.096253,
-    "CMIN3": 0.044978,
-    "BRAP4": 0.147466,
-    "CBAV3": 0.003887,
-    "GGBR4": 0.033517,
-    "GOAU4": 0.035119,
-    "SUZB3": 0.02142,
+    "PETR4": 0.119876,
+    "BRAV3": 0.01024,
+    "RECV3": 0.171575,
+    "OPCT3": 0.011502,
+    "VBBR3": 0.038332,
+    "UGPA3": 0.064977,
+    "CGAS5": 0.039174,
+    "VALE3": 0.095776,
+    "CMIN3": 0.044613,
+    "BRAP4": 0.145933,
+    "CBAV3": 0.003876,
+    "GGBR4": 0.033333,
+    "GOAU4": 0.034904,
+    "SUZB3": 0.021581,
     "KLBN11": 0.058783,
-    "RANI3": 0.054648,
-    "EUCA4": 0.063628,
+    "RANI3": 0.055371,
+    "EUCA4": 0.062497,
     "UNIP6": 0,
-    "VITT3": 0.056718,
-    "WEGE3": 0.031573,
-    "EMBJ3": 0.011109,
-    "ROMI3": 0.093357,
-    "KEPL3": 0.018257,
-    "SHUL4": 0.155435,
-    "EALT4": 0.09774,
+    "VITT3": 0.058424,
+    "WEGE3": 0.03149,
+    "EMBJ3": 0.010914,
+    "ROMI3": 0.093694,
+    "KEPL3": 0.01812,
+    "SHUL4": 0.156982,
+    "EALT4": 0.098408,
     "MTSA4": 0.054849,
-    "FRAS3": 0.031531,
-    "POMO4": 0.068038,
-    "LEVE3": 0.094664,
-    "RSUL4": 0.060176,
-    "MOTV3": 0.056107,
-    "ECOR3": 0.043084,
-    "RAIL3": 0.006775,
-    "TGMA3": 0.067688,
-    "JSLG3": 0.298676,
-    "RENT3": 0.075043,
-    "MOVI3": 0.124688,
-    "VAMO3": 0.048021,
-    "SIMH3": 0.025799,
-    "ARML3": 0.087935,
-    "MILS3": 0.039951,
+    "FRAS3": 0.031789,
+    "POMO4": 0.066978,
+    "LEVE3": 0.096485,
+    "RSUL4": 0.060364,
+    "MOTV3": 0.05767,
+    "ECOR3": 0.045618,
+    "RAIL3": 0.006887,
+    "TGMA3": 0.068869,
+    "JSLG3": 0.314396,
+    "RENT3": 0.076987,
+    "MOVI3": 0.131445,
+    "VAMO3": 0.050431,
+    "SIMH3": 0.028268,
+    "ARML3": 0.084447,
+    "MILS3": 0.039879,
     "AXIA3": 0,
-    "EGIE3": 0.042996,
+    "EGIE3": 0.043345,
     "GEPA4": 0.196947,
-    "TAEE11": 0.080334,
-    "ISAE4": 0.074752,
-    "ALUP11": 0.029204,
-    "CMIG4": 0.100917,
-    "EQTL3": 0.010083,
-    "ENGI11": 0.009781,
-    "CPFE3": 0.086719,
-    "CPLE3": 0.089673,
-    "CLSC4": 0.077105,
-    "CEEB3": 0.043163,
-    "ENMT3": 0.025585,
+    "TAEE11": 0.080938,
+    "ISAE4": 0.075672,
+    "ALUP11": 0.02965,
+    "CMIG4": 0.103109,
+    "EQTL3": 0.010213,
+    "ENGI11": 0.009858,
+    "CPFE3": 0.087966,
+    "CPLE3": 0.09118,
+    "CLSC4": 0.077414,
+    "CEEB3": 0.043144,
+    "ENMT3": 0.025406,
     "EKTR4": 0.047106,
-    "SBSP3": 0.049791,
-    "CSMG3": 0.032227,
-    "SAPR11": 0.016035,
-    "ITUB4": 0.077953,
-    "BBDC4": 0.11491,
-    "BBAS3": 0.038077,
-    "SANB11": 0.079024,
-    "BPAC11": 0.025722,
-    "ABCB4": 0.115385,
-    "BRSR6": 0.127412,
-    "BMGB4": 0.114196,
-    "PINE4": 0.078365,
+    "SBSP3": 0.050945,
+    "CSMG3": 0.033028,
+    "SAPR11": 0.016431,
+    "ITUB4": 0.079247,
+    "BBDC4": 0.11532,
+    "BBAS3": 0.035438,
+    "SANB11": 0.078709,
+    "BPAC11": 0.026129,
+    "ABCB4": 0.115979,
+    "BRSR6": 0.129124,
+    "BMGB4": 0.114675,
+    "PINE4": 0.080243,
     "BNBR3": 0.066794,
-    "BEES3": 0.103091,
-    "BAZA3": 0.202224,
-    "BBSE3": 0.129444,
-    "CXSE3": 0.073361,
-    "PSSA3": 0.071604,
-    "IRBR3": 0.025264,
-    "WIZC3": 0.095843,
-    "B3SA3": 0.057972,
-    "ITSA4": 0.086115,
-    "MULT3": 0.040168,
-    "ALOS3": 0.126046,
-    "IGTI11": 0.028777,
-    "JHSF3": 0.083425,
-    "LOGG3": 0.377348,
-    "HBRE3": 0.832449,
-    "CYRE3": 0.112936,
-    "DIRR3": 0.177143,
-    "CURY3": 0.160785,
-    "TEND3": 0.096217,
-    "PLPL3": 0.114879,
-    "EZTC3": 0.027405,
-    "EVEN3": 0.050522,
-    "LAVV3": 0.120113,
-    "MTRE3": 0.109247,
-    "MELK3": 0.19561,
-    "MDNE3": 0.230106,
-    "TRIS3": 0.089402,
+    "BEES3": 0.104336,
+    "BAZA3": 0.198111,
+    "BBSE3": 0.128072,
+    "CXSE3": 0.07309,
+    "PSSA3": 0.071689,
+    "IRBR3": 0.02504,
+    "WIZC3": 0.094974,
+    "B3SA3": 0.059188,
+    "ITSA4": 0.087179,
+    "MULT3": 0.040561,
+    "ALOS3": 0.127374,
+    "IGTI11": 0.029074,
+    "JHSF3": 0.084275,
+    "LOGG3": 0.388589,
+    "HBRE3": 0.844514,
+    "CYRE3": 0.118781,
+    "DIRR3": 0.181075,
+    "CURY3": 0.169143,
+    "TEND3": 0.102492,
+    "PLPL3": 0.114612,
+    "EZTC3": 0.027714,
+    "EVEN3": 0.050692,
+    "LAVV3": 0.119832,
+    "MTRE3": 0.110592,
+    "MELK3": 0.19379,
+    "MDNE3": 0.238682,
+    "TRIS3": 0.089777,
     "HBOR3": 0.117873,
-    "ETER3": 0.048089,
-    "LREN3": 0.103654,
-    "CEAB3": 0.065775,
-    "TFCO4": 0.03589,
-    "VIVA3": 0.046449,
-    "CGRA4": 0.260024,
-    "GRND3": 0.411513,
-    "VULC3": 0.065458,
-    "CAMB3": 0.130448,
-    "ALPA4": 0.04878,
-    "MGLU3": 0.009377,
-    "ESPA3": 0.068247,
+    "ETER3": 0.04934,
+    "LREN3": 0.103771,
+    "CEAB3": 0.067652,
+    "AZZA3": 0.107806,
+    "TFCO4": 0.036594,
+    "VIVA3": 0.04772,
+    "CGRA4": 0.262564,
+    "GRND3": 0.413818,
+    "VULC3": 0.067218,
+    "CAMB3": 0.132406,
+    "ALPA4": 0.05009,
+    "MGLU3": 0.009291,
+    "ESPA3": 0.070775,
     "ENJU3": 0,
-    "WHRL4": 0.042331,
-    "COGN3": 0.066258,
-    "YDUQ3": 0.053191,
-    "ANIM3": 0.026368,
-    "SEER3": 0.072985,
-    "CSED3": 0.133758,
-    "SMFT3": 0.055325,
-    "BEEF3": 0.05123,
-    "ABEV3": 0.052118,
-    "CAML3": 0.078036,
-    "MDIA3": 0.062261,
-    "MNPR3": 0.033491,
-    "SLCE3": 0.045957,
-    "SMTO3": 0.013648,
+    "WHRL4": 0.0465,
+    "COGN3": 0.068162,
+    "YDUQ3": 0.055257,
+    "ANIM3": 0.02788,
+    "SEER3": 0.075416,
+    "CSED3": 0.139123,
+    "SMFT3": 0.056271,
+    "BEEF3": 0.052892,
+    "ABEV3": 0.052182,
+    "CAML3": 0.07658,
+    "MDIA3": 0.06325,
+    "MNPR3": 0.033404,
+    "SLCE3": 0.046168,
+    "SMTO3": 0.013884,
     "JALL3": 0.003744,
-    "TTEN3": 0.016183,
-    "AGRO3": 0.019049,
-    "SOJA3": 0.063437,
-    "ASAI3": 0.009928,
+    "TTEN3": 0.016626,
+    "AGRO3": 0.019256,
+    "SOJA3": 0.066721,
+    "ASAI3": 0.010434,
     "GMAT3": 0,
-    "RADL3": 0.017471,
-    "PGMN3": 0.093705,
-    "PNVL3": 0.039204,
-    "RDOR3": 0.110294,
-    "MATD3": 0.028671,
-    "FLRY3": 0.031843,
-    "QUAL3": 0.005252,
-    "HYPE3": 0.045599,
-    "BLAU3": 0.065693,
-    "PFRM3": 0.038696,
-    "OFSA3": 0.047777,
-    "TOTS3": 0.020606,
-    "LWSA3": 0.013342,
-    "BMOB3": 0.077837,
-    "POSI3": 0.05251,
-    "INTB3": 0.073922,
-    "MLAS3": 0.020769,
-    "VIVT3": 0.03476,
-    "TIMS3": 0.067508,
-    "DESK3": 0.00922,
+    "RADL3": 0.018142,
+    "PGMN3": 0.09761,
+    "PNVL3": 0.040401,
+    "RDOR3": 0.112476,
+    "MATD3": 0,
+    "FLRY3": 0.032415,
+    "QUAL3": 0.005222,
+    "HYPE3": 0.046521,
+    "BLAU3": 0.065174,
+    "PFRM3": 0.038369,
+    "OFSA3": 0.048678,
+    "TOTS3": 0.021066,
+    "LWSA3": 0.013426,
+    "BMOB3": 0.080383,
+    "POSI3": 0.052205,
+    "INTB3": 0.073492,
+    "MLAS3": 0.022632,
+    "VIVT3": 0.035031,
+    "TIMS3": 0.068195,
+    "DESK3": 0.009229,
     "FIQE3": 0.090563,
-    "PETR3": 0.102632,
+    "PETR3": 0.105916,
     "CGAS3": 0.034384,
-    "PASS3": 0.083886,
-    "BRAP3": 0.1448,
-    "GGBR3": 0.039906,
-    "GOAU3": 0.040445,
-    "PATI3": 0.184275,
-    "EUCA3": 0.052851,
-    "KLBN3": 0.05751,
+    "PASS3": 0.084536,
+    "BRAP3": 0.144606,
+    "GGBR3": 0.039098,
+    "GOAU3": 0.039683,
+    "EUCA3": 0.056345,
+    "KLBN3": 0.058441,
     "UNIP3": 0,
-    "DEXP3": 0.146504,
-    "EALT3": 0.087247,
-    "TASA3": 0.000637,
-    "POMO3": 0.071667,
-    "BMKS3": 0.08588,
+    "DEXP3": 0.144803,
+    "EALT3": 0.088085,
+    "TASA3": 0.000616,
+    "POMO3": 0.071192,
+    "BMKS3": 0.090035,
     "WLMM3": 0.125727,
-    "ALPK3": 0.002022,
-    "TPIS3": 0.044194,
-    "GGPS3": 0.027777,
+    "ALPK3": 0.002017,
+    "TPIS3": 0.043946,
+    "GGPS3": 0.028259,
     "GEPA3": 0.188258,
-    "CEBR3": 0.142583,
-    "ALUP3": 0.027825,
-    "CMIG3": 0.06659,
-    "ISAE3": 0.059333,
-    "TAEE3": 0.080355,
-    "AFLT3": 0.099363,
+    "CEBR3": 0.143018,
+    "ALUP3": 0.027754,
+    "CMIG3": 0.066396,
+    "ISAE3": 0.057579,
+    "TAEE3": 0.081106,
+    "AFLT3": 0.098925,
     "CLSC3": 0.076903,
-    "ENGI3": 0.008264,
-    "EQPA3": 0.115445,
-    "REDE3": 0.029829,
-    "SAPR3": 0.0132,
-    "SAPR4": 0.016795,
-    "BBDC3": 0.114308,
-    "BPAC3": 0.023716,
-    "BRSR3": 0.089829,
-    "ITUB3": 0.070735,
-    "PINE3": 0.082553,
-    "SANB3": 0.075785,
-    "BMEB3": 0.070991,
+    "ENGI3": 0.008065,
+    "EQPA3": 0.119218,
+    "REDE3": 0.029944,
+    "SAPR3": 0.013843,
+    "SAPR4": 0.01718,
+    "BBDC3": 0.114665,
+    "BPAC3": 0.023811,
+    "BRSR3": 0.090676,
+    "ITUB3": 0.071436,
+    "PINE3": 0.084551,
+    "SANB3": 0.075125,
+    "BMEB3": 0.072621,
     "BMIN3": 0.02624,
-    "ITSA3": 0.083381,
-    "CSUD3": 0.181719,
-    "IGTI3": 0.033488,
-    "LPSB3": 0.224379,
+    "ITSA3": 0.085013,
+    "CSUD3": 0.186552,
+    "IGTI3": 0.033604,
+    "LPSB3": 0.226669,
     "SCAR3": 0,
-    "SYNE3": 0.151363,
+    "SYNE3": 0.15302,
     "CALI3": 0.032143,
     "CGRA3": 0.256596,
-    "RIAA3": 0.59507,
-    "VSTE3": 0.020952,
-    "ALPA3": 0.052711,
-    "SBFG3": 0.135713,
+    "RIAA3": 0.60046,
+    "VSTE3": 0.021215,
+    "ALPA3": 0.05363,
+    "SBFG3": 0.140272,
     "WEST3": 0,
-    "WHRL3": 0.044285,
+    "WHRL3": 0.048103,
     "DOHL3": 0.005348,
-    "VTRU3": 0.039071,
-    "AUAU3": 0.00664,
+    "VTRU3": 0.040399,
+    "AUAU3": 0.006698,
     "BALM3": 0.176818,
-    "SAUD3": 0.0466,
-    "VLID3": 0.033956,
-    "ALLD3": 0.133598,
-    "BRST3": 0.015928
+    "SAUD3": 0.047216,
+    "VLID3": 0.034832,
+    "ALLD3": 0.136385,
+    "BRST3": 0.015685
   },
   "etapas": [
     {
@@ -252,17 +252,17 @@
       "id": "liquidez",
       "descricao": "Negocia menos de R$ 3.000.000 por dia (média de 21 pregões)",
       "entram": 198,
-      "saem": 49
+      "saem": 50
     },
     {
       "id": "dados_b3",
       "descricao": "A B3 não tem proventos publicados para a empresa",
-      "entram": 149,
-      "saem": 29
+      "entram": 148,
+      "saem": 28
     },
     {
       "id": "proventos",
-      "descricao": "Não pagou proventos em dinheiro nos últimos 365 dias (2025-12-07 a 2026-12-07)",
+      "descricao": "Não pagou proventos em dinheiro nos últimos 365 dias (2025-12-08 a 2026-12-08)",
       "entram": 120,
       "saem": 3
     }
@@ -274,9 +274,9 @@
       "nome": "HBR Realty",
       "setor": "Shoppings e imóveis comerciais",
       "classe": "ON",
-      "cotacao": 1.4,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.832449,
+      "cotacao": 1.38,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.844514,
       "proventosPorAcao": 1.165429,
       "dividendos": 1.165429,
       "jcp": 0,
@@ -308,9 +308,9 @@
       "nome": "Grendene",
       "setor": "Calçados e artigos esportivos",
       "classe": "ON",
-      "cotacao": 3.59,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.411513,
+      "cotacao": 3.57,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.413818,
       "proventosPorAcao": 1.47733,
       "dividendos": 1.270054,
       "jcp": 0.207277,
@@ -397,9 +397,9 @@
       "nome": "LOG Commercial Properties",
       "setor": "Shoppings e imóveis comerciais",
       "classe": "ON",
-      "cotacao": 20.05,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.377348,
+      "cotacao": 19.47,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.388589,
       "proventosPorAcao": 7.565825,
       "dividendos": 7.565825,
       "jcp": 0,
@@ -446,9 +446,9 @@
       "nome": "JSL",
       "setor": "Transporte e infraestrutura",
       "classe": "ON",
-      "cotacao": 6.4,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.298676,
+      "cotacao": 6.08,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.314396,
       "proventosPorAcao": 1.911527,
       "dividendos": 1.4803,
       "jcp": 0.431227,
@@ -480,9 +480,9 @@
       "nome": "Moura Dubeux",
       "setor": "Construção civil e incorporação",
       "classe": "ON",
-      "cotacao": 18.09,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.230106,
+      "cotacao": 17.44,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.238682,
       "proventosPorAcao": 4.162615,
       "dividendos": 4.162615,
       "jcp": 0,
@@ -539,9 +539,9 @@
       "nome": "Direcional",
       "setor": "Construção civil e incorporação",
       "classe": "ON",
-      "cotacao": 8.75,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.177143,
+      "cotacao": 8.56,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.181075,
       "proventosPorAcao": 1.55,
       "dividendos": 1.55,
       "jcp": 0,
@@ -566,9 +566,9 @@
       "nome": "PetroReconcavo",
       "setor": "Petróleo e gás",
       "classe": "ON",
-      "cotacao": 9.91,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.172094,
+      "cotacao": 9.94,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.171575,
       "proventosPorAcao": 1.705452,
       "dividendos": 1.023968,
       "jcp": 0.681484,
@@ -613,9 +613,9 @@
       "nome": "Cury",
       "setor": "Construção civil e incorporação",
       "classe": "ON",
-      "cotacao": 25.5,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.160785,
+      "cotacao": 24.24,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.169143,
       "proventosPorAcao": 4.100016,
       "dividendos": 4.100016,
       "jcp": 0,
@@ -662,9 +662,9 @@
       "nome": "Bradespar",
       "setor": "Mineração",
       "classe": "PN",
-      "cotacao": 16.18,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.147466,
+      "cotacao": 16.35,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.145933,
       "proventosPorAcao": 2.386007,
       "dividendos": 1.066871,
       "jcp": 1.319136,
@@ -709,9 +709,9 @@
       "nome": "Cruzeiro do Sul Educacional",
       "setor": "Educação",
       "classe": "ON",
-      "cotacao": 3.63,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.133758,
+      "cotacao": 3.49,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.139123,
       "proventosPorAcao": 0.48554,
       "dividendos": 0.48554,
       "jcp": 0,
@@ -737,38 +737,28 @@
     },
     {
       "posicao": 11,
-      "ticker": "BBSE3",
-      "nome": "BB Seguridade",
-      "setor": "Seguros e previdência",
+      "ticker": "MOVI3",
+      "nome": "Movida",
+      "setor": "Locação de veículos e frotas",
       "classe": "ON",
-      "cotacao": 35.46,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.129444,
-      "proventosPorAcao": 4.590091,
-      "dividendos": 4.53325,
-      "jcp": 0,
-      "rendimentos": 0.056842,
-      "pagamentos": 2,
-      "ultimaDataCom": "2026-08-06",
-      "primeiraDataCom": "2026-02-12",
+      "cotacao": 5.72,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.131445,
+      "proventosPorAcao": 0.751867,
+      "dividendos": 0,
+      "jcp": 0.751867,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2025-12-19",
+      "primeiraDataCom": "2025-12-19",
       "historicoParcial": false,
       "ajustesAplicados": [],
       "alertas": [],
       "proventos": [
         {
-          "dataCom": "2026-08-06",
-          "tipo": "DIVIDENDO",
-          "valor": 1.98328467
-        },
-        {
-          "dataCom": "2026-02-12",
-          "tipo": "DIVIDENDO",
-          "valor": 2.54996502
-        },
-        {
-          "dataCom": "2026-02-12",
-          "tipo": "RENDIMENTO",
-          "valor": 0.05684163
+          "dataCom": "2025-12-19",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.75186692
         }
       ]
     },
@@ -778,9 +768,9 @@
       "nome": "Banrisul",
       "setor": "Bancos",
       "classe": "PNB",
-      "cotacao": 12.07,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.127412,
+      "cotacao": 11.91,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.129124,
       "proventosPorAcao": 1.537864,
       "dividendos": 0.070855,
       "jcp": 1.467009,
@@ -826,13 +816,50 @@
     },
     {
       "posicao": 13,
+      "ticker": "BBSE3",
+      "nome": "BB Seguridade",
+      "setor": "Seguros e previdência",
+      "classe": "ON",
+      "cotacao": 35.84,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.128072,
+      "proventosPorAcao": 4.590091,
+      "dividendos": 4.53325,
+      "jcp": 0,
+      "rendimentos": 0.056842,
+      "pagamentos": 2,
+      "ultimaDataCom": "2026-08-06",
+      "primeiraDataCom": "2026-02-12",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-08-06",
+          "tipo": "DIVIDENDO",
+          "valor": 1.98328467
+        },
+        {
+          "dataCom": "2026-02-12",
+          "tipo": "DIVIDENDO",
+          "valor": 2.54996502
+        },
+        {
+          "dataCom": "2026-02-12",
+          "tipo": "RENDIMENTO",
+          "valor": 0.05684163
+        }
+      ]
+    },
+    {
+      "posicao": 14,
       "ticker": "ALOS3",
       "nome": "Allos",
       "setor": "Shoppings e imóveis comerciais",
       "classe": "ON",
-      "cotacao": 27.81,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.126046,
+      "cotacao": 27.52,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.127374,
       "proventosPorAcao": 3.505346,
       "dividendos": 3.212866,
       "jcp": 0.29248,
@@ -907,100 +934,14 @@
       ]
     },
     {
-      "posicao": 14,
-      "ticker": "MOVI3",
-      "nome": "Movida",
-      "setor": "Locação de veículos e frotas",
-      "classe": "ON",
-      "cotacao": 6.03,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.124688,
-      "proventosPorAcao": 0.751867,
-      "dividendos": 0,
-      "jcp": 0.751867,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2025-12-19",
-      "primeiraDataCom": "2025-12-19",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2025-12-19",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.75186692
-        }
-      ]
-    },
-    {
       "posicao": 15,
-      "ticker": "LAVV3",
-      "nome": "Lavvi",
-      "setor": "Construção civil e incorporação",
-      "classe": "ON",
-      "cotacao": 8.52,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.120113,
-      "proventosPorAcao": 1.023362,
-      "dividendos": 1.023362,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2026-02-02",
-      "primeiraDataCom": "2026-02-02",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-02-02",
-          "tipo": "DIVIDENDO",
-          "valor": 1.02336154
-        }
-      ]
-    },
-    {
-      "posicao": 16,
-      "ticker": "ABCB4",
-      "nome": "ABC Brasil",
-      "setor": "Bancos",
-      "classe": "PN",
-      "cotacao": 23.4,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.115385,
-      "proventosPorAcao": 2.7,
-      "dividendos": 0,
-      "jcp": 2.7,
-      "rendimentos": 0,
-      "pagamentos": 2,
-      "ultimaDataCom": "2026-06-29",
-      "primeiraDataCom": "2025-12-29",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-06-29",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 1.168
-        },
-        {
-          "dataCom": "2025-12-29",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 1.532
-        }
-      ]
-    },
-    {
-      "posicao": 17,
       "ticker": "PETR4",
       "nome": "Petrobras",
       "setor": "Petróleo e gás",
       "classe": "PN",
-      "cotacao": 42.18,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.115358,
+      "cotacao": 40.59,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.119876,
       "proventosPorAcao": 4.865785,
       "dividendos": 1.978348,
       "jcp": 2.850564,
@@ -1080,14 +1021,107 @@
       ]
     },
     {
+      "posicao": 16,
+      "ticker": "LAVV3",
+      "nome": "Lavvi",
+      "setor": "Construção civil e incorporação",
+      "classe": "ON",
+      "cotacao": 8.54,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.119832,
+      "proventosPorAcao": 1.023362,
+      "dividendos": 1.023362,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2026-02-02",
+      "primeiraDataCom": "2026-02-02",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-02-02",
+          "tipo": "DIVIDENDO",
+          "valor": 1.02336154
+        }
+      ]
+    },
+    {
+      "posicao": 17,
+      "ticker": "CYRE3",
+      "nome": "Cyrela",
+      "setor": "Construção civil e incorporação",
+      "classe": "ON",
+      "cotacao": 19.32,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.118781,
+      "proventosPorAcao": 2.294856,
+      "dividendos": 2.294856,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2025-12-09",
+      "primeiraDataCom": "2025-12-09",
+      "historicoParcial": false,
+      "ajustesAplicados": [
+        {
+          "data": "2026-01-02",
+          "fator": 1.189583
+        }
+      ],
+      "alertas": [
+        "ajustado_por_desdobramento"
+      ],
+      "proventos": [
+        {
+          "dataCom": "2025-12-09",
+          "tipo": "DIVIDENDO",
+          "valor": 2.2948556
+        }
+      ]
+    },
+    {
       "posicao": 18,
+      "ticker": "ABCB4",
+      "nome": "ABC Brasil",
+      "setor": "Bancos",
+      "classe": "PN",
+      "cotacao": 23.28,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.115979,
+      "proventosPorAcao": 2.7,
+      "dividendos": 0,
+      "jcp": 2.7,
+      "rendimentos": 0,
+      "pagamentos": 2,
+      "ultimaDataCom": "2026-06-29",
+      "primeiraDataCom": "2025-12-29",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-06-29",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 1.168
+        },
+        {
+          "dataCom": "2025-12-29",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 1.532
+        }
+      ]
+    },
+    {
+      "posicao": 19,
       "ticker": "BBDC4",
       "nome": "Bradesco",
       "setor": "Bancos",
       "classe": "PN",
-      "cotacao": 14.05,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.11491,
+      "cotacao": 14,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.11532,
       "proventosPorAcao": 1.614486,
       "dividendos": 0,
       "jcp": 1.614486,
@@ -1182,41 +1216,14 @@
       ]
     },
     {
-      "posicao": 19,
-      "ticker": "PLPL3",
-      "nome": "Plano&Plano",
-      "setor": "Construção civil e incorporação",
-      "classe": "ON",
-      "cotacao": 4.29,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.114879,
-      "proventosPorAcao": 0.49283,
-      "dividendos": 0.49283,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2025-12-29",
-      "primeiraDataCom": "2025-12-29",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2025-12-29",
-          "tipo": "DIVIDENDO",
-          "valor": 0.49282987
-        }
-      ]
-    },
-    {
       "posicao": 20,
       "ticker": "BMGB4",
       "nome": "Banco BMG",
       "setor": "Bancos",
       "classe": "PN",
-      "cotacao": 4.79,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.114196,
+      "cotacao": 4.77,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.114675,
       "proventosPorAcao": 0.547,
       "dividendos": 0,
       "jcp": 0.547,
@@ -1257,35 +1264,28 @@
     },
     {
       "posicao": 21,
-      "ticker": "CYRE3",
-      "nome": "Cyrela",
+      "ticker": "PLPL3",
+      "nome": "Plano&Plano",
       "setor": "Construção civil e incorporação",
       "classe": "ON",
-      "cotacao": 20.32,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.112936,
-      "proventosPorAcao": 2.294856,
-      "dividendos": 2.294856,
+      "cotacao": 4.3,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.114612,
+      "proventosPorAcao": 0.49283,
+      "dividendos": 0.49283,
       "jcp": 0,
       "rendimentos": 0,
       "pagamentos": 1,
-      "ultimaDataCom": "2025-12-09",
-      "primeiraDataCom": "2025-12-09",
+      "ultimaDataCom": "2025-12-29",
+      "primeiraDataCom": "2025-12-29",
       "historicoParcial": false,
-      "ajustesAplicados": [
-        {
-          "data": "2026-01-02",
-          "fator": 1.189583
-        }
-      ],
-      "alertas": [
-        "ajustado_por_desdobramento"
-      ],
+      "ajustesAplicados": [],
+      "alertas": [],
       "proventos": [
         {
-          "dataCom": "2025-12-09",
+          "dataCom": "2025-12-29",
           "tipo": "DIVIDENDO",
-          "valor": 2.2948556
+          "valor": 0.49282987
         }
       ]
     },
@@ -1295,9 +1295,9 @@
       "nome": "Rede D'Or",
       "setor": "Hospitais, planos e diagnósticos",
       "classe": "ON",
-      "cotacao": 38.15,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.110294,
+      "cotacao": 37.41,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.112476,
       "proventosPorAcao": 4.207724,
       "dividendos": 3.499835,
       "jcp": 0.707889,
@@ -1343,13 +1343,40 @@
     },
     {
       "posicao": 23,
+      "ticker": "AZZA3",
+      "nome": "Azzas 2154",
+      "setor": "Moda e vestuário",
+      "classe": "ON",
+      "cotacao": 14.7,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.107806,
+      "proventosPorAcao": 1.584744,
+      "dividendos": 1.584744,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2025-12-19",
+      "primeiraDataCom": "2025-12-19",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2025-12-19",
+          "tipo": "DIVIDENDO",
+          "valor": 1.5847435
+        }
+      ]
+    },
+    {
+      "posicao": 24,
       "ticker": "LREN3",
       "nome": "Lojas Renner",
       "setor": "Moda e vestuário",
       "classe": "ON",
-      "cotacao": 8.88,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.103654,
+      "cotacao": 8.87,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.103771,
       "proventosPorAcao": 0.920447,
       "dividendos": 0,
       "jcp": 0.920447,
@@ -1384,14 +1411,14 @@
       ]
     },
     {
-      "posicao": 24,
+      "posicao": 25,
       "ticker": "CMIG4",
       "nome": "Cemig",
       "setor": "Energia elétrica: transmissão",
       "classe": "PN",
-      "cotacao": 11.29,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.100917,
+      "cotacao": 11.05,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.103109,
       "proventosPorAcao": 1.139352,
       "dividendos": 0.382231,
       "jcp": 0.757121,
@@ -1461,14 +1488,115 @@
       ]
     },
     {
-      "posicao": 25,
+      "posicao": 26,
+      "ticker": "TEND3",
+      "nome": "Tenda",
+      "setor": "Construção civil e incorporação",
+      "classe": "ON",
+      "cotacao": 14.26,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.102492,
+      "proventosPorAcao": 1.461535,
+      "dividendos": 1.461535,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 2,
+      "ultimaDataCom": "2026-08-13",
+      "primeiraDataCom": "2025-12-23",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-08-13",
+          "tipo": "DIVIDENDO",
+          "valor": 0.63632873
+        },
+        {
+          "dataCom": "2025-12-23",
+          "tipo": "DIVIDENDO",
+          "valor": 0.82520577
+        }
+      ]
+    },
+    {
+      "posicao": 27,
+      "ticker": "PGMN3",
+      "nome": "Pague Menos",
+      "setor": "Farmácias, higiene e beleza",
+      "classe": "ON",
+      "cotacao": 2.64,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.09761,
+      "proventosPorAcao": 0.25769,
+      "dividendos": 0,
+      "jcp": 0.25769,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2025-12-23",
+      "primeiraDataCom": "2025-12-23",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2025-12-23",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.25768973
+        }
+      ]
+    },
+    {
+      "posicao": 28,
+      "ticker": "LEVE3",
+      "nome": "Mahle Metal Leve",
+      "setor": "Autopeças e veículos",
+      "classe": "ON",
+      "cotacao": 31.19,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.096485,
+      "proventosPorAcao": 3.009372,
+      "dividendos": 2.036268,
+      "jcp": 0.973104,
+      "rendimentos": 0,
+      "pagamentos": 3,
+      "ultimaDataCom": "2026-11-13",
+      "primeiraDataCom": "2025-12-16",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-11-13",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.76694499
+        },
+        {
+          "dataCom": "2026-04-29",
+          "tipo": "DIVIDENDO",
+          "valor": 1.78290401
+        },
+        {
+          "dataCom": "2026-04-29",
+          "tipo": "DIVIDENDO",
+          "valor": 0.25336381
+        },
+        {
+          "dataCom": "2025-12-16",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.20615877
+        }
+      ]
+    },
+    {
+      "posicao": 29,
       "ticker": "VALE3",
       "nome": "Vale",
       "setor": "Mineração",
       "classe": "ON",
-      "cotacao": 58.31,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.096253,
+      "cotacao": 58.6,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.095776,
       "proventosPorAcao": 5.612493,
       "dividendos": 2.474252,
       "jcp": 3.138241,
@@ -1508,46 +1636,14 @@
       ]
     },
     {
-      "posicao": 26,
-      "ticker": "TEND3",
-      "nome": "Tenda",
-      "setor": "Construção civil e incorporação",
-      "classe": "ON",
-      "cotacao": 15.19,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.096217,
-      "proventosPorAcao": 1.461535,
-      "dividendos": 1.461535,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 2,
-      "ultimaDataCom": "2026-08-13",
-      "primeiraDataCom": "2025-12-23",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-08-13",
-          "tipo": "DIVIDENDO",
-          "valor": 0.63632873
-        },
-        {
-          "dataCom": "2025-12-23",
-          "tipo": "DIVIDENDO",
-          "valor": 0.82520577
-        }
-      ]
-    },
-    {
-      "posicao": 27,
+      "posicao": 30,
       "ticker": "WIZC3",
       "nome": "Wiz Soluções",
       "setor": "Seguros e previdência",
       "classe": "ON",
-      "cotacao": 6.56,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.095843,
+      "cotacao": 6.62,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.094974,
       "proventosPorAcao": 0.628728,
       "dividendos": 0.628728,
       "jcp": 0,
@@ -1572,82 +1668,60 @@
       ]
     },
     {
-      "posicao": 28,
-      "ticker": "LEVE3",
-      "nome": "Mahle Metal Leve",
-      "setor": "Autopeças e veículos",
+      "posicao": 31,
+      "ticker": "CPLE3",
+      "nome": "Copel",
+      "setor": "Energia elétrica: distribuição",
       "classe": "ON",
-      "cotacao": 31.79,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.094664,
-      "proventosPorAcao": 3.009372,
-      "dividendos": 2.036268,
-      "jcp": 0.973104,
+      "cotacao": 14.87,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.09118,
+      "proventosPorAcao": 1.355854,
+      "dividendos": 0.454535,
+      "jcp": 0.901319,
       "rendimentos": 0,
       "pagamentos": 3,
-      "ultimaDataCom": "2026-11-13",
-      "primeiraDataCom": "2025-12-16",
+      "ultimaDataCom": "2026-11-30",
+      "primeiraDataCom": "2025-12-30",
       "historicoParcial": false,
       "ajustesAplicados": [],
       "alertas": [],
       "proventos": [
         {
-          "dataCom": "2026-11-13",
+          "dataCom": "2026-11-30",
           "tipo": "JRS CAP PROPRIO",
-          "valor": 0.76694499
+          "valor": 0.16834338
+        },
+        {
+          "dataCom": "2026-11-30",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.12491079
         },
         {
           "dataCom": "2026-04-29",
-          "tipo": "DIVIDENDO",
-          "valor": 1.78290401
-        },
-        {
-          "dataCom": "2026-04-29",
-          "tipo": "DIVIDENDO",
-          "valor": 0.25336381
-        },
-        {
-          "dataCom": "2025-12-16",
           "tipo": "JRS CAP PROPRIO",
-          "valor": 0.20615877
+          "valor": 0.23770345
+        },
+        {
+          "dataCom": "2025-12-30",
+          "tipo": "DIVIDENDO",
+          "valor": 0.45453469
+        },
+        {
+          "dataCom": "2025-12-30",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.3703616
         }
       ]
     },
     {
-      "posicao": 29,
-      "ticker": "PGMN3",
-      "nome": "Pague Menos",
-      "setor": "Farmácias, higiene e beleza",
-      "classe": "ON",
-      "cotacao": 2.75,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.093705,
-      "proventosPorAcao": 0.25769,
-      "dividendos": 0,
-      "jcp": 0.25769,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2025-12-23",
-      "primeiraDataCom": "2025-12-23",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2025-12-23",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.25768973
-        }
-      ]
-    },
-    {
-      "posicao": 30,
+      "posicao": 32,
       "ticker": "FIQE3",
       "nome": "Unifique",
       "setor": "Telecomunicações",
       "classe": "ON",
       "cotacao": 6.95,
-      "dataCotacao": "2026-12-07",
+      "dataCotacao": "2026-12-08",
       "dy": 0.090563,
       "proventosPorAcao": 0.629411,
       "dividendos": 0.552378,
@@ -1710,93 +1784,14 @@
       ]
     },
     {
-      "posicao": 31,
-      "ticker": "CPLE3",
-      "nome": "Copel",
-      "setor": "Energia elétrica: distribuição",
-      "classe": "ON",
-      "cotacao": 15.12,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.089673,
-      "proventosPorAcao": 1.355854,
-      "dividendos": 0.454535,
-      "jcp": 0.901319,
-      "rendimentos": 0,
-      "pagamentos": 3,
-      "ultimaDataCom": "2026-11-30",
-      "primeiraDataCom": "2025-12-30",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-11-30",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.16834338
-        },
-        {
-          "dataCom": "2026-11-30",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.12491079
-        },
-        {
-          "dataCom": "2026-04-29",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.23770345
-        },
-        {
-          "dataCom": "2025-12-30",
-          "tipo": "DIVIDENDO",
-          "valor": 0.45453469
-        },
-        {
-          "dataCom": "2025-12-30",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.3703616
-        }
-      ]
-    },
-    {
-      "posicao": 32,
-      "ticker": "ARML3",
-      "nome": "Armac",
-      "setor": "Locação de veículos e frotas",
-      "classe": "ON",
-      "cotacao": 4.6,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.087935,
-      "proventosPorAcao": 0.404501,
-      "dividendos": 0.303591,
-      "jcp": 0.10091,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2026-01-08",
-      "primeiraDataCom": "2026-01-08",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-01-08",
-          "tipo": "DIVIDENDO",
-          "valor": 0.30359136
-        },
-        {
-          "dataCom": "2026-01-08",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.10091005
-        }
-      ]
-    },
-    {
       "posicao": 33,
       "ticker": "CPFE3",
       "nome": "CPFL Energia",
       "setor": "Energia elétrica: distribuição",
       "classe": "ON",
-      "cotacao": 43.03,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.086719,
+      "cotacao": 42.42,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.087966,
       "proventosPorAcao": 3.731536,
       "dividendos": 3.731536,
       "jcp": 0,
@@ -1821,9 +1816,9 @@
       "nome": "Itaúsa",
       "setor": "Bolsa, holdings e serviços financeiros",
       "classe": "PN",
-      "cotacao": 13.11,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.086115,
+      "cotacao": 12.95,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.087179,
       "proventosPorAcao": 1.128974,
       "dividendos": 0.760161,
       "jcp": 0.368813,
@@ -1886,13 +1881,45 @@
     },
     {
       "posicao": 35,
+      "ticker": "ARML3",
+      "nome": "Armac",
+      "setor": "Locação de veículos e frotas",
+      "classe": "ON",
+      "cotacao": 4.79,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.084447,
+      "proventosPorAcao": 0.404501,
+      "dividendos": 0.303591,
+      "jcp": 0.10091,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2026-01-08",
+      "primeiraDataCom": "2026-01-08",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-01-08",
+          "tipo": "DIVIDENDO",
+          "valor": 0.30359136
+        },
+        {
+          "dataCom": "2026-01-08",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.10091005
+        }
+      ]
+    },
+    {
+      "posicao": 36,
       "ticker": "JHSF3",
       "nome": "JHSF",
       "setor": "Shoppings e imóveis comerciais",
       "classe": "ON",
-      "cotacao": 9.92,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.083425,
+      "cotacao": 9.82,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.084275,
       "proventosPorAcao": 0.82758,
       "dividendos": 0.82758,
       "jcp": 0,
@@ -1967,14 +1994,14 @@
       ]
     },
     {
-      "posicao": 36,
+      "posicao": 37,
       "ticker": "TAEE11",
       "nome": "Taesa",
       "setor": "Energia elétrica: transmissão",
       "classe": "UNT",
-      "cotacao": 38.89,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.080334,
+      "cotacao": 38.6,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.080938,
       "proventosPorAcao": 3.124205,
       "dividendos": 2.205732,
       "jcp": 0.918473,
@@ -2019,61 +2046,66 @@
       ]
     },
     {
-      "posicao": 37,
-      "ticker": "SANB11",
-      "nome": "Santander Brasil",
-      "setor": "Bancos",
-      "classe": "UNT",
-      "cotacao": 27.49,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.079024,
-      "proventosPorAcao": 2.17238,
-      "dividendos": 0,
-      "jcp": 2.17238,
+      "posicao": 38,
+      "ticker": "BMOB3",
+      "nome": "Bemobi",
+      "setor": "Software e serviços de TI",
+      "classe": "ON",
+      "cotacao": 26.9,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.080383,
+      "proventosPorAcao": 2.162308,
+      "dividendos": 1.090433,
+      "jcp": 1.071875,
       "rendimentos": 0,
-      "pagamentos": 5,
-      "ultimaDataCom": "2026-10-20",
-      "primeiraDataCom": "2026-01-02",
+      "pagamentos": 4,
+      "ultimaDataCom": "2026-11-17",
+      "primeiraDataCom": "2025-12-11",
       "historicoParcial": false,
       "ajustesAplicados": [],
       "alertas": [],
       "proventos": [
         {
-          "dataCom": "2026-10-20",
+          "dataCom": "2026-11-17",
           "tipo": "JRS CAP PROPRIO",
-          "valor": 0.4010039
+          "valor": 0.19178292
         },
         {
-          "dataCom": "2026-07-21",
+          "dataCom": "2026-08-14",
           "tipo": "JRS CAP PROPRIO",
-          "valor": 0.53469394
+          "valor": 0.19178292
         },
         {
-          "dataCom": "2026-04-20",
+          "dataCom": "2026-05-15",
           "tipo": "JRS CAP PROPRIO",
-          "valor": 0.53470084
+          "valor": 0.18818727
         },
         {
-          "dataCom": "2026-01-20",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.53586362
+          "dataCom": "2025-12-11",
+          "tipo": "DIVIDENDO",
+          "valor": 0.708817
         },
         {
-          "dataCom": "2026-01-02",
+          "dataCom": "2025-12-11",
+          "tipo": "DIVIDENDO",
+          "valor": 0.381616
+        },
+        {
+          "dataCom": "2025-12-11",
           "tipo": "JRS CAP PROPRIO",
-          "valor": 0.16611772
+          "valor": 0.500122
         }
       ]
     },
     {
-      "posicao": 38,
+      "posicao": 39,
       "ticker": "PINE4",
       "nome": "Banco Pine",
       "setor": "Bancos",
       "classe": "PN",
-      "cotacao": 10.25,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.078365,
+      "cotacao": 10.01,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.080243,
       "proventosPorAcao": 0.803237,
       "dividendos": 0.02724,
       "jcp": 0.775997,
@@ -2113,56 +2145,14 @@
       ]
     },
     {
-      "posicao": 39,
-      "ticker": "CAML3",
-      "nome": "Camil",
-      "setor": "Alimentos e bebidas",
-      "classe": "ON",
-      "cotacao": 5.26,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.078036,
-      "proventosPorAcao": 0.410471,
-      "dividendos": 0.410471,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 4,
-      "ultimaDataCom": "2026-11-30",
-      "primeiraDataCom": "2026-02-27",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-11-30",
-          "tipo": "DIVIDENDO",
-          "valor": 0.19057603
-        },
-        {
-          "dataCom": "2026-08-31",
-          "tipo": "DIVIDENDO",
-          "valor": 0.07329847
-        },
-        {
-          "dataCom": "2026-05-29",
-          "tipo": "DIVIDENDO",
-          "valor": 0.07329847
-        },
-        {
-          "dataCom": "2026-02-27",
-          "tipo": "DIVIDENDO",
-          "valor": 0.07329847
-        }
-      ]
-    },
-    {
       "posicao": 40,
       "ticker": "ITUB4",
       "nome": "Itaú Unibanco",
       "setor": "Bancos",
       "classe": "PN",
-      "cotacao": 39.79,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.077953,
+      "cotacao": 39.14,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.079247,
       "proventosPorAcao": 3.101733,
       "dividendos": 1.813809,
       "jcp": 1.287925,
@@ -2265,147 +2255,60 @@
     },
     {
       "posicao": 41,
-      "ticker": "BMOB3",
-      "nome": "Bemobi",
-      "setor": "Software e serviços de TI",
-      "classe": "ON",
-      "cotacao": 27.78,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.077837,
-      "proventosPorAcao": 2.162308,
-      "dividendos": 1.090433,
-      "jcp": 1.071875,
+      "ticker": "SANB11",
+      "nome": "Santander Brasil",
+      "setor": "Bancos",
+      "classe": "UNT",
+      "cotacao": 27.6,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.078709,
+      "proventosPorAcao": 2.17238,
+      "dividendos": 0,
+      "jcp": 2.17238,
       "rendimentos": 0,
-      "pagamentos": 4,
-      "ultimaDataCom": "2026-11-17",
-      "primeiraDataCom": "2025-12-11",
+      "pagamentos": 5,
+      "ultimaDataCom": "2026-10-20",
+      "primeiraDataCom": "2026-01-02",
       "historicoParcial": false,
       "ajustesAplicados": [],
       "alertas": [],
       "proventos": [
         {
-          "dataCom": "2026-11-17",
+          "dataCom": "2026-10-20",
           "tipo": "JRS CAP PROPRIO",
-          "valor": 0.19178292
+          "valor": 0.4010039
         },
         {
-          "dataCom": "2026-08-14",
+          "dataCom": "2026-07-21",
           "tipo": "JRS CAP PROPRIO",
-          "valor": 0.19178292
+          "valor": 0.53469394
         },
         {
-          "dataCom": "2026-05-15",
+          "dataCom": "2026-04-20",
           "tipo": "JRS CAP PROPRIO",
-          "valor": 0.18818727
+          "valor": 0.53470084
         },
         {
-          "dataCom": "2025-12-11",
-          "tipo": "DIVIDENDO",
-          "valor": 0.708817
-        },
-        {
-          "dataCom": "2025-12-11",
-          "tipo": "DIVIDENDO",
-          "valor": 0.381616
-        },
-        {
-          "dataCom": "2025-12-11",
+          "dataCom": "2026-01-20",
           "tipo": "JRS CAP PROPRIO",
-          "valor": 0.500122
+          "valor": 0.53586362
+        },
+        {
+          "dataCom": "2026-01-02",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.16611772
         }
       ]
     },
     {
       "posicao": 42,
-      "ticker": "CLSC4",
-      "nome": "Celesc",
-      "setor": "Energia elétrica: distribuição",
-      "classe": "PN",
-      "cotacao": 173.19,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.077105,
-      "proventosPorAcao": 13.353852,
-      "dividendos": 1.393077,
-      "jcp": 11.960775,
-      "rendimentos": 0,
-      "pagamentos": 6,
-      "ultimaDataCom": "2026-09-30",
-      "primeiraDataCom": "2025-12-17",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-09-30",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 1.0581459
-        },
-        {
-          "dataCom": "2026-09-30",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 1.0581459
-        },
-        {
-          "dataCom": "2026-07-31",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.53774628
-        },
-        {
-          "dataCom": "2026-07-31",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.53774628
-        },
-        {
-          "dataCom": "2026-06-30",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 2.12303171
-        },
-        {
-          "dataCom": "2026-06-30",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 2.12303171
-        },
-        {
-          "dataCom": "2026-04-30",
-          "tipo": "DIVIDENDO",
-          "valor": 0.69653845
-        },
-        {
-          "dataCom": "2026-04-30",
-          "tipo": "DIVIDENDO",
-          "valor": 0.69653845
-        },
-        {
-          "dataCom": "2026-03-25",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 1.04436251
-        },
-        {
-          "dataCom": "2026-03-25",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 1.04436251
-        },
-        {
-          "dataCom": "2025-12-17",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 1.21710133
-        },
-        {
-          "dataCom": "2025-12-17",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 1.21710133
-        }
-      ]
-    },
-    {
-      "posicao": 43,
       "ticker": "RENT3",
       "nome": "Localiza",
       "setor": "Locação de veículos e frotas",
       "classe": "ON",
-      "cotacao": 28.12,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.075043,
+      "cotacao": 27.41,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.076987,
       "proventosPorAcao": 2.110213,
       "dividendos": 0,
       "jcp": 2.110213,
@@ -2447,14 +2350,56 @@
       ]
     },
     {
+      "posicao": 43,
+      "ticker": "CAML3",
+      "nome": "Camil",
+      "setor": "Alimentos e bebidas",
+      "classe": "ON",
+      "cotacao": 5.36,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.07658,
+      "proventosPorAcao": 0.410471,
+      "dividendos": 0.410471,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 4,
+      "ultimaDataCom": "2026-11-30",
+      "primeiraDataCom": "2026-02-27",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-11-30",
+          "tipo": "DIVIDENDO",
+          "valor": 0.19057603
+        },
+        {
+          "dataCom": "2026-08-31",
+          "tipo": "DIVIDENDO",
+          "valor": 0.07329847
+        },
+        {
+          "dataCom": "2026-05-29",
+          "tipo": "DIVIDENDO",
+          "valor": 0.07329847
+        },
+        {
+          "dataCom": "2026-02-27",
+          "tipo": "DIVIDENDO",
+          "valor": 0.07329847
+        }
+      ]
+    },
+    {
       "posicao": 44,
       "ticker": "ISAE4",
       "nome": "ISA Energia",
       "setor": "Energia elétrica: transmissão",
       "classe": "PN",
-      "cotacao": 26.32,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.074752,
+      "cotacao": 26,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.075672,
       "proventosPorAcao": 1.967468,
       "dividendos": 0.423933,
       "jcp": 1.543535,
@@ -2520,13 +2465,55 @@
     },
     {
       "posicao": 45,
+      "ticker": "SEER3",
+      "nome": "Ser Educacional",
+      "setor": "Educação",
+      "classe": "ON",
+      "cotacao": 11.71,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.075416,
+      "proventosPorAcao": 0.883119,
+      "dividendos": 0.883119,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 2,
+      "ultimaDataCom": "2026-08-31",
+      "primeiraDataCom": "2026-04-06",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-08-31",
+          "tipo": "DIVIDENDO",
+          "valor": 0.20276257
+        },
+        {
+          "dataCom": "2026-08-31",
+          "tipo": "DIVIDENDO",
+          "valor": 0.20276257
+        },
+        {
+          "dataCom": "2026-04-06",
+          "tipo": "DIVIDENDO",
+          "valor": 0.23879716
+        },
+        {
+          "dataCom": "2026-04-06",
+          "tipo": "DIVIDENDO",
+          "valor": 0.23879716
+        }
+      ]
+    },
+    {
+      "posicao": 46,
       "ticker": "INTB3",
       "nome": "Intelbras",
       "setor": "Hardware e eletrônicos",
       "classe": "ON",
-      "cotacao": 17.09,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.073922,
+      "cotacao": 17.19,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.073492,
       "proventosPorAcao": 1.263335,
       "dividendos": 1.202212,
       "jcp": 0.061123,
@@ -2556,14 +2543,14 @@
       ]
     },
     {
-      "posicao": 46,
+      "posicao": 47,
       "ticker": "CXSE3",
       "nome": "Caixa Seguridade",
       "setor": "Seguros e previdência",
       "classe": "ON",
-      "cotacao": 18.84,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.073361,
+      "cotacao": 18.91,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.07309,
       "proventosPorAcao": 1.382128,
       "dividendos": 1.38,
       "jcp": 0,
@@ -2603,56 +2590,14 @@
       ]
     },
     {
-      "posicao": 47,
-      "ticker": "SEER3",
-      "nome": "Ser Educacional",
-      "setor": "Educação",
-      "classe": "ON",
-      "cotacao": 12.1,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.072985,
-      "proventosPorAcao": 0.883119,
-      "dividendos": 0.883119,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 2,
-      "ultimaDataCom": "2026-08-31",
-      "primeiraDataCom": "2026-04-06",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-08-31",
-          "tipo": "DIVIDENDO",
-          "valor": 0.20276257
-        },
-        {
-          "dataCom": "2026-08-31",
-          "tipo": "DIVIDENDO",
-          "valor": 0.20276257
-        },
-        {
-          "dataCom": "2026-04-06",
-          "tipo": "DIVIDENDO",
-          "valor": 0.23879716
-        },
-        {
-          "dataCom": "2026-04-06",
-          "tipo": "DIVIDENDO",
-          "valor": 0.23879716
-        }
-      ]
-    },
-    {
       "posicao": 48,
       "ticker": "PSSA3",
       "nome": "Porto Seguro",
       "setor": "Seguros e previdência",
       "classe": "ON",
-      "cotacao": 41.89,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.071604,
+      "cotacao": 41.84,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.071689,
       "proventosPorAcao": 2.999484,
       "dividendos": 0.886101,
       "jcp": 2.113383,
@@ -2693,45 +2638,13 @@
     },
     {
       "posicao": 49,
-      "ticker": "POMO4",
-      "nome": "Marcopolo",
-      "setor": "Autopeças e veículos",
-      "classe": "PN",
-      "cotacao": 3.16,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.068038,
-      "proventosPorAcao": 0.215,
-      "dividendos": 0.13,
-      "jcp": 0.085,
-      "rendimentos": 0,
-      "pagamentos": 2,
-      "ultimaDataCom": "2026-08-25",
-      "primeiraDataCom": "2026-04-24",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-08-25",
-          "tipo": "DIVIDENDO",
-          "valor": 0.13
-        },
-        {
-          "dataCom": "2026-04-24",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.085
-        }
-      ]
-    },
-    {
-      "posicao": 50,
       "ticker": "TGMA3",
       "nome": "Tegma",
       "setor": "Transporte e infraestrutura",
       "classe": "ON",
-      "cotacao": 32.65,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.067688,
+      "cotacao": 32.09,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.068869,
       "proventosPorAcao": 2.21,
       "dividendos": 1.65,
       "jcp": 0.56,
@@ -2766,14 +2679,14 @@
       ]
     },
     {
-      "posicao": 51,
+      "posicao": 50,
       "ticker": "TIMS3",
       "nome": "TIM",
       "setor": "Telecomunicações",
       "classe": "ON",
-      "cotacao": 21.81,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.067508,
+      "cotacao": 21.59,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.068195,
       "proventosPorAcao": 1.472341,
       "dividendos": 0.749135,
       "jcp": 0.723205,
@@ -2813,14 +2726,14 @@
       ]
     },
     {
-      "posicao": 52,
+      "posicao": 51,
       "ticker": "COGN3",
       "nome": "Cogna",
       "setor": "Educação",
       "classe": "ON",
-      "cotacao": 1.79,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.066258,
+      "cotacao": 1.74,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.068162,
       "proventosPorAcao": 0.118601,
       "dividendos": 0.118601,
       "jcp": 0,
@@ -2857,14 +2770,14 @@
       ]
     },
     {
-      "posicao": 53,
+      "posicao": 52,
       "ticker": "CEAB3",
       "nome": "C&A",
       "setor": "Moda e vestuário",
       "classe": "ON",
-      "cotacao": 7.93,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.065775,
+      "cotacao": 7.71,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.067652,
       "proventosPorAcao": 0.5216,
       "dividendos": 0,
       "jcp": 0.5216,
@@ -2884,14 +2797,14 @@
       ]
     },
     {
-      "posicao": 54,
+      "posicao": 53,
       "ticker": "VULC3",
       "nome": "Vulcabras",
       "setor": "Calçados e artigos esportivos",
       "classe": "ON",
-      "cotacao": 9.93,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.065458,
+      "cotacao": 9.67,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.067218,
       "proventosPorAcao": 0.65,
       "dividendos": 0.65,
       "jcp": 0,
@@ -2911,46 +2824,46 @@
       ]
     },
     {
-      "posicao": 55,
-      "ticker": "UGPA3",
-      "nome": "Ultrapar",
-      "setor": "Distribuição de combustíveis e etanol",
-      "classe": "ON",
-      "cotacao": 30.89,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.064746,
-      "proventosPorAcao": 2,
-      "dividendos": 2,
-      "jcp": 0,
+      "posicao": 54,
+      "ticker": "POMO4",
+      "nome": "Marcopolo",
+      "setor": "Autopeças e veículos",
+      "classe": "PN",
+      "cotacao": 3.21,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.066978,
+      "proventosPorAcao": 0.215,
+      "dividendos": 0.13,
+      "jcp": 0.085,
       "rendimentos": 0,
       "pagamentos": 2,
-      "ultimaDataCom": "2026-11-23",
-      "primeiraDataCom": "2026-08-24",
+      "ultimaDataCom": "2026-08-25",
+      "primeiraDataCom": "2026-04-24",
       "historicoParcial": false,
       "ajustesAplicados": [],
       "alertas": [],
       "proventos": [
         {
-          "dataCom": "2026-11-23",
+          "dataCom": "2026-08-25",
           "tipo": "DIVIDENDO",
-          "valor": 1
+          "valor": 0.13
         },
         {
-          "dataCom": "2026-08-24",
-          "tipo": "DIVIDENDO",
-          "valor": 1
+          "dataCom": "2026-04-24",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.085
         }
       ]
     },
     {
-      "posicao": 56,
+      "posicao": 55,
       "ticker": "SOJA3",
       "nome": "Boa Safra Sementes",
       "setor": "Agronegócio, açúcar e etanol",
       "classe": "ON",
-      "cotacao": 4.47,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.063437,
+      "cotacao": 4.25,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.066721,
       "proventosPorAcao": 0.283563,
       "dividendos": 0,
       "jcp": 0.283563,
@@ -2977,14 +2890,46 @@
       ]
     },
     {
+      "posicao": 56,
+      "ticker": "UGPA3",
+      "nome": "Ultrapar",
+      "setor": "Distribuição de combustíveis e etanol",
+      "classe": "ON",
+      "cotacao": 30.78,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.064977,
+      "proventosPorAcao": 2,
+      "dividendos": 2,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 2,
+      "ultimaDataCom": "2026-11-23",
+      "primeiraDataCom": "2026-08-24",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-11-23",
+          "tipo": "DIVIDENDO",
+          "valor": 1
+        },
+        {
+          "dataCom": "2026-08-24",
+          "tipo": "DIVIDENDO",
+          "valor": 1
+        }
+      ]
+    },
+    {
       "posicao": 57,
       "ticker": "MDIA3",
       "nome": "M. Dias Branco",
       "setor": "Alimentos e bebidas",
       "classe": "ON",
-      "cotacao": 15.36,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.062261,
+      "cotacao": 15.12,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.06325,
       "proventosPorAcao": 0.956333,
       "dividendos": 0.956333,
       "jcp": 0,
@@ -3065,63 +3010,13 @@
     },
     {
       "posicao": 58,
-      "ticker": "KLBN11",
-      "nome": "Klabin",
-      "setor": "Papel, celulose e madeira",
-      "classe": "UNT",
-      "cotacao": 15.36,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.058783,
-      "proventosPorAcao": 0.902914,
-      "dividendos": 0.902914,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2025-12-15",
-      "primeiraDataCom": "2025-12-15",
-      "historicoParcial": true,
-      "ajustesAplicados": [
-        {
-          "data": "2025-12-18",
-          "fator": 1.01
-        }
-      ],
-      "alertas": [
-        "historico_parcial",
-        "ajustado_por_desdobramento"
-      ],
-      "proventos": [
-        {
-          "dataCom": "2025-12-15",
-          "tipo": "DIVIDENDO",
-          "valor": 0.22572858
-        },
-        {
-          "dataCom": "2025-12-15",
-          "tipo": "DIVIDENDO",
-          "valor": 0.22572858
-        },
-        {
-          "dataCom": "2025-12-15",
-          "tipo": "DIVIDENDO",
-          "valor": 0.22572858
-        },
-        {
-          "dataCom": "2025-12-15",
-          "tipo": "DIVIDENDO",
-          "valor": 0.22572858
-        }
-      ]
-    },
-    {
-      "posicao": 59,
       "ticker": "B3SA3",
       "nome": "B3",
       "setor": "Bolsa, holdings e serviços financeiros",
       "classe": "ON",
-      "cotacao": 15.57,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.057972,
+      "cotacao": 15.25,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.059188,
       "proventosPorAcao": 0.902621,
       "dividendos": 0,
       "jcp": 0.902621,
@@ -3186,14 +3081,64 @@
       ]
     },
     {
+      "posicao": 59,
+      "ticker": "KLBN11",
+      "nome": "Klabin",
+      "setor": "Papel, celulose e madeira",
+      "classe": "UNT",
+      "cotacao": 15.36,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.058783,
+      "proventosPorAcao": 0.902914,
+      "dividendos": 0.902914,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2025-12-15",
+      "primeiraDataCom": "2025-12-15",
+      "historicoParcial": true,
+      "ajustesAplicados": [
+        {
+          "data": "2025-12-18",
+          "fator": 1.01
+        }
+      ],
+      "alertas": [
+        "historico_parcial",
+        "ajustado_por_desdobramento"
+      ],
+      "proventos": [
+        {
+          "dataCom": "2025-12-15",
+          "tipo": "DIVIDENDO",
+          "valor": 0.22572858
+        },
+        {
+          "dataCom": "2025-12-15",
+          "tipo": "DIVIDENDO",
+          "valor": 0.22572858
+        },
+        {
+          "dataCom": "2025-12-15",
+          "tipo": "DIVIDENDO",
+          "valor": 0.22572858
+        },
+        {
+          "dataCom": "2025-12-15",
+          "tipo": "DIVIDENDO",
+          "valor": 0.22572858
+        }
+      ]
+    },
+    {
       "posicao": 60,
       "ticker": "MOTV3",
       "nome": "Motiva (ex-CCR)",
       "setor": "Transporte e infraestrutura",
       "classe": "ON",
-      "cotacao": 16.6,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.056107,
+      "cotacao": 16.15,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.05767,
       "proventosPorAcao": 0.931374,
       "dividendos": 0.208059,
       "jcp": 0.723315,
@@ -3228,9 +3173,9 @@
       "nome": "Smart Fit",
       "setor": "Turismo, lazer e restaurantes",
       "classe": "ON",
-      "cotacao": 19.63,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.055325,
+      "cotacao": 19.3,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.056271,
       "proventosPorAcao": 1.086036,
       "dividendos": 0,
       "jcp": 1.086036,
@@ -3270,9 +3215,9 @@
       "nome": "Irani",
       "setor": "Papel, celulose e madeira",
       "classe": "ON",
-      "cotacao": 7.66,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.054648,
+      "cotacao": 7.56,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.055371,
       "proventosPorAcao": 0.418607,
       "dividendos": 0.418607,
       "jcp": 0,
@@ -3317,9 +3262,9 @@
       "nome": "Yduqs",
       "setor": "Educação",
       "classe": "ON",
-      "cotacao": 10.7,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.053191,
+      "cotacao": 10.3,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.055257,
       "proventosPorAcao": 0.569143,
       "dividendos": 0.569143,
       "jcp": 0,
@@ -3340,13 +3285,45 @@
     },
     {
       "posicao": 64,
+      "ticker": "BEEF3",
+      "nome": "Minerva",
+      "setor": "Carnes e proteínas",
+      "classe": "ON",
+      "cotacao": 3.7,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.052892,
+      "proventosPorAcao": 0.195699,
+      "dividendos": 0.195699,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 2,
+      "ultimaDataCom": "2026-04-28",
+      "primeiraDataCom": "2025-12-15",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-04-28",
+          "tipo": "DIVIDENDO",
+          "valor": 0.03114733
+        },
+        {
+          "dataCom": "2025-12-15",
+          "tipo": "DIVIDENDO",
+          "valor": 0.16455196
+        }
+      ]
+    },
+    {
+      "posicao": 65,
       "ticker": "POSI3",
       "nome": "Positivo",
       "setor": "Hardware e eletrônicos",
       "classe": "ON",
-      "cotacao": 3.42,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.05251,
+      "cotacao": 3.44,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.052205,
       "proventosPorAcao": 0.179584,
       "dividendos": 0.179584,
       "jcp": 0,
@@ -3366,14 +3343,14 @@
       ]
     },
     {
-      "posicao": 65,
+      "posicao": 66,
       "ticker": "ABEV3",
       "nome": "Ambev",
       "setor": "Alimentos e bebidas",
       "classe": "ON",
-      "cotacao": 16.24,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.052118,
+      "cotacao": 16.22,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.052182,
       "proventosPorAcao": 0.8464,
       "dividendos": 0.4612,
       "jcp": 0.3852,
@@ -3410,73 +3387,14 @@
       ]
     },
     {
-      "posicao": 66,
-      "ticker": "BEEF3",
-      "nome": "Minerva",
-      "setor": "Carnes e proteínas",
-      "classe": "ON",
-      "cotacao": 3.82,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.05123,
-      "proventosPorAcao": 0.195699,
-      "dividendos": 0.195699,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 2,
-      "ultimaDataCom": "2026-04-28",
-      "primeiraDataCom": "2025-12-15",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-04-28",
-          "tipo": "DIVIDENDO",
-          "valor": 0.03114733
-        },
-        {
-          "dataCom": "2025-12-15",
-          "tipo": "DIVIDENDO",
-          "valor": 0.16455196
-        }
-      ]
-    },
-    {
       "posicao": 67,
-      "ticker": "EVEN3",
-      "nome": "Even",
-      "setor": "Construção civil e incorporação",
-      "classe": "ON",
-      "cotacao": 2.99,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.050522,
-      "proventosPorAcao": 0.151062,
-      "dividendos": 0.151062,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2026-06-01",
-      "primeiraDataCom": "2026-06-01",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-06-01",
-          "tipo": "DIVIDENDO",
-          "valor": 0.15106198
-        }
-      ]
-    },
-    {
-      "posicao": 68,
       "ticker": "SBSP3",
       "nome": "Sabesp",
       "setor": "Saneamento e resíduos",
       "classe": "ON",
-      "cotacao": 28.7,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.049791,
+      "cotacao": 28.05,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.050945,
       "proventosPorAcao": 1.429001,
       "dividendos": 0,
       "jcp": 1.429001,
@@ -3521,14 +3439,68 @@
       ]
     },
     {
+      "posicao": 68,
+      "ticker": "EVEN3",
+      "nome": "Even",
+      "setor": "Construção civil e incorporação",
+      "classe": "ON",
+      "cotacao": 2.98,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.050692,
+      "proventosPorAcao": 0.151062,
+      "dividendos": 0.151062,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2026-06-01",
+      "primeiraDataCom": "2026-06-01",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-06-01",
+          "tipo": "DIVIDENDO",
+          "valor": 0.15106198
+        }
+      ]
+    },
+    {
       "posicao": 69,
+      "ticker": "VAMO3",
+      "nome": "Vamos",
+      "setor": "Locação de veículos e frotas",
+      "classe": "ON",
+      "cotacao": 2.79,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.050431,
+      "proventosPorAcao": 0.140702,
+      "dividendos": 0,
+      "jcp": 0.140702,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2025-12-18",
+      "primeiraDataCom": "2025-12-18",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2025-12-18",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.14070157
+        }
+      ]
+    },
+    {
+      "posicao": 70,
       "ticker": "ALPA4",
       "nome": "Alpargatas (Havaianas)",
       "setor": "Calçados e artigos esportivos",
       "classe": "PN",
-      "cotacao": 11.09,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.04878,
+      "cotacao": 10.8,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.05009,
       "proventosPorAcao": 0.540968,
       "dividendos": 0.377132,
       "jcp": 0.163836,
@@ -3553,41 +3525,14 @@
       ]
     },
     {
-      "posicao": 70,
-      "ticker": "VAMO3",
-      "nome": "Vamos",
-      "setor": "Locação de veículos e frotas",
-      "classe": "ON",
-      "cotacao": 2.93,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.048021,
-      "proventosPorAcao": 0.140702,
-      "dividendos": 0,
-      "jcp": 0.140702,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2025-12-18",
-      "primeiraDataCom": "2025-12-18",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2025-12-18",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.14070157
-        }
-      ]
-    },
-    {
       "posicao": 71,
       "ticker": "VIVA3",
       "nome": "Vivara",
       "setor": "Moda e vestuário",
       "classe": "ON",
-      "cotacao": 15.02,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.046449,
+      "cotacao": 14.62,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.04772,
       "proventosPorAcao": 0.697659,
       "dividendos": 0.697659,
       "jcp": 0,
@@ -3608,52 +3553,13 @@
     },
     {
       "posicao": 72,
-      "ticker": "SLCE3",
-      "nome": "SLC Agrícola",
-      "setor": "Agronegócio, açúcar e etanol",
-      "classe": "ON",
-      "cotacao": 17.52,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.045957,
-      "proventosPorAcao": 0.805165,
-      "dividendos": 0.764906,
-      "jcp": 0.040258,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2025-12-12",
-      "primeiraDataCom": "2025-12-12",
-      "historicoParcial": false,
-      "ajustesAplicados": [
-        {
-          "data": "2026-01-02",
-          "fator": 1.125
-        }
-      ],
-      "alertas": [
-        "ajustado_por_desdobramento"
-      ],
-      "proventos": [
-        {
-          "dataCom": "2025-12-12",
-          "tipo": "DIVIDENDO",
-          "valor": 0.76490637
-        },
-        {
-          "dataCom": "2025-12-12",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.04025823
-        }
-      ]
-    },
-    {
-      "posicao": 73,
       "ticker": "HYPE3",
       "nome": "Hypera Pharma",
       "setor": "Medicamentos e saúde animal",
       "classe": "ON",
-      "cotacao": 23.72,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.045599,
+      "cotacao": 23.25,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.046521,
       "proventosPorAcao": 1.08162,
       "dividendos": 0,
       "jcp": 1.08162,
@@ -3688,14 +3594,80 @@
       ]
     },
     {
+      "posicao": 73,
+      "ticker": "SLCE3",
+      "nome": "SLC Agrícola",
+      "setor": "Agronegócio, açúcar e etanol",
+      "classe": "ON",
+      "cotacao": 17.44,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.046168,
+      "proventosPorAcao": 0.805165,
+      "dividendos": 0.764906,
+      "jcp": 0.040258,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2025-12-12",
+      "primeiraDataCom": "2025-12-12",
+      "historicoParcial": false,
+      "ajustesAplicados": [
+        {
+          "data": "2026-01-02",
+          "fator": 1.125
+        }
+      ],
+      "alertas": [
+        "ajustado_por_desdobramento"
+      ],
+      "proventos": [
+        {
+          "dataCom": "2025-12-12",
+          "tipo": "DIVIDENDO",
+          "valor": 0.76490637
+        },
+        {
+          "dataCom": "2025-12-12",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.04025823
+        }
+      ]
+    },
+    {
       "posicao": 74,
+      "ticker": "ECOR3",
+      "nome": "Ecorodovias",
+      "setor": "Transporte e infraestrutura",
+      "classe": "ON",
+      "cotacao": 6.63,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.045618,
+      "proventosPorAcao": 0.302448,
+      "dividendos": 0.302448,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2026-05-12",
+      "primeiraDataCom": "2026-05-12",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-05-12",
+          "tipo": "DIVIDENDO",
+          "valor": 0.30244838
+        }
+      ]
+    },
+    {
+      "posicao": 75,
       "ticker": "CMIN3",
       "nome": "CSN Mineração",
       "setor": "Mineração",
       "classe": "ON",
-      "cotacao": 4.88,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.044978,
+      "cotacao": 4.92,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.044613,
       "proventosPorAcao": 0.219495,
       "dividendos": 0.189304,
       "jcp": 0.030191,
@@ -3725,41 +3697,14 @@
       ]
     },
     {
-      "posicao": 75,
-      "ticker": "ECOR3",
-      "nome": "Ecorodovias",
-      "setor": "Transporte e infraestrutura",
-      "classe": "ON",
-      "cotacao": 7.02,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.043084,
-      "proventosPorAcao": 0.302448,
-      "dividendos": 0.302448,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2026-05-12",
-      "primeiraDataCom": "2026-05-12",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-05-12",
-          "tipo": "DIVIDENDO",
-          "valor": 0.30244838
-        }
-      ]
-    },
-    {
       "posicao": 76,
       "ticker": "EGIE3",
       "nome": "Engie Brasil",
       "setor": "Energia elétrica: geração",
       "classe": "ON",
-      "cotacao": 26.05,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.042996,
+      "cotacao": 25.84,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.043345,
       "proventosPorAcao": 1.12004,
       "dividendos": 1.032497,
       "jcp": 0.087543,
@@ -3794,9 +3739,9 @@
       "nome": "Multiplan",
       "setor": "Shoppings e imóveis comerciais",
       "classe": "ON",
-      "cotacao": 28.91,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.040168,
+      "cotacao": 28.63,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.040561,
       "proventosPorAcao": 1.161261,
       "dividendos": 0,
       "jcp": 1.161261,
@@ -3832,40 +3777,13 @@
     },
     {
       "posicao": 78,
-      "ticker": "MILS3",
-      "nome": "Mills",
-      "setor": "Serviços e locação de equipamentos",
-      "classe": "ON",
-      "cotacao": 16.51,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.039951,
-      "proventosPorAcao": 0.659591,
-      "dividendos": 0.659591,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2026-04-20",
-      "primeiraDataCom": "2026-04-20",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-04-20",
-          "tipo": "DIVIDENDO",
-          "valor": 0.6595906
-        }
-      ]
-    },
-    {
-      "posicao": 79,
       "ticker": "PNVL3",
       "nome": "Panvel (Dimed)",
       "setor": "Farmácias, higiene e beleza",
       "classe": "ON",
-      "cotacao": 12.15,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.039204,
+      "cotacao": 11.79,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.040401,
       "proventosPorAcao": 0.476328,
       "dividendos": 0,
       "jcp": 0.476328,
@@ -3945,14 +3863,41 @@
       ]
     },
     {
+      "posicao": 79,
+      "ticker": "MILS3",
+      "nome": "Mills",
+      "setor": "Serviços e locação de equipamentos",
+      "classe": "ON",
+      "cotacao": 16.54,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.039879,
+      "proventosPorAcao": 0.659591,
+      "dividendos": 0.659591,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2026-04-20",
+      "primeiraDataCom": "2026-04-20",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-04-20",
+          "tipo": "DIVIDENDO",
+          "valor": 0.6595906
+        }
+      ]
+    },
+    {
       "posicao": 80,
       "ticker": "VBBR3",
       "nome": "Vibra Energia",
       "setor": "Distribuição de combustíveis e etanol",
       "classe": "ON",
-      "cotacao": 31.8,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.038176,
+      "cotacao": 31.67,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.038332,
       "proventosPorAcao": 1.213982,
       "dividendos": 0,
       "jcp": 1.213982,
@@ -3983,13 +3928,60 @@
     },
     {
       "posicao": 81,
+      "ticker": "TFCO4",
+      "nome": "Track&Field",
+      "setor": "Moda e vestuário",
+      "classe": "PN",
+      "cotacao": 9.17,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.036594,
+      "proventosPorAcao": 0.33557,
+      "dividendos": 0.010116,
+      "jcp": 0.325455,
+      "rendimentos": 0,
+      "pagamentos": 5,
+      "ultimaDataCom": "2026-09-24",
+      "primeiraDataCom": "2025-12-23",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-09-24",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.08624924
+        },
+        {
+          "dataCom": "2026-06-26",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.08522026
+        },
+        {
+          "dataCom": "2026-04-30",
+          "tipo": "DIVIDENDO",
+          "valor": 0.01011587
+        },
+        {
+          "dataCom": "2026-03-27",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.08450148
+        },
+        {
+          "dataCom": "2025-12-23",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.06948355
+        }
+      ]
+    },
+    {
+      "posicao": 82,
       "ticker": "BBAS3",
       "nome": "Banco do Brasil",
       "setor": "Bancos",
       "classe": "ON",
-      "cotacao": 15.04,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.038077,
+      "cotacao": 16.16,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.035438,
       "proventosPorAcao": 0.572672,
       "dividendos": 0,
       "jcp": 0.564671,
@@ -4044,103 +4036,14 @@
       ]
     },
     {
-      "posicao": 82,
-      "ticker": "TFCO4",
-      "nome": "Track&Field",
-      "setor": "Moda e vestuário",
-      "classe": "PN",
-      "cotacao": 9.35,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.03589,
-      "proventosPorAcao": 0.33557,
-      "dividendos": 0.010116,
-      "jcp": 0.325455,
-      "rendimentos": 0,
-      "pagamentos": 5,
-      "ultimaDataCom": "2026-09-24",
-      "primeiraDataCom": "2025-12-23",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-09-24",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.08624924
-        },
-        {
-          "dataCom": "2026-06-26",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.08522026
-        },
-        {
-          "dataCom": "2026-04-30",
-          "tipo": "DIVIDENDO",
-          "valor": 0.01011587
-        },
-        {
-          "dataCom": "2026-03-27",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.08450148
-        },
-        {
-          "dataCom": "2025-12-23",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.06948355
-        }
-      ]
-    },
-    {
       "posicao": 83,
-      "ticker": "GOAU4",
-      "nome": "Metalúrgica Gerdau",
-      "setor": "Siderurgia e metalurgia",
-      "classe": "PN",
-      "cotacao": 11.39,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.035119,
-      "proventosPorAcao": 0.4,
-      "dividendos": 0.4,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 4,
-      "ultimaDataCom": "2026-11-10",
-      "primeiraDataCom": "2026-03-10",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-11-10",
-          "tipo": "DIVIDENDO",
-          "valor": 0.16
-        },
-        {
-          "dataCom": "2026-08-19",
-          "tipo": "DIVIDENDO",
-          "valor": 0.11
-        },
-        {
-          "dataCom": "2026-05-13",
-          "tipo": "DIVIDENDO",
-          "valor": 0.08
-        },
-        {
-          "dataCom": "2026-03-10",
-          "tipo": "DIVIDENDO",
-          "valor": 0.05
-        }
-      ]
-    },
-    {
-      "posicao": 84,
       "ticker": "VIVT3",
       "nome": "Vivo (Telefônica Brasil)",
       "setor": "Telecomunicações",
       "classe": "ON",
-      "cotacao": 34.84,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.03476,
+      "cotacao": 34.57,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.035031,
       "proventosPorAcao": 1.211038,
       "dividendos": 0,
       "jcp": 1.211038,
@@ -4205,14 +4108,56 @@
       ]
     },
     {
+      "posicao": 84,
+      "ticker": "GOAU4",
+      "nome": "Metalúrgica Gerdau",
+      "setor": "Siderurgia e metalurgia",
+      "classe": "PN",
+      "cotacao": 11.46,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.034904,
+      "proventosPorAcao": 0.4,
+      "dividendos": 0.4,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 4,
+      "ultimaDataCom": "2026-11-10",
+      "primeiraDataCom": "2026-03-10",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-11-10",
+          "tipo": "DIVIDENDO",
+          "valor": 0.16
+        },
+        {
+          "dataCom": "2026-08-19",
+          "tipo": "DIVIDENDO",
+          "valor": 0.11
+        },
+        {
+          "dataCom": "2026-05-13",
+          "tipo": "DIVIDENDO",
+          "valor": 0.08
+        },
+        {
+          "dataCom": "2026-03-10",
+          "tipo": "DIVIDENDO",
+          "valor": 0.05
+        }
+      ]
+    },
+    {
       "posicao": 85,
       "ticker": "GGBR4",
       "nome": "Gerdau",
       "setor": "Siderurgia e metalurgia",
       "classe": "PN",
-      "cotacao": 25.36,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.033517,
+      "cotacao": 25.5,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.033333,
       "proventosPorAcao": 0.85,
       "dividendos": 0.85,
       "jcp": 0,
@@ -4252,9 +4197,9 @@
       "nome": "Copasa",
       "setor": "Saneamento e resíduos",
       "classe": "ON",
-      "cotacao": 61.85,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.032227,
+      "cotacao": 60.35,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.033028,
       "proventosPorAcao": 1.99323,
       "dividendos": 0.371792,
       "jcp": 1.621438,
@@ -4309,9 +4254,9 @@
       "nome": "Fleury",
       "setor": "Hospitais, planos e diagnósticos",
       "classe": "ON",
-      "cotacao": 22.65,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.031843,
+      "cotacao": 22.25,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.032415,
       "proventosPorAcao": 0.72124,
       "dividendos": 0,
       "jcp": 0.72124,
@@ -4337,13 +4282,45 @@
     },
     {
       "posicao": 88,
+      "ticker": "FRAS3",
+      "nome": "Fras-le",
+      "setor": "Autopeças e veículos",
+      "classe": "ON",
+      "cotacao": 19.53,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.031789,
+      "proventosPorAcao": 0.620836,
+      "dividendos": 0,
+      "jcp": 0.620836,
+      "rendimentos": 0,
+      "pagamentos": 2,
+      "ultimaDataCom": "2026-07-16",
+      "primeiraDataCom": "2025-12-16",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-07-16",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.251577
+        },
+        {
+          "dataCom": "2025-12-16",
+          "tipo": "JRS CAP PROPRIO",
+          "valor": 0.369259
+        }
+      ]
+    },
+    {
+      "posicao": 89,
       "ticker": "WEGE3",
       "nome": "WEG",
       "setor": "Máquinas, equipamentos e aeroespacial",
       "classe": "ON",
-      "cotacao": 49.1,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.031573,
+      "cotacao": 49.23,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.03149,
       "proventosPorAcao": 1.550253,
       "dividendos": 1.238495,
       "jcp": 0.311758,
@@ -4388,46 +4365,14 @@
       ]
     },
     {
-      "posicao": 89,
-      "ticker": "FRAS3",
-      "nome": "Fras-le",
-      "setor": "Autopeças e veículos",
-      "classe": "ON",
-      "cotacao": 19.69,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.031531,
-      "proventosPorAcao": 0.620836,
-      "dividendos": 0,
-      "jcp": 0.620836,
-      "rendimentos": 0,
-      "pagamentos": 2,
-      "ultimaDataCom": "2026-07-16",
-      "primeiraDataCom": "2025-12-16",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-07-16",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.251577
-        },
-        {
-          "dataCom": "2025-12-16",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.369259
-        }
-      ]
-    },
-    {
       "posicao": 90,
       "ticker": "ALUP11",
       "nome": "Alupar",
       "setor": "Energia elétrica: transmissão",
       "classe": "UNT",
-      "cotacao": 33.9,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.029204,
+      "cotacao": 33.39,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.02965,
       "proventosPorAcao": 0.99,
       "dividendos": 0.99,
       "jcp": 0,
@@ -4472,9 +4417,9 @@
       "nome": "Iguatemi",
       "setor": "Shoppings e imóveis comerciais",
       "classe": "UNT",
-      "cotacao": 23.46,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.028777,
+      "cotacao": 23.22,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.029074,
       "proventosPorAcao": 0.675109,
       "dividendos": 0.675109,
       "jcp": 0,
@@ -4510,13 +4455,67 @@
     },
     {
       "posicao": 92,
+      "ticker": "SIMH3",
+      "nome": "Simpar",
+      "setor": "Locação de veículos e frotas",
+      "classe": "ON",
+      "cotacao": 6.06,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.028268,
+      "proventosPorAcao": 0.171303,
+      "dividendos": 0.171303,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2026-06-03",
+      "primeiraDataCom": "2026-06-03",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-06-03",
+          "tipo": "DIVIDENDO",
+          "valor": 0.17130348
+        }
+      ]
+    },
+    {
+      "posicao": 93,
+      "ticker": "ANIM3",
+      "nome": "Ânima",
+      "setor": "Educação",
+      "classe": "ON",
+      "cotacao": 2.79,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.02788,
+      "proventosPorAcao": 0.077785,
+      "dividendos": 0.077785,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2026-04-24",
+      "primeiraDataCom": "2026-04-24",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-04-24",
+          "tipo": "DIVIDENDO",
+          "valor": 0.07778473
+        }
+      ]
+    },
+    {
+      "posicao": 94,
       "ticker": "EZTC3",
       "nome": "EZTEC",
       "setor": "Construção civil e incorporação",
       "classe": "ON",
-      "cotacao": 9.86,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.027405,
+      "cotacao": 9.75,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.027714,
       "proventosPorAcao": 0.270209,
       "dividendos": 0.270209,
       "jcp": 0,
@@ -4546,68 +4545,14 @@
       ]
     },
     {
-      "posicao": 93,
-      "ticker": "ANIM3",
-      "nome": "Ânima",
-      "setor": "Educação",
-      "classe": "ON",
-      "cotacao": 2.95,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.026368,
-      "proventosPorAcao": 0.077785,
-      "dividendos": 0.077785,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2026-04-24",
-      "primeiraDataCom": "2026-04-24",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-04-24",
-          "tipo": "DIVIDENDO",
-          "valor": 0.07778473
-        }
-      ]
-    },
-    {
-      "posicao": 94,
-      "ticker": "SIMH3",
-      "nome": "Simpar",
-      "setor": "Locação de veículos e frotas",
-      "classe": "ON",
-      "cotacao": 6.64,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.025799,
-      "proventosPorAcao": 0.171303,
-      "dividendos": 0.171303,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2026-06-03",
-      "primeiraDataCom": "2026-06-03",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-06-03",
-          "tipo": "DIVIDENDO",
-          "valor": 0.17130348
-        }
-      ]
-    },
-    {
       "posicao": 95,
       "ticker": "BPAC11",
       "nome": "BTG Pactual",
       "setor": "Bancos",
       "classe": "UNT",
-      "cotacao": 55.21,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.025722,
+      "cotacao": 54.35,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.026129,
       "proventosPorAcao": 1.420087,
       "dividendos": 0,
       "jcp": 1.420087,
@@ -4642,9 +4587,9 @@
       "nome": "IRB Brasil RE",
       "setor": "Seguros e previdência",
       "classe": "ON",
-      "cotacao": 62.52,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.025264,
+      "cotacao": 63.08,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.02504,
       "proventosPorAcao": 1.579535,
       "dividendos": 0.594904,
       "jcp": 0.96032,
@@ -4685,13 +4630,40 @@
     },
     {
       "posicao": 97,
+      "ticker": "MLAS3",
+      "nome": "Multilaser",
+      "setor": "Hardware e eletrônicos",
+      "classe": "ON",
+      "cotacao": 2.23,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.022632,
+      "proventosPorAcao": 0.05047,
+      "dividendos": 0.05047,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2026-01-05",
+      "primeiraDataCom": "2026-01-05",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-01-05",
+          "tipo": "DIVIDENDO",
+          "valor": 0.05046966
+        }
+      ]
+    },
+    {
+      "posicao": 98,
       "ticker": "SUZB3",
       "nome": "Suzano",
       "setor": "Papel, celulose e madeira",
       "classe": "ON",
-      "cotacao": 52.34,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.02142,
+      "cotacao": 51.95,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.021581,
       "proventosPorAcao": 1.12114,
       "dividendos": 1.12114,
       "jcp": 0,
@@ -4716,41 +4688,14 @@
       ]
     },
     {
-      "posicao": 98,
-      "ticker": "MLAS3",
-      "nome": "Multilaser",
-      "setor": "Hardware e eletrônicos",
-      "classe": "ON",
-      "cotacao": 2.43,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.020769,
-      "proventosPorAcao": 0.05047,
-      "dividendos": 0.05047,
-      "jcp": 0,
-      "rendimentos": 0,
-      "pagamentos": 1,
-      "ultimaDataCom": "2026-01-05",
-      "primeiraDataCom": "2026-01-05",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-01-05",
-          "tipo": "DIVIDENDO",
-          "valor": 0.05046966
-        }
-      ]
-    },
-    {
       "posicao": 99,
       "ticker": "TOTS3",
       "nome": "Totvs",
       "setor": "Software e serviços de TI",
       "classe": "ON",
-      "cotacao": 33,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.020606,
+      "cotacao": 32.28,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.021066,
       "proventosPorAcao": 0.68,
       "dividendos": 0,
       "jcp": 0.68,
@@ -4790,9 +4735,9 @@
       "nome": "BrasilAgro",
       "setor": "Agronegócio, açúcar e etanol",
       "classe": "ON",
-      "cotacao": 15.81,
-      "dataCotacao": "2026-12-07",
-      "dy": 0.019049,
+      "cotacao": 15.64,
+      "dataCotacao": "2026-12-08",
+      "dy": 0.019256,
       "proventosPorAcao": 0.301158,
       "dividendos": 0.301158,
       "jcp": 0,
@@ -5067,7 +5012,7 @@
       "setor": "Distribuição de combustíveis e etanol",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 62.888 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 63.904 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "EUCA4",
@@ -5075,7 +5020,7 @@
       "setor": "Papel, celulose e madeira",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 1.019.118 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 1.007.185 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "CRPG6",
@@ -5091,7 +5036,7 @@
       "setor": "Química e petroquímica",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 1.508.528 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 1.453.836 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "FHER3",
@@ -5099,7 +5044,7 @@
       "setor": "Química e petroquímica",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 12.917 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 13.457 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "ROMI3",
@@ -5107,7 +5052,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 1.079.436 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 1.067.040 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "SHUL4",
@@ -5115,7 +5060,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 2.346.920 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 2.371.856 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "EALT4",
@@ -5123,7 +5068,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 138.916 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 134.673 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "AERI3",
@@ -5131,7 +5076,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 278.447 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 230.962 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "MTSA4",
@@ -5139,7 +5084,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 23.753 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 21.797 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "LUPA3",
@@ -5147,7 +5092,7 @@
       "setor": "Máquinas, equipamentos e aeroespacial",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 35.872 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 35.430 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "MWET4",
@@ -5163,7 +5108,7 @@
       "setor": "Autopeças e veículos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 131.581 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 123.644 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "LOGN3",
@@ -5171,7 +5116,7 @@
       "setor": "Transporte e infraestrutura",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 723.218 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 663.709 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "GEPA4",
@@ -5179,7 +5124,15 @@
       "setor": "Energia elétrica: geração",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 8.298 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 7.692 por dia, abaixo do mínimo de R$ 3.000.000."
+    },
+    {
+      "ticker": "CLSC4",
+      "nome": "Celesc",
+      "setor": "Energia elétrica: distribuição",
+      "etapa": "liquidez",
+      "codigo": "liquidez_baixa",
+      "motivo": "Negocia em média R$ 2.993.549 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "CEEB3",
@@ -5187,7 +5140,7 @@
       "setor": "Energia elétrica: distribuição",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 20.741 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 24.837 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "ENMT3",
@@ -5195,7 +5148,7 @@
       "setor": "Energia elétrica: distribuição",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 26.760 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 27.769 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "EKTR4",
@@ -5203,7 +5156,7 @@
       "setor": "Energia elétrica: distribuição",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 14.543 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 14.367 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "BNBR3",
@@ -5211,7 +5164,7 @@
       "setor": "Bancos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 22.626 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 21.631 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "BEES3",
@@ -5219,7 +5172,7 @@
       "setor": "Bancos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 105.395 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 105.878 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "BAZA3",
@@ -5227,7 +5180,7 @@
       "setor": "Bancos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 357.868 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 356.804 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "MTRE3",
@@ -5235,7 +5188,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 2.463.045 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 2.455.367 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "MELK3",
@@ -5243,7 +5196,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 2.119.577 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 2.094.870 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "TRIS3",
@@ -5251,7 +5204,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 1.514.210 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 1.525.523 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "HBOR3",
@@ -5259,7 +5212,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 1.342.773 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 1.284.179 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "TCSA3",
@@ -5267,7 +5220,7 @@
       "setor": "Construção civil e incorporação",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 253.103 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 253.972 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "PTBL3",
@@ -5275,7 +5228,7 @@
       "setor": "Materiais de construção e acabamento",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 550.100 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 541.964 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "ETER3",
@@ -5283,7 +5236,7 @@
       "setor": "Materiais de construção e acabamento",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 358.384 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 370.245 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "AMAR3",
@@ -5291,7 +5244,7 @@
       "setor": "Moda e vestuário",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 102.133 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 100.561 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "CGRA4",
@@ -5299,7 +5252,7 @@
       "setor": "Moda e vestuário",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 134.034 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 130.283 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "CAMB3",
@@ -5307,7 +5260,7 @@
       "setor": "Calçados e artigos esportivos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 258.215 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 239.036 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "ESPA3",
@@ -5315,7 +5268,7 @@
       "setor": "Varejo de eletro, móveis e e-commerce",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 380.201 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 368.562 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "ENJU3",
@@ -5323,7 +5276,7 @@
       "setor": "Varejo de eletro, móveis e e-commerce",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 757.625 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 757.877 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "WHRL4",
@@ -5331,7 +5284,7 @@
       "setor": "Têxtil e eletrodomésticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 38.862 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 37.288 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "TXRX4",
@@ -5339,7 +5292,7 @@
       "setor": "Têxtil e eletrodomésticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 113 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 130 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "MEAL3",
@@ -5347,7 +5300,7 @@
       "setor": "Turismo, lazer e restaurantes",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 456.291 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 457.572 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "MNPR3",
@@ -5355,7 +5308,7 @@
       "setor": "Alimentos e bebidas",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 67.284 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 68.643 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "JALL3",
@@ -5363,7 +5316,7 @@
       "setor": "Agronegócio, açúcar e etanol",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 1.622.592 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 1.543.180 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "AGXY3",
@@ -5371,7 +5324,7 @@
       "setor": "Agronegócio, açúcar e etanol",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 6.456 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 6.879 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "MATD3",
@@ -5379,7 +5332,7 @@
       "setor": "Hospitais, planos e diagnósticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 1.339.049 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 1.338.033 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "AALR3",
@@ -5387,7 +5340,7 @@
       "setor": "Hospitais, planos e diagnósticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 196.442 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 195.416 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "VVEO3",
@@ -5395,7 +5348,7 @@
       "setor": "Hospitais, planos e diagnósticos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 871.006 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 801.834 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "BLAU3",
@@ -5403,7 +5356,7 @@
       "setor": "Medicamentos e saúde animal",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 2.671.879 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 2.662.045 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "PFRM3",
@@ -5411,7 +5364,7 @@
       "setor": "Medicamentos e saúde animal",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 1.740.803 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 1.797.684 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "OFSA3",
@@ -5419,7 +5372,7 @@
       "setor": "Medicamentos e saúde animal",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 131.833 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 108.544 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "BIOM3",
@@ -5427,7 +5380,7 @@
       "setor": "Medicamentos e saúde animal",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 876.411 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 872.957 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "DOTZ3",
@@ -5435,7 +5388,7 @@
       "setor": "Software e serviços de TI",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 155.041 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 154.016 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "PDTC3",
@@ -5443,7 +5396,7 @@
       "setor": "Hardware e eletrônicos",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 112.501 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 109.934 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "TELB4",
@@ -5451,7 +5404,7 @@
       "setor": "Telecomunicações",
       "etapa": "liquidez",
       "codigo": "liquidez_baixa",
-      "motivo": "Negocia em média R$ 19.252 por dia, abaixo do mínimo de R$ 3.000.000."
+      "motivo": "Negocia em média R$ 17.835 por dia, abaixo do mínimo de R$ 3.000.000."
     },
     {
       "ticker": "PRIO3",
@@ -5596,14 +5549,6 @@
       "etapa": "dados_b3",
       "codigo": "sem_dados_b3",
       "motivo": "A B3 não tem proventos publicados para a empresa."
-    },
-    {
-      "ticker": "AZZA3",
-      "nome": "Azzas 2154",
-      "setor": "Moda e vestuário",
-      "etapa": "dados_b3",
-      "codigo": "sem_dados_b3",
-      "motivo": "A B3 não tem cadastro para este código."
     },
     {
       "ticker": "BHIA3",
