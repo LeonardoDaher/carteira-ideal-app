@@ -3,12 +3,12 @@
   "acessoRestrito": false,
   "instagram": null,
   "versaoMetodologia": "1.1.1",
-  "geradoEm": "2026-12-10T21:27:27.968Z",
-  "dataExecucao": "2026-12-10",
-  "ultimoPregao": "2026-12-10",
+  "geradoEm": "2026-12-11T03:59:39.267Z",
+  "dataExecucao": "2026-12-11",
+  "ultimoPregao": "2026-12-11",
   "pastaAuditoria": "auditoria/top15-ibov/2026-12-01",
-  "hashResultado": "12f2230bb28fded6df800d8ac58dd84263722a9521fb5abdb6fc325dd333f700",
-  "hashInsumos": "2c28a83944d1dc4712441c2a6d606626cab1557c41b589772fd9ca98ba07de74",
+  "hashResultado": "98cdfd8f0b1364937bc64f0ae2222a6f068b61fc38bb7905c74fe42dc6f9ad9b",
+  "hashInsumos": "e813ffb997f4a902039cfbf5f9f91c926f5c905fb1719e0c73e45a53e482599d",
   "hashConfig": "513fd602125efb5dcedb18e980d459f7c9ad71bb098ca01921925afa953246c1",
   "tamanhoDaLista": 15,
   "universo": 76,
@@ -20,9 +20,9 @@
     "idadeMaximaDias": 10
   },
   "indice": "IBOV",
-  "dataComposicao": "2026-12-10",
+  "dataComposicao": "2026-12-11",
   "somaPesos": 100,
-  "somaPesosDaLista": 65.469,
+  "somaPesosDaLista": 65.643,
   "ranking": [
     {
       "posicao": 1,
@@ -30,25 +30,25 @@
       "nome": "Vale",
       "tipo": "ON NM",
       "setor": "Mineração",
-      "peso": 9.181,
-      "pesoAcumulado": 9.181,
+      "peso": 9.178,
+      "pesoAcumulado": 9.178,
       "quantidadeTeorica": 3687404862,
-      "cotacao": 58.23,
-      "dataCotacao": "2026-12-09",
-      "volumeMediano": 1117204510
+      "cotacao": 57.33,
+      "dataCotacao": "2026-12-10",
+      "volumeMediano": 1092685345
     },
     {
       "posicao": 2,
       "ticker": "ITUB4",
       "nome": "Itaú Unibanco",
-      "tipo": "PN EJ N1",
+      "tipo": "PN N1",
       "setor": "Bancos",
-      "peso": 8.872,
-      "pesoAcumulado": 18.053,
+      "peso": 8.941,
+      "pesoAcumulado": 18.119,
       "quantidadeTeorica": 5337898685,
-      "cotacao": 38.87,
-      "dataCotacao": "2026-12-09",
-      "volumeMediano": 1063391380
+      "cotacao": 38.58,
+      "dataCotacao": "2026-12-10",
+      "volumeMediano": 1147225163
     },
     {
       "posicao": 3,
@@ -56,12 +56,12 @@
       "nome": "Petrobras",
       "tipo": "PN ED N2",
       "setor": "Petróleo e gás",
-      "peso": 7.767,
-      "pesoAcumulado": 25.82,
+      "peso": 7.932,
+      "pesoAcumulado": 26.051,
       "quantidadeTeorica": 4410957710,
-      "cotacao": 41.18,
-      "dataCotacao": "2026-12-09",
-      "volumeMediano": 1864188652
+      "cotacao": 41.42,
+      "dataCotacao": "2026-12-10",
+      "volumeMediano": 1798947459
     },
     {
       "posicao": 4,
@@ -69,12 +69,12 @@
       "nome": "Petrobras ON",
       "tipo": "ON ED N2",
       "setor": "Petróleo e gás",
-      "peso": 4.861,
-      "pesoAcumulado": 30.681,
+      "peso": 4.975,
+      "pesoAcumulado": 31.026,
       "quantidadeTeorica": 2441951100,
-      "cotacao": 46.56,
-      "dataCotacao": "2026-12-09",
-      "volumeMediano": 467073183
+      "cotacao": 46.92,
+      "dataCotacao": "2026-12-10",
+      "volumeMediano": 426678422
     },
     {
       "posicao": 5,
@@ -82,11 +82,11 @@
       "nome": "Axia Energia (ex-Eletrobras)",
       "tipo": "ON NM",
       "setor": "Energia elétrica: geração",
-      "peso": 4.565,
-      "pesoAcumulado": 35.246,
+      "peso": 4.598,
+      "pesoAcumulado": 35.624,
       "quantidadeTeorica": 2278697967,
-      "cotacao": 46.85,
-      "dataCotacao": "2026-12-09",
+      "cotacao": 46.47,
+      "dataCotacao": "2026-12-10",
       "volumeMediano": 577487264
     },
     {
@@ -95,12 +95,12 @@
       "nome": "Sabesp",
       "tipo": "ON NM",
       "setor": "Saneamento e resíduos",
-      "peso": 4.244,
-      "pesoAcumulado": 39.49,
+      "peso": 4.217,
+      "pesoAcumulado": 39.841,
       "quantidadeTeorica": 3524534025,
-      "cotacao": 28.16,
-      "dataCotacao": "2026-12-09",
-      "volumeMediano": 556606423
+      "cotacao": 27.56,
+      "dataCotacao": "2026-12-10",
+      "volumeMediano": 534187200
     },
     {
       "posicao": 7,
@@ -108,25 +108,25 @@
       "nome": "Embraer",
       "tipo": "ON NM",
       "setor": "Máquinas, equipamentos e aeroespacial",
-      "peso": 3.482,
-      "pesoAcumulado": 42.972,
+      "peso": 3.437,
+      "pesoAcumulado": 43.278,
       "quantidadeTeorica": 711833141,
-      "cotacao": 114.4,
-      "dataCotacao": "2026-12-09",
-      "volumeMediano": 716752406
+      "cotacao": 111.2,
+      "dataCotacao": "2026-12-10",
+      "volumeMediano": 684877980
     },
     {
       "posicao": 8,
       "ticker": "ITSA4",
       "nome": "Itaúsa",
-      "tipo": "PN EJ N1",
+      "tipo": "PN N1",
       "setor": "Bolsa, holdings e serviços financeiros",
-      "peso": 3.299,
-      "pesoAcumulado": 46.271,
+      "peso": 3.305,
+      "pesoAcumulado": 46.583,
       "quantidadeTeorica": 5980171123,
-      "cotacao": 12.9,
-      "dataCotacao": "2026-12-09",
-      "volumeMediano": 293707679
+      "cotacao": 12.73,
+      "dataCotacao": "2026-12-10",
+      "volumeMediano": 290546181
     },
     {
       "posicao": 9,
@@ -134,11 +134,11 @@
       "nome": "B3",
       "tipo": "ON NM",
       "setor": "Bolsa, holdings e serviços financeiros",
-      "peso": 3.292,
-      "pesoAcumulado": 49.563,
+      "peso": 3.236,
+      "pesoAcumulado": 49.819,
       "quantidadeTeorica": 4985893391,
-      "cotacao": 15.44,
-      "dataCotacao": "2026-12-09",
+      "cotacao": 14.95,
+      "dataCotacao": "2026-12-10",
       "volumeMediano": 595468488
     },
     {
@@ -147,12 +147,12 @@
       "nome": "Bradesco",
       "tipo": "PN EJ N1",
       "setor": "Bancos",
-      "peso": 3.082,
-      "pesoAcumulado": 52.645,
+      "peso": 3.056,
+      "pesoAcumulado": 52.875,
       "quantidadeTeorica": 5100907585,
-      "cotacao": 14.13,
-      "dataCotacao": "2026-12-09",
-      "volumeMediano": 759582713
+      "cotacao": 13.8,
+      "dataCotacao": "2026-12-10",
+      "volumeMediano": 781988157
     },
     {
       "posicao": 11,
@@ -160,12 +160,12 @@
       "nome": "WEG",
       "tipo": "ON NM",
       "setor": "Máquinas, equipamentos e aeroespacial",
-      "peso": 3.036,
-      "pesoAcumulado": 55.681,
+      "peso": 3.014,
+      "pesoAcumulado": 55.889,
       "quantidadeTeorica": 1460506056,
-      "cotacao": 48.62,
-      "dataCotacao": "2026-12-09",
-      "volumeMediano": 469267839
+      "cotacao": 47.53,
+      "dataCotacao": "2026-12-10",
+      "volumeMediano": 457375950
     },
     {
       "posicao": 12,
@@ -173,12 +173,12 @@
       "nome": "BTG Pactual",
       "tipo": "UNT N2",
       "setor": "Bancos",
-      "peso": 2.85,
-      "pesoAcumulado": 58.531,
+      "peso": 2.809,
+      "pesoAcumulado": 58.698,
       "quantidadeTeorica": 1194770950,
-      "cotacao": 55.78,
-      "dataCotacao": "2026-12-09",
-      "volumeMediano": 814299025
+      "cotacao": 54.16,
+      "dataCotacao": "2026-12-10",
+      "volumeMediano": 825810493
     },
     {
       "posicao": 13,
@@ -186,12 +186,12 @@
       "nome": "Ambev",
       "tipo": "ON",
       "setor": "Alimentos e bebidas",
-      "peso": 2.751,
-      "pesoAcumulado": 61.282,
+      "peso": 2.737,
+      "pesoAcumulado": 61.435,
       "quantidadeTeorica": 4043349180,
-      "cotacao": 15.91,
-      "dataCotacao": "2026-12-09",
-      "volumeMediano": 484566336
+      "cotacao": 15.59,
+      "dataCotacao": "2026-12-10",
+      "volumeMediano": 502117453
     },
     {
       "posicao": 14,
@@ -199,11 +199,11 @@
       "nome": "Eneva",
       "tipo": "ON NM",
       "setor": "Energia elétrica: geração",
-      "peso": 2.262,
-      "pesoAcumulado": 63.544,
+      "peso": 2.28,
+      "pesoAcumulado": 63.715,
       "quantidadeTeorica": 1916508073,
-      "cotacao": 27.6,
-      "dataCotacao": "2026-12-09",
+      "cotacao": 27.4,
+      "dataCotacao": "2026-12-10",
       "volumeMediano": 257935456
     },
     {
@@ -212,12 +212,12 @@
       "nome": "Banco do Brasil",
       "tipo": "ON NM",
       "setor": "Bancos",
-      "peso": 1.925,
-      "pesoAcumulado": 65.469,
+      "peso": 1.928,
+      "pesoAcumulado": 65.643,
       "quantidadeTeorica": 2842760965,
-      "cotacao": 15.84,
-      "dataCotacao": "2026-12-09",
-      "volumeMediano": 860123130
+      "cotacao": 15.62,
+      "dataCotacao": "2026-12-10",
+      "volumeMediano": 907690965
     }
   ],
   "modoAuditoria": "diaria",
