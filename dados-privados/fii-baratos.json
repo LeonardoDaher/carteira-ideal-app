@@ -3,14 +3,14 @@
   "acessoRestrito": true,
   "instagram": "acarteiraideal",
   "versaoMetodologia": "1.5.0",
-  "geradoEm": "2026-12-10T20:46:44.570Z",
-  "dataExecucao": "2026-12-10",
+  "geradoEm": "2026-12-11T03:20:44.198Z",
+  "dataExecucao": "2026-12-11",
   "dataCotacoes": "2026-11-23",
   "ultimoPregaoDiario": "2026-12-09",
   "competenciaReferencia": "2026-10",
   "pastaAuditoria": "auditoria/fii-baratos/2026-12-01",
-  "hashResultado": "9190675dd08b239f6b7f5c9bdb3bc0e8ef68f6983dcf49b0c3300805a80f932d",
-  "hashInsumos": "f793df7ee648212c1454b9a02a32dca57992ffa88c1df55343607ee43609bc5e",
+  "hashResultado": "c8c9514e5b3cc846aaecbc530468f82d3d3b406cf415b1afdd9fe68cd5c4196b",
+  "hashInsumos": "dbb74051c0aad1cf21c7a00aaf3b1638d543ad244820eccdb7a5d8bde7bd4a52",
   "hashConfig": "52e4151b4f1891858892ad3aecd873f6f47676f67503d261015a6cec375abec7",
   "tamanhoDaLista": 15,
   "universo": 216,
@@ -1925,7 +1925,7 @@
       "setor": "Escritórios",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-16 (B3 (boletim diário)), 24 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-16 (B3 (boletim diário)), 25 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "BVAR11",
@@ -1941,7 +1941,7 @@
       "setor": "Residencial",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-26 (B3 (boletim diário)), 14 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-26 (B3 (boletim diário)), 15 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "HBRH11",
@@ -1965,7 +1965,7 @@
       "setor": "Escritórios",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 13 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 14 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "JPPA11",
@@ -1984,12 +1984,20 @@
       "motivo": "Sem preço diário da B3 (histórico com 21 pregões, mínimo 21; fundo fora do histórico)."
     },
     {
+      "ticker": "PDBM11",
+      "nome": "CLASSE A DE COTAS DO SINAL RJDI BRASIL MALLS FII RESP",
+      "setor": "Outros",
+      "etapa": "precos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Cotação de 2026-12-03 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+    },
+    {
       "ticker": "PMFO11",
       "nome": "SPECIALE REAL ESTATE FOF FII",
       "setor": "Fundo de fundos",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 13 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 14 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "PNRC11",
@@ -2045,7 +2053,7 @@
       "setor": "Híbrido",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-18 (B3 (boletim diário)), 22 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-18 (B3 (boletim diário)), 23 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "STRX11",
@@ -2093,7 +2101,7 @@
       "setor": "Papel (CRI)",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-01 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-01 (B3 (boletim diário)), 10 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "XPIN11",
@@ -2822,14 +2830,6 @@
       "etapa": "tijolo",
       "codigo": "liquidez_baixa",
       "motivo": "volume mediano de R$ 9.917 por dia (mínimo 300.000)"
-    },
-    {
-      "ticker": "PDBM11",
-      "nome": "CLASSE A DE COTAS DO SINAL RJDI BRASIL MALLS FII RESP",
-      "setor": "Outros",
-      "etapa": "tijolo",
-      "codigo": "liquidez_baixa",
-      "motivo": "volume mediano de R$ 0 por dia (mínimo 300.000)"
     },
     {
       "ticker": "PEMA11",
