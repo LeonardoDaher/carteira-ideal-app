@@ -3,14 +3,14 @@
   "acessoRestrito": true,
   "instagram": "acarteiraideal",
   "versaoMetodologia": "1.5.0",
-  "geradoEm": "2026-12-11T21:52:54.211Z",
-  "dataExecucao": "2026-12-11",
+  "geradoEm": "2026-12-12T03:16:17.014Z",
+  "dataExecucao": "2026-12-12",
   "dataCotacoes": "2026-11-23",
   "ultimoPregaoDiario": "2026-12-10",
   "competenciaReferencia": "2026-10",
   "pastaAuditoria": "auditoria/fii-baratos/2026-12-01",
-  "hashResultado": "7e1e3cd1edb3ec4cf7b63c2d025812e170e7b3e23bdf489983ed1d84a63a7575",
-  "hashInsumos": "1fc2ca11b995e26af8c0f45570d58de2997b7aa022182b57a4c8a4797f11da8c",
+  "hashResultado": "8d13608e8d916c5a0a1f6fc6ba9f81c3960cb81beccefda9cc67f5cf98d254f4",
+  "hashInsumos": "92e057fc980984acdac7eb9625aad20d751829b627c6ccbd46709c2b52795f38",
   "hashConfig": "52e4151b4f1891858892ad3aecd873f6f47676f67503d261015a6cec375abec7",
   "tamanhoDaLista": 15,
   "universo": 216,
@@ -1926,7 +1926,7 @@
       "setor": "Escritórios",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-16 (B3 (boletim diário)), 25 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-16 (B3 (boletim diário)), 26 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "BVAR11",
@@ -1935,6 +1935,14 @@
       "etapa": "precos",
       "codigo": "sem_preco_diario",
       "motivo": "Sem preço diário da B3 (histórico com 21 pregões, mínimo 21; fundo fora do histórico)."
+    },
+    {
+      "ticker": "FISC11",
+      "nome": "FII SC 401 - RESPONSABILIDADE LIMITADA",
+      "setor": "Escritórios",
+      "etapa": "precos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Cotação de 2026-12-04 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "HBRH11",
@@ -1958,7 +1966,7 @@
       "setor": "Escritórios",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 14 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 15 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "JPPA11",
@@ -1977,12 +1985,20 @@
       "motivo": "Sem preço diário da B3 (histórico com 21 pregões, mínimo 21; fundo fora do histórico)."
     },
     {
+      "ticker": "KFEN11",
+      "nome": "KINEA FÊNIX FII RESPONSABILIDADE LIMITADA",
+      "setor": "Híbrido",
+      "etapa": "precos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Cotação de 2026-12-04 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+    },
+    {
       "ticker": "PDBM11",
       "nome": "CLASSE A DE COTAS DO SINAL RJDI BRASIL MALLS FII RESP",
       "setor": "Outros",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-03 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-03 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "PMFO11",
@@ -1990,7 +2006,7 @@
       "setor": "Fundo de fundos",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 14 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 15 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "PNRC11",
@@ -2046,7 +2062,7 @@
       "setor": "Híbrido",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-18 (B3 (boletim diário)), 23 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-18 (B3 (boletim diário)), 24 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "STRX11",
@@ -2457,14 +2473,6 @@
       "motivo": "volume mediano de R$ 133.256 por dia (mínimo 300.000)"
     },
     {
-      "ticker": "FISC11",
-      "nome": "FII SC 401 - RESPONSABILIDADE LIMITADA",
-      "setor": "Escritórios",
-      "etapa": "tijolo",
-      "codigo": "liquidez_baixa",
-      "motivo": "volume mediano de R$ 0 por dia (mínimo 300.000)"
-    },
-    {
       "ticker": "FLCR11",
       "nome": "FARIA LIMA CAPITAL RECEBÍVEIS IMOBILIÁRIOS I - FII",
       "setor": "Papel (CRI)",
@@ -2703,14 +2711,6 @@
       "etapa": "classificacao",
       "codigo": "fundo_de_fundos",
       "motivo": "imóveis 0%, recebíveis 0%, cotas 98%"
-    },
-    {
-      "ticker": "KFEN11",
-      "nome": "KINEA FÊNIX FII RESPONSABILIDADE LIMITADA",
-      "setor": "Híbrido",
-      "etapa": "papel",
-      "codigo": "liquidez_baixa",
-      "motivo": "volume mediano de R$ 0 por dia (mínimo 300.000)"
     },
     {
       "ticker": "KFOF11",
