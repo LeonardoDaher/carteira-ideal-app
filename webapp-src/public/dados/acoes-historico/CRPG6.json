@@ -1,17 +1,13 @@
 {
   "ticker": "CRPG6",
-  "geradoEm": "2026-12-05T15:47:25.261Z",
+  "geradoEm": "2026-12-12T22:28:55.065Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
-  "de": "2021-12-06",
-  "ate": "2026-12-03",
+  "de": "2021-12-13",
+  "ate": "2026-12-10",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
   "barras": [
-    ["2021-12-06",65,65.8,65,65.8,26],
-    ["2021-12-07",67.07,68.5,67,68.5,61],
-    ["2021-12-08",69.99,70,69.99,70,21],
-    ["2021-12-10",69.49,69.49,68.5,69.49,35],
     ["2021-12-13",69.5,69.5,69.5,69.5,7],
     ["2021-12-17",69.99,69.99,69.99,69.99,7],
     ["2021-12-20",69.99,69.99,65.61,68.9,20],
@@ -742,6 +738,7 @@
     ["2026-11-12",8.02,8.4,8,8,8],
     ["2026-11-13",8.49,8.7,8,8.45,13],
     ["2026-11-27",8,8,8,8,9],
-    ["2026-12-03",8,8,8,8,5]
+    ["2026-12-03",8,8,8,8,5],
+    ["2026-12-10",7.94,7.94,7.94,7.94,1]
   ]
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "AMOB3",
-  "geradoEm": "2026-12-05T15:47:25.261Z",
+  "geradoEm": "2026-12-12T22:28:55.065Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2024-12-16",
-  "ate": "2026-12-04",
+  "ate": "2026-12-11",
   "ajustes": [{"data":"2025-05-29","fator":0.02,"origem":"b3"}],
   "saltosRestantes": [{"data":"2026-10-26","de":17.51,"para":10.49}],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -497,6 +497,11 @@
     ["2026-12-01",11,11.06,10.54,10.54,557],
     ["2026-12-02",10.54,10.59,10.29,10.4,218],
     ["2026-12-03",10.39,10.6,10.27,10.29,312],
-    ["2026-12-04",10.4,10.4,10.13,10.19,381]
+    ["2026-12-04",10.4,10.4,10.13,10.19,381],
+    ["2026-12-07",10.23,10.53,10.01,10.01,516],
+    ["2026-12-08",10.01,10.09,9.53,9.96,320],
+    ["2026-12-09",10.1,10.13,9.71,9.83,335],
+    ["2026-12-10",9.84,10.15,9.72,9.85,404],
+    ["2026-12-11",9.91,10.18,9.9,9.91,201]
   ]
 }

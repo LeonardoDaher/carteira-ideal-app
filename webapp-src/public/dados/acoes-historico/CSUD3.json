@@ -1,9 +1,9 @@
 {
   "ticker": "CSUD3",
-  "geradoEm": "2026-12-05T15:47:25.261Z",
+  "geradoEm": "2026-12-12T22:28:55.065Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2022-09-15",
-  "ate": "2026-12-04",
+  "ate": "2026-12-11",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1060,6 +1060,11 @@
     ["2026-12-01",15.06,15.06,14.53,14.53,664],
     ["2026-12-02",14.67,14.67,14.22,14.22,384],
     ["2026-12-03",14.26,14.45,14.03,14.16,478],
-    ["2026-12-04",14.17,14.44,13.85,14.19,861]
+    ["2026-12-04",14.17,14.44,13.85,14.19,861],
+    ["2026-12-07",14.43,14.69,14.18,14.28,604],
+    ["2026-12-08",14.29,14.29,13.84,13.91,367],
+    ["2026-12-09",13.91,14.03,13.71,13.82,299],
+    ["2026-12-10",13.83,13.86,13.51,13.67,327],
+    ["2026-12-11",13.67,13.79,13.6,13.77,274]
   ]
 }

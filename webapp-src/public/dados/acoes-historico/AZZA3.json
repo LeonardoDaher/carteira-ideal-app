@@ -1,9 +1,9 @@
 {
   "ticker": "AZZA3",
-  "geradoEm": "2026-12-05T15:47:25.261Z",
+  "geradoEm": "2026-12-12T22:28:55.065Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2024-08-01",
-  "ate": "2026-12-04",
+  "ate": "2026-12-11",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -592,6 +592,11 @@
     ["2026-12-01",16.9,16.92,15.8,15.8,58449],
     ["2026-12-02",16.21,16.21,15,15,62368],
     ["2026-12-03",14.96,15.2,13.85,13.87,89454],
-    ["2026-12-04",13.89,14.66,13.81,14.45,52485]
+    ["2026-12-04",13.89,14.66,13.81,14.45,52485],
+    ["2026-12-07",14.42,15.22,14.21,14.25,40322],
+    ["2026-12-08",14.06,14.97,13.86,14.7,68923],
+    ["2026-12-09",14.75,15.03,14.22,14.38,50435],
+    ["2026-12-10",14.23,14.24,13.5,13.63,43515],
+    ["2026-12-11",13.94,14.05,13.58,13.92,36420]
   ]
 }

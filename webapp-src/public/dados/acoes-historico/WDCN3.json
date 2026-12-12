@@ -1,9 +1,9 @@
 {
   "ticker": "WDCN3",
-  "geradoEm": "2026-12-05T15:47:25.261Z",
+  "geradoEm": "2026-12-12T22:28:55.065Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2025-10-01",
-  "ate": "2026-12-04",
+  "ate": "2026-12-11",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -300,6 +300,11 @@
     ["2026-12-01",2.41,2.47,2.41,2.45,11],
     ["2026-12-02",2.47,2.47,2.38,2.44,52],
     ["2026-12-03",2.35,2.47,2.28,2.3,96],
-    ["2026-12-04",2.31,2.38,2.3,2.3,8]
+    ["2026-12-04",2.31,2.38,2.3,2.3,8],
+    ["2026-12-07",2.3,2.4,2.3,2.32,13],
+    ["2026-12-08",2.39,2.39,2.25,2.25,67],
+    ["2026-12-09",2.37,2.37,2.23,2.23,24],
+    ["2026-12-10",2.15,2.27,2.12,2.14,72],
+    ["2026-12-11",2.17,2.2,2.12,2.17,38]
   ]
 }
