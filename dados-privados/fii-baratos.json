@@ -3,14 +3,14 @@
   "acessoRestrito": true,
   "instagram": "acarteiraideal",
   "versaoMetodologia": "1.5.0",
-  "geradoEm": "2026-12-15T20:55:54.252Z",
-  "dataExecucao": "2026-12-15",
+  "geradoEm": "2026-12-16T01:03:06.572Z",
+  "dataExecucao": "2026-12-16",
   "dataCotacoes": "2026-11-23",
   "ultimoPregaoDiario": "2026-12-14",
   "competenciaReferencia": "2026-10",
   "pastaAuditoria": "auditoria/fii-baratos/2026-12-01",
-  "hashResultado": "58245889de31f990d7900d511145291676210a32c5cf73b046d03976fbd763ef",
-  "hashInsumos": "3255b16c9ba265506f77c8ecd9874a846c5f6b9253eac833f7e97ebaa0c02828",
+  "hashResultado": "9ee19d0d6a8e9b1fbe79364c3c8989c3f6cefa5c19dac86adcce5ef181d6466e",
+  "hashInsumos": "bc19bfbe0f5cfd279c89b58cf606fce396dbe21b5877adaa6d25c977ac655123",
   "hashConfig": "52e4151b4f1891858892ad3aecd873f6f47676f67503d261015a6cec375abec7",
   "tamanhoDaLista": 15,
   "universo": 216,
@@ -1905,12 +1905,28 @@
   ],
   "exclusoes": [
     {
+      "ticker": "ATSA11",
+      "nome": "HEDGE ATRIUM SHOPPING SANTO ANDRÉ FUNDO DE INVEST IMOB",
+      "setor": "Shoppings",
+      "etapa": "precos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Cotação de 2026-12-08 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+    },
+    {
       "ticker": "BIPE11",
       "nome": "BRIO REAL ESTATE V - FII",
       "setor": "Residencial",
       "etapa": "precos",
       "codigo": "sem_preco_diario",
       "motivo": "Sem preço diário da B3 (histórico com 21 pregões, mínimo 21; fundo fora do histórico)."
+    },
+    {
+      "ticker": "BLMO11",
+      "nome": "VBI OFFICE FUND II FII",
+      "setor": "Escritórios",
+      "etapa": "precos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Cotação de 2026-12-08 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "BTSG11",
@@ -1926,7 +1942,7 @@
       "setor": "Outros",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "BTWR11",
@@ -1934,7 +1950,7 @@
       "setor": "Escritórios",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-16 (B3 (boletim diário)), 29 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-16 (B3 (boletim diário)), 30 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "BVAR11",
@@ -1950,7 +1966,7 @@
       "setor": "Papel (CRI)",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "HBRH11",
@@ -1974,7 +1990,7 @@
       "setor": "Escritórios",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 18 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 19 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "JASC11",
@@ -1982,7 +1998,7 @@
       "setor": "Varejo e renda urbana",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "JPPA11",
@@ -2006,7 +2022,7 @@
       "setor": "Outros",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-03 (B3 (boletim diário)), 12 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-03 (B3 (boletim diário)), 13 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "PMFO11",
@@ -2014,7 +2030,7 @@
       "setor": "Fundo de fundos",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 18 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 19 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "PNRC11",
@@ -2070,7 +2086,7 @@
       "setor": "Híbrido",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-18 (B3 (boletim diário)), 27 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-18 (B3 (boletim diário)), 28 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "STRX11",
@@ -2185,14 +2201,6 @@
       "motivo": "volume mediano de R$ 99.320 por dia (mínimo 300.000)"
     },
     {
-      "ticker": "ATSA11",
-      "nome": "HEDGE ATRIUM SHOPPING SANTO ANDRÉ FUNDO DE INVEST IMOB",
-      "setor": "Shoppings",
-      "etapa": "tijolo",
-      "codigo": "liquidez_baixa",
-      "motivo": "volume mediano de R$ 0 por dia (mínimo 300.000)"
-    },
-    {
       "ticker": "AZPL11",
       "nome": "AZ QUEST PANORAMA LOGISTICA FII RESP LIM",
       "setor": "Logística",
@@ -2247,14 +2255,6 @@
       "etapa": "classificacao",
       "codigo": "misto",
       "motivo": "imóveis 36%, recebíveis 0%, cotas 55%"
-    },
-    {
-      "ticker": "BLMO11",
-      "nome": "VBI OFFICE FUND II FII",
-      "setor": "Escritórios",
-      "etapa": "tijolo",
-      "codigo": "liquidez_baixa",
-      "motivo": "volume mediano de R$ 0 por dia (mínimo 300.000)"
     },
     {
       "ticker": "BNFS11",
