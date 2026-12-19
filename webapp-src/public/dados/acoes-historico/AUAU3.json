@@ -1,9 +1,9 @@
 {
   "ticker": "AUAU3",
-  "geradoEm": "2026-12-12T22:28:55.065Z",
+  "geradoEm": "2026-12-19T12:31:29.258Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2026-01-05",
-  "ate": "2026-12-11",
+  "ate": "2026-12-18",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -242,6 +242,11 @@
     ["2026-12-08",4.54,4.54,4.43,4.52,11862],
     ["2026-12-09",4.54,4.64,4.51,4.62,12818],
     ["2026-12-10",4.59,4.59,4.39,4.5,13340],
-    ["2026-12-11",4.51,4.55,4.41,4.45,9463]
+    ["2026-12-11",4.51,4.55,4.41,4.45,9463],
+    ["2026-12-14",4.45,4.53,4.35,4.5,13927],
+    ["2026-12-15",4.53,4.67,4.52,4.62,13451],
+    ["2026-12-16",4.63,4.64,4.52,4.63,9710],
+    ["2026-12-17",4.64,4.7,4.56,4.68,69972],
+    ["2026-12-18",4.68,4.86,4.68,4.8,20050]
   ]
 }

@@ -1,14 +1,13 @@
 {
   "ticker": "COCE3",
-  "geradoEm": "2026-12-05T15:47:25.261Z",
+  "geradoEm": "2026-12-19T12:31:29.258Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
-  "de": "2021-12-16",
-  "ate": "2026-11-24",
+  "de": "2021-12-28",
+  "ate": "2026-12-15",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
   "barras": [
-    ["2021-12-16",56.01,56.97,56.01,56.97,17],
     ["2021-12-28",58.92,58.92,58.92,58.92,6],
     ["2022-09-06",57.7,57.7,57.7,57.7,12],
     ["2022-09-26",57.7,57.7,57.7,57.7,6],
@@ -133,6 +132,7 @@
     ["2026-11-03",29.91,32,29.91,32,6],
     ["2026-11-05",29.5,29.5,29.5,29.5,6],
     ["2026-11-06",28.8,28.8,28.8,28.8,9],
-    ["2026-11-24",30.5,30.5,30.5,30.5,3]
+    ["2026-11-24",30.5,30.5,30.5,30.5,3],
+    ["2026-12-15",28,28,28,28,6]
   ]
 }

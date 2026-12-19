@@ -1,9 +1,9 @@
 {
   "ticker": "OBTC3",
-  "geradoEm": "2026-12-12T22:28:55.065Z",
+  "geradoEm": "2026-12-19T12:31:29.258Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2025-10-07",
-  "ate": "2026-12-11",
+  "ate": "2026-12-18",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -301,6 +301,11 @@
     ["2026-12-08",4.79,4.82,4.61,4.7,5095],
     ["2026-12-09",4.85,5.13,4.85,5,5276],
     ["2026-12-10",4.94,4.94,4.51,4.63,6597],
-    ["2026-12-11",4.62,4.73,4.32,4.33,8481]
+    ["2026-12-11",4.62,4.73,4.32,4.33,8481],
+    ["2026-12-14",4.38,4.38,4.28,4.28,2713],
+    ["2026-12-15",4.32,4.33,4.13,4.15,3686],
+    ["2026-12-16",4.18,4.2,4.01,4.01,7807],
+    ["2026-12-17",4.11,4.5,4,4.06,8490],
+    ["2026-12-18",4.05,4.05,3.84,4.05,10284]
   ]
 }

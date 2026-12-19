@@ -1,9 +1,9 @@
 {
   "ticker": "NUTR3",
-  "geradoEm": "2026-12-12T22:28:55.065Z",
+  "geradoEm": "2026-12-19T12:31:29.258Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2025-03-20",
-  "ate": "2026-12-11",
+  "ate": "2026-12-18",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -440,6 +440,11 @@
     ["2026-12-08",2.91,3.05,2.65,2.65,21],
     ["2026-12-09",2.66,2.73,2.54,2.55,17],
     ["2026-12-10",2.61,2.93,2.56,2.79,25],
-    ["2026-12-11",2.71,2.92,2.64,2.92,12]
+    ["2026-12-11",2.71,2.92,2.64,2.92,12],
+    ["2026-12-14",2.91,2.91,2.49,2.49,24],
+    ["2026-12-15",2.42,2.61,2.4,2.4,26],
+    ["2026-12-16",2.42,2.44,2.28,2.41,15],
+    ["2026-12-17",2.44,2.59,2.4,2.59,28],
+    ["2026-12-18",2.52,2.63,2.39,2.5,14]
   ]
 }

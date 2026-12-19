@@ -1,9 +1,9 @@
 {
   "ticker": "AXIA3",
-  "geradoEm": "2026-12-12T22:28:55.065Z",
+  "geradoEm": "2026-12-19T12:31:29.258Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2025-11-10",
-  "ate": "2026-12-11",
+  "ate": "2026-12-18",
   "ajustes": [{"data":"2025-12-22","fator":1.262838,"origem":"b3"}],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -277,6 +277,11 @@
     ["2026-12-08",46.96,47.34,46.43,47.34,449295],
     ["2026-12-09",47.47,48,46.6,46.85,688512],
     ["2026-12-10",46.29,46.76,45.86,46.47,396347],
-    ["2026-12-11",47.34,48.07,47.27,47.65,479069]
+    ["2026-12-11",47.34,48.07,47.27,47.65,479069],
+    ["2026-12-14",47.65,47.72,46.81,47.55,375886],
+    ["2026-12-15",47.56,48.81,47.55,48.15,660590],
+    ["2026-12-16",48.4,48.77,47.67,48.15,630614],
+    ["2026-12-17",48.4,49.51,48.4,49,956657],
+    ["2026-12-18",48.98,49.2,48.34,48.42,1341137]
   ]
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "VSTE3",
-  "geradoEm": "2026-12-12T22:28:55.065Z",
+  "geradoEm": "2026-12-19T12:31:29.258Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2023-02-09",
-  "ate": "2026-12-11",
+  "ate": "2026-12-18",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -961,6 +961,11 @@
     ["2026-12-08",2.43,2.45,2.37,2.39,41],
     ["2026-12-09",2.39,2.58,2.39,2.5,7],
     ["2026-12-10",2.49,2.5,2.42,2.42,43],
-    ["2026-12-11",2.45,2.52,2.45,2.52,1]
+    ["2026-12-11",2.45,2.52,2.45,2.52,1],
+    ["2026-12-14",2.5,2.5,2.43,2.43,6],
+    ["2026-12-15",2.45,2.48,2.45,2.48,6],
+    ["2026-12-16",2.49,2.57,2.48,2.57,8],
+    ["2026-12-17",2.57,2.62,2.51,2.62,11],
+    ["2026-12-18",2.62,2.66,2.5,2.57,53]
   ]
 }

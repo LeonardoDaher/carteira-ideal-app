@@ -1,9 +1,9 @@
 {
   "ticker": "AZUL3",
-  "geradoEm": "2026-12-12T22:28:55.065Z",
+  "geradoEm": "2026-12-19T12:31:29.258Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2026-04-20",
-  "ate": "2026-12-11",
+  "ate": "2026-12-18",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -170,6 +170,11 @@
     ["2026-12-08",10.62,11.57,10.26,11.57,1240],
     ["2026-12-09",11.33,11.4,10.8,10.86,1845],
     ["2026-12-10",10.98,11.37,10.73,11.37,1536],
-    ["2026-12-11",11.39,11.85,11.27,11.79,1125]
+    ["2026-12-11",11.39,11.85,11.27,11.79,1125],
+    ["2026-12-14",11.79,11.79,11.26,11.7,1034],
+    ["2026-12-15",11.54,11.55,10.94,11.1,1600],
+    ["2026-12-16",11.33,11.67,11.14,11.25,1450],
+    ["2026-12-17",11.2,11.72,11.2,11.24,1479],
+    ["2026-12-18",11.32,11.8,10.9,10.9,2944]
   ]
 }
