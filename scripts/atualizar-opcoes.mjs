@@ -40,6 +40,9 @@ import { datasCandidatas } from './b3-boletim.mjs'
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 export const ARQUIVO_SAIDA = path.join(RAIZ, 'webapp-src', 'public', 'dados', 'opcoes.json')
 export const ARQUIVO_CACHE_CADASTRO = path.join(RAIZ, 'historico', 'cadastro-opcoes.json.gz')
+/** Índices com opções no Simule Opções. No cadastro da B3 o Ibovespa se chama IBOV11 e as opções dele são "OPTION ON INDEX" (europeias, em pontos; cada ponto vale R$ 1,00 por contrato). */
+export const ATIVOS_INDICE = ['IBOV11']
+const ARQUIVO_HISTORICO_IBOV = path.join(RAIZ, 'webapp-src', 'public', 'dados', 'indices-historico', 'IBOV.json')
 const ARQUIVOS_HISTORICO = ['acoes', 'etfs'].map((nome) => path.join(RAIZ, 'historico', `${nome}.json`))
 
 export const URL_COTAHIST = (data) => {
@@ -110,7 +113,9 @@ export function lerCadastro(texto, dataReferencia, meses = CONFIG.mesesDeVencime
   const series = new Map()
   for (let i = iCab + 1; i < linhas.length; i++) {
     const c = linhas[i].split(';')
-    if (c[col.SctyCtgyNm] !== 'OPTION ON EQUITIES') continue
+    const categoria = c[col.SctyCtgyNm]
+    const deIndice = categoria === 'OPTION ON INDEX' && ATIVOS_INDICE.includes((c[col.Asst] ?? '').toUpperCase())
+    if (categoria !== 'OPTION ON EQUITIES' && !deIndice) continue
     const tipo = c[col.OptnTp] === 'Call' ? 'call' : c[col.OptnTp] === 'Put' ? 'put' : null
     const estilo = c[col.OptnStyle] === 'AMER' ? 'americana' : c[col.OptnStyle] === 'EURO' ? 'europeia' : null
     const strike = numeroBr(c[col.ExrcPric])
@@ -147,7 +152,8 @@ export function lerLinha(linha) {
     volume: centavos(linha.slice(170, 188)) ?? 0,
   }
   if (mercado === '010' && (bdi === '02' || bdi === '14')) return { tipo: 'vista', ...base }
-  if ((mercado === '070' && bdi === '78') || (mercado === '080' && bdi === '82')) return { tipo: 'opcao', ...base }
+  // 78 e 82: opções de ações e ETFs; 74 e 75: opções sobre o índice Ibovespa.
+  if ((mercado === '070' && (bdi === '78' || bdi === '74')) || (mercado === '080' && (bdi === '82' || bdi === '75'))) return { tipo: 'opcao', ...base }
   return null
 }
 
@@ -209,6 +215,7 @@ export function montarSnapshot(cadastro, pregoes, agora = new Date()) {
     )
     ativos.push({
       ticker,
+      ...(ATIVOS_INDICE.includes(ticker) ? { indice: true } : {}),
       nome: papel.nome,
       cotacao: arredondar(papel.ultimo),
       dataCotacao: pregoes[iPapel].data,
@@ -303,6 +310,32 @@ export function tendenciasDosHistoricos(historicos, pregoesCotahist = []) {
     }
   }
   return mapa
+}
+
+/**
+ * Preço e tendência dos índices (Ibovespa) a partir do histórico de candles de `indices-historico`. O COTAHIST traz o índice só como um valor
+ * de referência, um pouco diferente do fechamento oficial; para o preço e a tendência concordarem entre si e com a análise do Ibovespa do app,
+ * vale o fechamento do histórico quando ele já tem o pregão. Se o histórico está atrasado, fica o valor do COTAHIST e a série é completada com ele.
+ * `historicos`: { IBOV11: arquivo de candles [data, abertura, máxima, mínima, fechamento, volume] }.
+ */
+export function ajustarIndices(snapshot, historicos) {
+  for (const ativo of snapshot.ativos) {
+    const barras = historicos?.[ativo.ticker]?.barras
+    if (!ativo.indice || !Array.isArray(barras) || barras.length === 0) continue
+    const datas = barras.map((b) => b[0])
+    const fechamentos = barras.map((b) => b[4])
+    const ultima = datas.length - 1
+    if (datas[ultima] === snapshot.dataPregao) {
+      ativo.cotacao = arredondar(fechamentos[ultima])
+      ativo.dataCotacao = datas[ultima]
+      ativo.variacao = ultima > 0 ? arredondar((fechamentos[ultima] / fechamentos[ultima - 1] - 1) * 100) : null
+    } else if (datas[ultima] < snapshot.dataPregao) {
+      datas.push(snapshot.dataPregao)
+      fechamentos.push(ativo.cotacao)
+    }
+    const tendencia = calcularTendencia(fechamentos, datas)
+    if (tendencia) ativo.tendencia = tendencia
+  }
 }
 
 /** Motivo para NÃO publicar, ou null se o snapshot está bom. */
@@ -488,6 +521,9 @@ export async function principal() {
       const t = tendencias.get(a.ticker)
       if (t) a.tendencia = t
     }
+    let historicoIbov = null
+    try { historicoIbov = JSON.parse(fs.readFileSync(ARQUIVO_HISTORICO_IBOV, 'utf8')) } catch { /* sem histórico do índice: fica o valor do COTAHIST, sem tendência */ }
+    ajustarIndices(snapshot, { IBOV11: historicoIbov })
     const motivo = motivoInvalido(snapshot)
     if (motivo) throw new Error(`${motivo} Arquivo NÃO atualizado.`)
 

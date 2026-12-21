@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { jurosPadrao } from '../data/jurosOpcoes'
 import { storage } from '../data/storage'
-import { diasUteis, tipoVencimento, vencimentosDe } from '../domain/opcoes'
+import { diasUteis, loteDoAtivo, tipoVencimento, vencimentosDe } from '../domain/opcoes'
 import type { AtivoComOpcoes, SnapshotOpcoes } from '../domain/opcoes'
 import { escadaDeStrikes, indiceDoMaisPerto } from '../domain/modelosDeEstrategia'
 import {
@@ -74,7 +74,7 @@ export function MinhaPosicaoOpcoes({ snapshot, ativo, onEscolher, dataPregao, ar
 }
 
 function Posicao({ ativo, hoje, armazenamento }: { ativo: AtivoComOpcoes; hoje: string; armazenamento: Armazenamento }) {
-  const lote = ativo.lote >= 100 ? ativo.lote : 100
+  const lote = loteDoAtivo(ativo)
   const [pos, setPos] = useState<PosicaoCadastrada>(() => vazia(ativo.ticker))
   const [carregada, setCarregada] = useState(false)
   const contador = useRef(0)

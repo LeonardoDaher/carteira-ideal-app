@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { jurosPadrao } from '../data/jurosOpcoes'
 import {
-  ESTRUTURAS, ESTRUTURAS_DA_VISAO, NEGOCIOS_MINIMOS_IDEIAS, descreverPernas, escolhaDaCandidata, melhoresCandidatas,
+  ESTRUTURAS, ESTRUTURAS_COM_ACOES, ESTRUTURAS_DA_VISAO, NEGOCIOS_MINIMOS_IDEIAS, descreverPernas, escolhaDaCandidata, melhoresCandidatas,
 } from '../domain/estrategiasPorVisao'
 import type { Candidata, CriterioIdeia } from '../domain/estrategiasPorVisao'
 import { diasUteis, tipoVencimento, vencimentosDe } from '../domain/opcoes'
@@ -67,7 +67,7 @@ function PainelPorVisao({ snapshot, ativo, onSimular }: { snapshot: SnapshotOpco
   const grupos = useMemo(
     () =>
       vencimento
-        ? ESTRUTURAS_DA_VISAO[visao].map((id) => ({
+        ? ESTRUTURAS_DA_VISAO[visao].filter((id) => !(ativo.indice && ESTRUTURAS_COM_ACOES.includes(id))).map((id) => ({
             info: ESTRUTURAS[id],
             candidatas: melhoresCandidatas(ativo, id, visao, { vencimento, hoje, jurosAnual: juros }, criterio, 3),
           }))

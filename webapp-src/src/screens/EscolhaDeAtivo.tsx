@@ -94,6 +94,12 @@ export function EscolhaDeAtivo({ snapshot, ativo, onEscolher }: { snapshot: Snap
         <span className="tiny muted">
           {ativo.nome ? `${ativo.nome}, ` : ''}preço à vista, fechamento de {formatarData(ativo.dataCotacao ?? snapshot.dataPregao ?? '')}
         </span>
+        {ativo.indice && (
+          <span className="tiny muted justify" data-testid="nota-indice">
+            Opções sobre o índice Ibovespa (IBOV11 na B3): europeias, com liquidação financeira. Preços e strikes são em pontos, e cada ponto vale R$ 1,00 por contrato;
+            o contrato mínimo é 1. Não há ação para a venda coberta nem caixa de ativo para a put: a garantia é em margem.
+          </span>
+        )}
         <span className="tiny muted">
           Opções negociam {formatarVolume(ativo.volumeOpcoes)} por dia ({ativo.series.length} séries nos próximos 6 meses).
         </span>

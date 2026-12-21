@@ -63,6 +63,9 @@ export const ESTRUTURAS_DA_VISAO: Record<Visao, EstruturaId[]> = {
   oscilacao: ['straddleComprado', 'strangleComprado', 'strangleFinanciado'],
 }
 
+/** Estruturas que incluem ter a ação: não valem para o índice (Ibovespa), que é liquidado em dinheiro. */
+export const ESTRUTURAS_COM_ACOES: EstruturaId[] = ['vendaCoberta', 'collar', 'booster']
+
 /** Estruturas que, ao serem enviadas à aba Estratégias, abrem o modelo correspondente (as pernas seguem a ordem do modelo). */
 export const MODELO_DA_ESTRUTURA: Partial<Record<EstruturaId, 'collar' | 'booster' | 'bullishRiskReversal' | 'bearishRiskReversal'>> = {
   collar: 'collar', booster: 'booster', bullishRiskReversal: 'bullishRiskReversal', bearishRiskReversal: 'bearishRiskReversal',

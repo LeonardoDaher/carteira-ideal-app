@@ -158,6 +158,7 @@ export function calcularTopPremios(
   const minimoNegocios = filtro.poucoLiquidas ? NEGOCIOS_MINIMOS_FLEXIVEL : NEGOCIOS_MINIMOS
   const candidatas: LinhaPremio[] = []
   for (const ativo of snapshot.ativos) {
+    if (ativo.indice) continue // índice: não tem caixa para a put nem ação para a call coberta
     for (const serie of ativo.series) {
       if (serie.dataUltimo !== hoje || serie.negocios < minimoNegocios) continue
       if (filtro.vencimentos !== 'todos' && tipoVencimento(serie.vencimento) !== (filtro.vencimentos === 'mensais' ? 'mensal' : 'semanal')) continue

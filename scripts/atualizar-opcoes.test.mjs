@@ -6,7 +6,7 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import {
-  CONFIG, URL_COTAHIST, adicionarMeses, baixarCadastroDisponivel, diasUteisAnteriores, gravarCacheCadastro, lerCacheCadastro, obterCadastro, calcularTendencia, tendenciasDosHistoricos, URL_PEDIDO_CADASTRO, lerCadastro, lerLinha, lerPregao, montarSnapshot, motivoInvalido, numeroBr,
+  CONFIG, URL_COTAHIST, adicionarMeses, ajustarIndices, baixarCadastroDisponivel, diasUteisAnteriores, gravarCacheCadastro, lerCacheCadastro, obterCadastro, calcularTendencia, tendenciasDosHistoricos, URL_PEDIDO_CADASTRO, lerCadastro, lerLinha, lerPregao, montarSnapshot, motivoInvalido, numeroBr,
 } from './atualizar-opcoes.mjs'
 
 const campo = (valor, tamanho, direita = false) => (direita ? String(valor).padStart(tamanho, '0') : String(valor).padEnd(tamanho, ' '))
@@ -38,7 +38,8 @@ const cadastroTexto = [
   reg('PETRW600', 'PETR4', 'Put', '2026-11-19', '6,01', 'EURO'),
   reg('PETRK450', 'PETR4', 'Call', '2026-11-19', '4,50', 'AMER'),
   reg('PETRJ600', 'PETR4', 'Call', '2026-10-16', '6,00', 'AMER'), // vence no pregão: sai
-  reg('IBOVK100', 'IBOV', 'Call', '2026-11-19', '100', 'EURO', 'OPTION ON INDEX'), // opção de índice: fora
+  reg('IBOVK100', 'IBOV', 'Call', '2026-11-19', '100', 'EURO', 'OPTION ON INDEX'), // opção de outro índice: fora
+  reg('IBOVA105', 'IBOV11', 'Call', '2026-11-19', '105000', 'EURO', 'OPTION ON INDEX', 1), // Ibovespa (IBOV11): entra
   reg('SEMPRECO', 'PETR4', 'Call', '2026-11-19', '5,00', 'AMER'), // nunca negociou: fora
   reg('VALEK700', 'VALE3', 'Call', '2026-11-19', '7,00', 'AMER'), // sem papel à vista: fora
   reg('BOVAW200', 'BOVA11', 'Put', '2026-11-19', '201', 'EURO', 'OPTION ON EQUITIES', 1),
@@ -80,11 +81,16 @@ describe('lerCadastro', () => {
   const cad = lerCadastro(cadastroTexto, '2026-10-16')
 
   it('guarda só opções de ações e ETFs que ainda não venceram, com estilo, strike e lote', () => {
-    assert.deepEqual([...cad.keys()].sort(), ['BOVAW200', 'PETRK450', 'PETRK600', 'PETRW600', 'SEMPRECO', 'VALEK700'])
+    assert.deepEqual([...cad.keys()].sort(), ['BOVAW200', 'IBOVA105', 'PETRK450', 'PETRK600', 'PETRW600', 'SEMPRECO', 'VALEK700'])
     assert.ok(!cad.has('PETRK999'))
     assert.deepEqual(cad.get('PETRK600'), { codigo: 'PETRK600', ativo: 'PETR4', tipo: 'call', estilo: 'europeia', strike: 6.01, vencimento: '2026-11-19', lote: 100 })
     assert.equal(cad.get('PETRK450').estilo, 'americana')
     assert.equal(cad.get('BOVAW200').lote, 1)
+  })
+
+  it('inclui as opções sobre o Ibovespa (IBOV11), europeias, em pontos e com lote 1', () => {
+    assert.deepEqual(cad.get('IBOVA105'), { codigo: 'IBOVA105', ativo: 'IBOV11', tipo: 'call', estilo: 'europeia', strike: 105000, vencimento: '2026-11-19', lote: 1 })
+    assert.ok(!cad.has('IBOVK100'))
   })
 
   it('falha com mensagem clara se faltar cabeçalho ou coluna', () => {
@@ -335,5 +341,60 @@ describe('obterCadastro (cópia guardada do cadastro)', () => {
     await assert.rejects(obterCadastro(pregoes, { arquivoCache: arq, aviso: () => {}, baixar: async () => { throw erro(400) } }), /velho demais/)
     gravarCacheCadastro(new Map(), '2026-11-12', arq)
     await assert.rejects(obterCadastro(pregoes, { arquivoCache: arq, aviso: () => {}, baixar: async () => { throw erro(503) } }), /503/)
+  })
+})
+
+describe('opções sobre o Ibovespa (IBOV11)', () => {
+  const indiceOpcao = (codigo, tipo, ultimo, extra = {}) => (data) =>
+    linha({ bdi: tipo === 'call' ? '74' : '75', codigo, mercado: tipo === 'call' ? '070' : '080', ultimo, data, nome: 'IBOVE', ...extra })
+
+  it('lê as linhas BDI 74 (call) e 75 (put) como opções', () => {
+    const c = lerLinha(indiceOpcao('IBOVA105', 'call', 885, { negocios: 3 })('20261016'))
+    assert.deepEqual({ tipo: c.tipo, codigo: c.codigo, ultimo: c.ultimo }, { tipo: 'opcao', codigo: 'IBOVA105', ultimo: 885 })
+    assert.equal(lerLinha(indiceOpcao('IBOVM158', 'put', 735)('20261016')).tipo, 'opcao')
+  })
+
+  const monta = () => {
+    const cadastro = lerCadastro(['Status do Arquivo: Final', CABECALHO, reg('IBOVA105', 'IBOV11', 'Call', '2026-11-19', '105000', 'EURO', 'OPTION ON INDEX', 1)].join('\n'), '2026-10-16')
+    const pregao = lerPregao(arquivoDia('20261016', [vista('IBOV11', 164913), indiceOpcao('IBOVA105', 'call', 885, { negocios: 3, volume: 2_655 })]))
+    return montarSnapshot(cadastro, [pregao])
+  }
+
+  it('o Ibovespa entra no snapshot marcado como índice, com a cotação do COTAHIST e a série em pontos', () => {
+    const a = monta().ativos.find((x) => x.ticker === 'IBOV11')
+    assert.equal(a.indice, true)
+    assert.equal(a.cotacao, 164913)
+    assert.equal(a.lote, 1)
+    assert.equal(a.series[0][0], 'IBOVA105')
+    assert.equal(a.series[0][5], 885)
+  })
+
+  const candles = (n, ultimoDia, fechamentoFinal) =>
+    Array.from({ length: n }, (_, i) => [i === n - 1 ? ultimoDia : new Date(Date.UTC(2026, 0, 1 + i)).toISOString().slice(0, 10), 0, 0, 0, i === n - 1 ? fechamentoFinal : 100000 + i, 0])
+
+  it('preço e tendência do índice partem do fechamento do histórico quando ele já tem o pregão', () => {
+    const s = monta()
+    ajustarIndices(s, { IBOV11: { barras: candles(100, '2026-10-16', 165061.41) } })
+    const a = s.ativos[0]
+    assert.equal(a.cotacao, 165061.41)
+    assert.equal(a.dataCotacao, '2026-10-16')
+    assert.equal(a.tendencia.fechamento, 165061.41)
+    assert.equal(a.tendencia.data, '2026-10-16')
+  })
+
+  it('histórico atrasado: fica a cotação do COTAHIST e a tendência a usa como último preço', () => {
+    const s = monta()
+    ajustarIndices(s, { IBOV11: { barras: candles(100, '2026-10-15', 164000) } })
+    const a = s.ativos[0]
+    assert.equal(a.cotacao, 164913)
+    assert.equal(a.tendencia.fechamento, 164913)
+    assert.equal(a.tendencia.data, '2026-10-16')
+  })
+
+  it('sem histórico do índice, não mexe em nada', () => {
+    const s = monta()
+    ajustarIndices(s, { IBOV11: null })
+    assert.equal(s.ativos[0].cotacao, 164913)
+    assert.equal(s.ativos[0].tendencia, undefined)
   })
 })

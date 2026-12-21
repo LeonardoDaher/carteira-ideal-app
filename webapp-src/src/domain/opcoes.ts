@@ -54,6 +54,8 @@ export interface AtivoComOpcoes {
   volumeOpcoes: number
   /** Lote de contrato (100 nas ações, 1 em alguns ETFs). */
   lote: number
+  /** Índice (Ibovespa, IBOV11): as opções são em pontos, cada ponto vale R$ 1,00 por contrato, e o contrato mínimo é 1. */
+  indice?: boolean
   /** Ausente quando o ativo não tem histórico suficiente. */
   tendencia?: TendenciaAtivo
   series: SerieOpcao[]
@@ -263,6 +265,8 @@ export function tipoVencimento(iso: string): 'mensal' | 'semanal' {
   const d = new Date(paraUtc(iso))
   const diaSemana = d.getUTCDay()
   const dia = d.getUTCDate()
+  // Opções sobre o Ibovespa vencem na quarta-feira mais próxima do dia 15 (de 13 a 19); nenhuma opção semanal vence em quarta.
+  if (diaSemana === 3 && dia >= 13 && dia <= 19) return 'mensal'
   if (diaSemana === 5 && dia >= 15 && dia <= 21) return 'mensal'
   if (diaSemana === 4 && dia >= 14 && dia <= 20) {
     const sexta = new Date(paraUtc(iso) + 86_400_000).toISOString().slice(0, 10)
@@ -371,6 +375,14 @@ export interface EscolhaDeSeries {
   coberta?: boolean
   /** Estrutura com ações e mais de uma perna (collar, booster): abre o modelo correspondente, com as séries na ordem das pernas dele. */
   modelo?: 'collar' | 'booster' | 'bullishRiskReversal' | 'bearishRiskReversal'
+}
+
+/**
+ * Quantidade padrão de opções de um pacote: o lote de 100 das ações e ETFs, ou 1 contrato nas opções sobre índice (cada contrato já vale
+ * R$ 1,00 por ponto, então 100 contratos do Ibovespa seriam mais de R$ 16 milhões de exposição).
+ */
+export function loteDoAtivo(ativo: Pick<AtivoComOpcoes, 'lote' | 'indice'>): number {
+  return ativo.indice ? 1 : ativo.lote >= 100 ? ativo.lote : 100
 }
 
 /** Mesmo snapshot, só com séries que vencem nos próximos 6 meses; ativos sem série saem. */

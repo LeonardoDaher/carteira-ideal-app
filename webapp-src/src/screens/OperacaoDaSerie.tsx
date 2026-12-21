@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { diasUteis } from '../domain/opcoes'
+import { diasUteis, loteDoAtivo } from '../domain/opcoes'
 import type { AtivoComOpcoes, SerieOpcao } from '../domain/opcoes'
 import type { Lado, Posicao } from '../domain/simulaOpcoes'
 import { formatarData } from '../domain/rendaFii'
@@ -48,7 +48,7 @@ export function OperacaoDaSerie({ ativo, serie, lado, hoje, aoFechar, coberta = 
   /** Venda de call com as ações em carteira (venda coberta): entram as ações, compradas ao preço do ativo, e some o aviso de perda sem limite. */
   coberta?: boolean
 }) {
-  const lote = ativo.lote >= 100 ? ativo.lote : 100
+  const lote = loteDoAtivo(ativo)
   const [premio, setPremio] = useState(serie.ultimo)
   const [quantidade, setQuantidade] = useState(lote)
   const [precoAtivo, setPrecoAtivo] = useState(ativo.cotacao)

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { jurosPadrao } from '../data/jurosOpcoes'
-import { diasUteis, tipoVencimento, vencimentosDe } from '../domain/opcoes'
+import { diasUteis, loteDoAtivo, tipoVencimento, vencimentosDe } from '../domain/opcoes'
 import type { AtivoComOpcoes, SerieOpcao, SnapshotOpcoes } from '../domain/opcoes'
 import { escadaDeStrikes, indiceDoMaisPerto, proximoVencimento } from '../domain/modelosDeEstrategia'
 import { passoDaCall, passoDaPut } from '../domain/roda'
@@ -62,13 +62,19 @@ export function RodaOpcoes({ snapshot, ativo, onEscolher, dataPregao }: {
         </span>
       </div>
       <EscolhaDeAtivo snapshot={snapshot} ativo={ativo} onEscolher={onEscolher} />
-      <Giro key={ativo.ticker} ativo={ativo} hoje={dataPregao ?? new Date().toISOString().slice(0, 10)} />
+      {ativo.indice ? (
+        <div className="card-outline small justify" role="status" data-testid="roda-indice">
+          <strong>A roda não se aplica ao índice.</strong> <span className="muted">Ela depende de comprar a ação quando a put é exercida; o Ibovespa é liquidado em dinheiro e não há papel para ter em carteira. Escolha uma ação ou ETF.</span>
+        </div>
+      ) : (
+        <Giro key={ativo.ticker} ativo={ativo} hoje={dataPregao ?? new Date().toISOString().slice(0, 10)} />
+      )}
     </>
   )
 }
 
 function Giro({ ativo, hoje }: { ativo: AtivoComOpcoes; hoje: string }) {
-  const lote = ativo.lote >= 100 ? ativo.lote : 100
+  const lote = loteDoAtivo(ativo)
   const validos = useMemo(() => vencimentosDaRoda(ativo), [ativo])
   const [vencPut, setVencPut] = useState(() => validos.find((v) => tipoVencimento(v) === 'mensal' && diasUteis(v, hoje) >= 10) ?? validos[0] ?? '')
   const [codigoPut, setCodigoPut] = useState(() => putPadrao(ativo, vencPut)?.codigo ?? '')

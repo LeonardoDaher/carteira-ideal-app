@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { diasUteis, faixaPerto, limitesDeStrike, strikesDistintos, tipoVencimento, vencimentosDe } from '../domain/opcoes'
+import { diasUteis, faixaPerto, limitesDeStrike, loteDoAtivo, strikesDistintos, tipoVencimento, vencimentosDe } from '../domain/opcoes'
 import type { AtivoComOpcoes, EscolhaDeSeries, SnapshotOpcoes } from '../domain/opcoes'
 import {
   GRUPOS_DE_MODELOS, MODELOS, escadaDeStrikes, indiceDoMaisPerto, montarPosicaoDoModelo, seriesPadrao, validarModelo, vencimentosDoModelo,
@@ -99,7 +99,7 @@ function configurar(ativo: AtivoComOpcoes, modelo: Modelo, vencimentoPreferido: 
 }
 
 function Montagem({ ativo, escolha, hoje }: { ativo: AtivoComOpcoes; escolha: EscolhaDeSeries | null; hoje: string }) {
-  const lote = ativo.lote >= 100 ? ativo.lote : 100
+  const lote = loteDoAtivo(ativo)
   const [config, setConfig] = useState<Configuracao>(() => {
     const serie = escolha?.series[0]
     if (escolha?.coberta && serie) {
