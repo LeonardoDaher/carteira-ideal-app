@@ -11,6 +11,7 @@ export const SIMULADORES: { tela: string; emoji: string; titulo: string; descric
   { tela: 'simuleBdr', emoji: '🌎', titulo: 'Brazilian Depositary Receipts (BDRs)', descricao: 'Os BDRs mais negociados na B3, por setor' },
   { tela: 'simuleEtf', emoji: '🧺', titulo: 'Exchange Traded Funds (ETFs)', descricao: 'Os ETFs mais negociados na B3, por categoria' },
   { tela: 'simuleFuturos', emoji: '🌾', titulo: 'Futuros', descricao: 'Mini índice, mini dólar, juros (DI), milho, café e boi gordo: resultado da posição e análise gráfica' },
+  { tela: 'dayTrade', emoji: '⚡', titulo: 'Day trade', descricao: 'Pré-mercado (Ásia, EUA, commodities e juros) e registro diário das operações' },
 ]
 
 /**

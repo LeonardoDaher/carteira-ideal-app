@@ -11,7 +11,7 @@ import { ErrorBoundary } from './ErrorBoundary'
 const jsons = import.meta.glob<{ default: unknown }>('./data/*.json', { eager: true })
 
 // Telas abertas por ?tela= (o `carteira`, o `simulador` e o `detalheAtivo` exigem o questionário respondido e têm teste próprio).
-const TELAS = ['simuleFii', 'simuleTesouro', 'simuleBdr', 'simuleEtf', 'simuleFuturos', 'simuleOpcoes', 'simuleAcoes', 'simuleImovel', 'simuleCarro', 'simuleMoto', 'minhaCarteira'] as const
+const TELAS = ['simuleFii', 'simuleTesouro', 'simuleBdr', 'simuleEtf', 'simuleFuturos', 'dayTrade', 'simuleOpcoes', 'simuleAcoes', 'simuleImovel', 'simuleCarro', 'simuleMoto', 'minhaCarteira'] as const
 
 describe('telas abertas com o registro de dados vazio, como em produção', () => {
   let baixados: string[]

@@ -20,13 +20,14 @@ describe('SimuleAtivos (hub)', () => {
       'Brazilian Depositary Receipts (BDRs)': './?tela=simuleBdr',
       'Exchange Traded Funds (ETFs)': './?tela=simuleEtf',
       'Futuros': './?tela=simuleFuturos',
+      'Day trade': './?tela=dayTrade',
       'Derivativos / Opções': './?tela=simuleOpcoes',
     }
     for (const [titulo, href] of Object.entries(esperado)) {
       const link = screen.getByRole('link', { name: new RegExp(titulo.replace(/[()]/g, '\\$&')) })
       expect(link.getAttribute('href')).toBe(href)
     }
-    expect(SIMULADORES).toHaveLength(7)
+    expect(SIMULADORES).toHaveLength(8)
   })
 
   it('Derivativos / Opções vem logo depois de Ações', () => {

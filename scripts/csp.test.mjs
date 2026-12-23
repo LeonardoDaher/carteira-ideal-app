@@ -38,9 +38,9 @@ test('a política restringe o que importa e não usa curinga nem eval', () => {
   }
 })
 
-test('só o YouTube pode ser embutido em quadro, e scripts externos não são permitidos', () => {
+test('só o YouTube e o TradingView podem ser embutidos em quadro, e scripts externos não são permitidos', () => {
   const { diretivas } = lerPolitica()
-  assert.deepEqual(diretivas['frame-src'].sort(), ['https://www.youtube-nocookie.com', 'https://www.youtube.com'].sort())
+  assert.deepEqual(diretivas['frame-src'].sort(), ['https://www.tradingview-widget.com', 'https://www.youtube-nocookie.com', 'https://www.youtube.com'].sort())
   assert.deepEqual(diretivas['script-src'], ["'self'", "'unsafe-inline'"]) // trava o estado atual; ver D86 (etapa seguinte: hashes)
 })
 

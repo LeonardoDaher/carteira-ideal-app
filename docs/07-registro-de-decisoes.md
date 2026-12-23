@@ -2434,3 +2434,14 @@ Pedido do responsável: o 3T26 do BBAS3 já tinha sido divulgado e a fundamental
 **Decisões.** Os negócios ficam no mesmo armazenamento da aba Imposto do Simule Opções (`domain/extratoOpcoesSalvo.ts`); reenviar o mesmo período não duplica. As posições em aberto aparecem em Posições, fora do patrimônio (sem preço atual). Minicontrato vencido sem encerramento no extrato fica fora da conta. Em Meus Ativos a apuração é uma só (IN RFB 1585/2015, art. 64; confirmado pelo responsável): prejuízo em operação comum com ações, ETFs e BDRs abate lucro com opções e minicontratos, e o contrário, com o abatimento informado mês a mês. Day trade só abate day trade e FII só FII. A aba Imposto do Simule Opções continua considerando só opções e minicontratos. Em Meus Ativos a pessoa pode informar o saldo de prejuízo no fim de um ano (comum, day trade e FII); ele vale a partir de janeiro seguinte, substitui o calculado até ali e entra no backup. O backup de Meus Ativos não inclui esse extrato.
 
 **Complemento** (04/12/2026). Entram na conta os futuros WIN, WDO, IND, DOL, BIT, CCM e BGI (o DI fica de fora). Units (SANB11, TAEE11, SAPR11, TIET11, SULA11 e outras) são classificadas como ações, mesmo já vendidas.
+
+## D144 (23/12/2026): tela Day trade (pré-mercado e registro de operações)
+
+**Pedido** do responsável: uma área de Day trade com um pré-mercado (bolsas asiáticas, futuros americanos, petróleo, minério, ouro e juros futuro) e o plano de trade como registro das operações diárias, para levantar dados e analisar depois.
+
+**Decisões.**
+- Tela própria (`?tela=dayTrade`), cartão no Simule Ativos, abas "Pré-mercado" e "Plano de trade".
+- Cotações de fora em quadros (iframe) do TradingView, sem script deles no nosso domínio. A CSP passou a permitir `https://www.tradingview-widget.com` em `frame-src`, e a política de privacidade cita o TradingView.
+- O quadro gratuito não mostra o minério de ferro: entra a ação da Vale em Nova York, identificada como referência. Futuros americanos são CFDs; juros americanos são do fechamento anterior (FRED).
+- Juros futuro (DI) e níveis do WIN e do WDO (pivôs, máxima, mínima, ajuste) vêm dos dados da B3 que o app já tem.
+- Registro salvo só no aparelho (`daytrade-registro`), com exportação em CSV. Ainda não entra em nenhum backup.

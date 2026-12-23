@@ -26,6 +26,7 @@ const SimuleTesouro = telaPreguicosa(() => import('./screens/SimuleTesouro'), 'S
 const SimuleBdr = telaPreguicosa(() => import('./screens/SimuleBdr'), 'SimuleBdr')
 const SimuleEtf = telaPreguicosa(() => import('./screens/SimuleEtf'), 'SimuleEtf')
 const SimuleFuturos = telaPreguicosa(() => import('./screens/SimuleFuturos'), 'SimuleFuturos')
+const DayTrade = telaPreguicosa(() => import('./screens/DayTrade'), 'DayTrade')
 const SimuleOpcoes = telaPreguicosa(() => import('./screens/SimuleOpcoes'), 'SimuleOpcoes')
 const SimuleAtivos = telaPreguicosa(() => import('./screens/SimuleAtivos'), 'SimuleAtivos')
 const SimuleAcoes = telaPreguicosa(() => import('./screens/SimuleAcoes'), 'SimuleAcoes')
@@ -40,7 +41,7 @@ const MinhaCarteira = telaPreguicosa(() => import('./screens/MinhaCarteira'), 'M
 const TELAS_PRELOAD: Partial<Record<Screen, TelaPreguicosa>> = {
   idade: Idade, questionario: Questionario, questionarioArquitetura: QuestionarioArquitetura, processando: Processando, resultado: Resultado,
   carteira: Carteira, simulador: Simulador, detalheAtivo: DetalheAtivo, aprender: Aprender, simuleFii: SimuleFii, simuleTesouro: SimuleTesouro,
-  simuleBdr: SimuleBdr, simuleEtf: SimuleEtf, simuleFuturos: SimuleFuturos, simuleOpcoes: SimuleOpcoes, simuleAcoes: SimuleAcoes,
+  simuleBdr: SimuleBdr, simuleEtf: SimuleEtf, simuleFuturos: SimuleFuturos, dayTrade: DayTrade, simuleOpcoes: SimuleOpcoes, simuleAcoes: SimuleAcoes,
   simuleAtivos: SimuleAtivos, simuleImovel: SimuleImovel, simuleCarro: SimuleCarro, simuleMoto: SimuleMoto, simuleBens: SimuleBens,
   suaHp12c: SuaHp12c, meuMes: MeuMes, minhaCarteira: MinhaCarteira, trilha: Trilha, aprenderVideo: AprenderVideo,
 }
@@ -49,7 +50,7 @@ const TELAS_PRELOAD: Partial<Record<Screen, TelaPreguicosa>> = {
 // está ocioso, para a passagem de uma para a outra não esperar a rede.
 const FLUXO_DO_QUESTIONARIO = [Idade, Questionario, QuestionarioArquitetura, Processando, Resultado, Carteira]
 
-const TELAS_COM_LOGO_PROPRIA: Screen[] = ['onboarding', 'aprender', 'simuleTesouro', 'simuleFii', 'simuleBdr', 'simuleEtf', 'simuleFuturos', 'simuleOpcoes', 'simuleAcoes', 'simuleAtivos', 'simuleImovel', 'simuleCarro', 'simuleMoto', 'simuleBens', 'suaHp12c', 'meuMes', 'minhaCarteira']
+const TELAS_COM_LOGO_PROPRIA: Screen[] = ['onboarding', 'aprender', 'simuleTesouro', 'simuleFii', 'simuleBdr', 'simuleEtf', 'simuleFuturos', 'dayTrade', 'simuleOpcoes', 'simuleAcoes', 'simuleAtivos', 'simuleImovel', 'simuleCarro', 'simuleMoto', 'simuleBens', 'suaHp12c', 'meuMes', 'minhaCarteira']
 
 function App() {
   const ctx = useAppState()
@@ -89,6 +90,7 @@ function App() {
     simuleBdr: () => <SimuleBdr ctx={ctx} />,
     simuleEtf: () => <SimuleEtf ctx={ctx} />,
     simuleFuturos: () => <SimuleFuturos ctx={ctx} />,
+    dayTrade: () => <DayTrade ctx={ctx} />,
     simuleOpcoes: () => <SimuleOpcoes ctx={ctx} />,
     simuleAcoes: () => <SimuleAcoes ctx={ctx} />,
     simuleAtivos: () => <SimuleAtivos ctx={ctx} />,

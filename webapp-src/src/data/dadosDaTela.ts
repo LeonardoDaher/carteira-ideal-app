@@ -32,6 +32,7 @@ export const DADOS_DA_TELA: Partial<Record<Screen, readonly ChaveDeDados[]>> = {
   simuleCarro: MERCADO,
   simuleMoto: MERCADO,
   simuleFuturos: ['futuros'],
+  dayTrade: ['futuros'],
   simuleOpcoes: [...MERCADO, 'acoesEndividadas', ...CATALOGO],
   simuleFii: [...CATALOGO, 'fiisMaisNegociados', 'ifixMaioresPesos', 'fiiBaratos', 'fiisPreco', ...MERCADO],
   simuleBdr: [...CATALOGO, 'bdrsMaisNegociados', 'bdrsDesconto', ...MERCADO],

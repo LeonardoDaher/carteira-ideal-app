@@ -354,6 +354,7 @@ describe('useAppState — Aprender e Simule FII abertos pela landing (sem questi
     ['simuleBdr', 'simuleBdr'],
     ['simuleEtf', 'simuleEtf'],
     ['simuleFuturos', 'simuleFuturos'],
+    ['dayTrade', 'dayTrade'],
     ['simuleOpcoes', 'simuleOpcoes'],
     ['simuleAtivos', 'simuleAtivos'],
     ['simuleAcoes', 'simuleAcoes'],
