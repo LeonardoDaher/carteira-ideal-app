@@ -3,14 +3,14 @@
   "acessoRestrito": true,
   "instagram": "acarteiraideal",
   "versaoMetodologia": "1.5.0",
-  "geradoEm": "2026-12-22T17:30:23.688Z",
-  "dataExecucao": "2026-12-22",
+  "geradoEm": "2026-12-23T07:57:50.995Z",
+  "dataExecucao": "2026-12-23",
   "dataCotacoes": "2026-12-20",
   "ultimoPregaoDiario": "2026-12-18",
   "competenciaReferencia": "2026-10",
   "pastaAuditoria": "auditoria/fii-baratos/2026-12-01",
-  "hashResultado": "06c7fe31f972cf830f6a6b062f019b460e4f42b169807199a5e9519ed7896cf1",
-  "hashInsumos": "c3e367f97fdaa7ddd50b0dc9e668e6de8572721f5970d60fc245c5b2c4037da2",
+  "hashResultado": "cc754e4a92a9a781514d267e85984a6d519c19cb173059ad7bcb22ebde93bdb3",
+  "hashInsumos": "602ebc51bdfda3d7cef31a50e493d1b1ce349278f6964d0c447b3a1584fe10a4",
   "hashConfig": "52e4151b4f1891858892ad3aecd873f6f47676f67503d261015a6cec375abec7",
   "tamanhoDaLista": 15,
   "universo": 216,
@@ -1817,7 +1817,7 @@
       "setor": "Outros",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 15 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 16 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "BTWR11",
@@ -1841,7 +1841,15 @@
       "setor": "Papel (CRI)",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 15 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 16 dias antes da execução (máximo 7)."
+    },
+    {
+      "ticker": "ERPA11",
+      "nome": "EUROPA 105 FII",
+      "setor": "Híbrido",
+      "etapa": "precos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Cotação de 2026-12-15 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "HBRH11",
@@ -1865,7 +1873,15 @@
       "setor": "Escritórios",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 25 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 26 dias antes da execução (máximo 7)."
+    },
+    {
+      "ticker": "JASC11",
+      "nome": "JASC RENDA FII RL",
+      "setor": "Varejo e renda urbana",
+      "etapa": "precos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Cotação de 2026-12-15 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "JPPA11",
@@ -1889,7 +1905,7 @@
       "setor": "Híbrido",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-14 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-14 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "LVBI11",
@@ -1897,7 +1913,7 @@
       "setor": "Logística",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-14 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-14 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "OUJP11",
@@ -1905,7 +1921,7 @@
       "setor": "Papel (CRI)",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-11 (B3 (boletim diário)), 11 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-11 (B3 (boletim diário)), 12 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "PMFO11",
@@ -1913,7 +1929,7 @@
       "setor": "Fundo de fundos",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 25 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 26 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "PNRC11",
@@ -1980,12 +1996,20 @@
       "motivo": "Sem preço diário da B3 (histórico com 21 pregões, mínimo 21; fundo fora do histórico)."
     },
     {
+      "ticker": "TRNT11",
+      "nome": "TORRE NORTE FII",
+      "setor": "Escritórios",
+      "etapa": "precos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Cotação de 2026-12-15 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+    },
+    {
       "ticker": "VCRR11",
       "nome": "PATRIA RENDA RESIDENCIAL FII RESPONSABILIDADE LIMITADA I",
       "setor": "Logística",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-14 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-14 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "VERE11",
@@ -2025,7 +2049,7 @@
       "setor": "Papel (CRI)",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-10 (B3 (boletim diário)), 12 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-10 (B3 (boletim diário)), 13 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "XPIN11",
@@ -2340,14 +2364,6 @@
       "motivo": "imóveis 0%, recebíveis 0%, cotas 17%"
     },
     {
-      "ticker": "ERPA11",
-      "nome": "EUROPA 105 FII",
-      "setor": "Híbrido",
-      "etapa": "tijolo",
-      "codigo": "liquidez_baixa",
-      "motivo": "volume mediano de R$ 115 por dia (mínimo 300.000)"
-    },
-    {
       "ticker": "EURO11",
       "nome": "F.I.I EUROPAR RESPONSABILIDADE LIMITADA",
       "setor": "Logística",
@@ -2578,14 +2594,6 @@
       "etapa": "classificacao",
       "codigo": "fundo_de_fundos",
       "motivo": "imóveis 0%, recebíveis 16%, cotas 78%"
-    },
-    {
-      "ticker": "JASC11",
-      "nome": "JASC RENDA FII RL",
-      "setor": "Varejo e renda urbana",
-      "etapa": "tijolo",
-      "codigo": "liquidez_baixa",
-      "motivo": "volume mediano de R$ 0 por dia (mínimo 300.000)"
     },
     {
       "ticker": "JCCJ11",
@@ -2978,14 +2986,6 @@
       "etapa": "classificacao",
       "codigo": "misto",
       "motivo": "imóveis 23%, recebíveis 44%, cotas 32%"
-    },
-    {
-      "ticker": "TRNT11",
-      "nome": "TORRE NORTE FII",
-      "setor": "Escritórios",
-      "etapa": "tijolo",
-      "codigo": "liquidez_baixa",
-      "motivo": "volume mediano de R$ 1.266 por dia (mínimo 300.000)"
     },
     {
       "ticker": "TRXB11",
