@@ -3,16 +3,16 @@
   "acessoRestrito": false,
   "instagram": null,
   "versaoMetodologia": "1.1.0",
-  "geradoEm": "2026-12-22T17:46:58.380Z",
-  "dataExecucao": "2026-12-22",
-  "ultimoPregao": "2026-12-21",
+  "geradoEm": "2026-12-23T07:50:51.587Z",
+  "dataExecucao": "2026-12-23",
+  "ultimoPregao": "2026-12-22",
   "pastaAuditoria": "auditoria/top15-etfs/2026-12-01",
-  "hashResultado": "5d163e676755d91a6e0aa54a4cfe1d8dbac4e88f0ab66b108e2c5e044b535235",
-  "hashInsumos": "053a156d8251d33348b265969a8422ea192e89de59cd9ba72596ace5c6963a87",
+  "hashResultado": "5b5ad0bcccfe53a57fd275005091bf17ccc9bb54ba2bba7a32e764e63ca2a324",
+  "hashInsumos": "ad2519181939c8c5587e45f7e1ef60a8aaee32ab323ad845657a360c749650ac",
   "hashConfig": "98044bf1f49cd6fcf5e6bcfeef3e4ed62efc9c988f74fe7d828edf80a7d4e652",
   "tamanhoDaLista": 15,
-  "universo": 275,
-  "elegiveis": 97,
+  "universo": 277,
+  "elegiveis": 96,
   "aviso": "Não é recomendação de investimento. “Mais negociado” significa apenas maior volume financeiro diário (mediana dos últimos 21 pregões): é liquidez, e não indica qualidade, custo baixo, bom momento de compra nem adequação ao seu perfil. Cada ETF tem taxa de administração, índice, risco e tributação próprios; leia o regulamento e a lâmina antes de investir. Os números vêm do Boletim de Preços da B3, são do passado e podem conter erros. Rentabilidade passada não garante rentabilidade futura. Converse com um profissional certificado antes de investir.",
   "parametros": {
     "tamanhoDaLista": 15,
@@ -30,11 +30,11 @@
       "nome": "iShares Ibovespa",
       "categoria": "Bolsa brasileira",
       "volumeMediano": 729953757,
-      "volumeMedio": 845697062,
+      "volumeMedio": 845069869,
       "diasNegociados": 21,
-      "cotacao": 165,
-      "dataCotacao": "2026-12-21",
-      "variacao3m": -9.6,
+      "cotacao": 163.16,
+      "dataCotacao": "2026-12-22",
+      "variacao3m": -11.3,
       "posicaoGeral": 1
     },
     {
@@ -42,46 +42,46 @@
       "nome": "iShares BM&FBOVESPA Small Cap Index Fund",
       "categoria": "Bolsa brasileira",
       "volumeMediano": 302177118,
-      "volumeMedio": 377338747,
+      "volumeMedio": 371301168,
       "diasNegociados": 21,
-      "cotacao": 100.51,
-      "dataCotacao": "2026-12-21",
-      "variacao3m": -8.4,
+      "cotacao": 98.83,
+      "dataCotacao": "2026-12-22",
+      "variacao3m": -11.8,
       "posicaoGeral": 2
     },
     {
       "ticker": "IVVB11",
       "nome": "iShares S&P 500",
       "categoria": "Bolsa exterior",
-      "volumeMediano": 134648448,
-      "volumeMedio": 144541119,
+      "volumeMediano": 129889512,
+      "volumeMedio": 141980689,
       "diasNegociados": 21,
-      "cotacao": 468.55,
-      "dataCotacao": "2026-12-21",
-      "variacao3m": 5.6,
+      "cotacao": 467.93,
+      "dataCotacao": "2026-12-22",
+      "variacao3m": 4.7,
       "posicaoGeral": 3
     },
     {
       "ticker": "BOVV11",
       "nome": "IT Now Ibovespa",
       "categoria": "Bolsa brasileira",
-      "volumeMediano": 117699565,
-      "volumeMedio": 156366755,
+      "volumeMediano": 128539795,
+      "volumeMedio": 164690898,
       "diasNegociados": 21,
-      "cotacao": 173.12,
-      "dataCotacao": "2026-12-21",
-      "variacao3m": -9.6,
+      "cotacao": 171.73,
+      "dataCotacao": "2026-12-22",
+      "variacao3m": -10.9,
       "posicaoGeral": 4
     },
     {
       "ticker": "LFTB11",
       "nome": "Investo ETF Marketvector Brazil Treasury 760 Day Target Duration",
       "categoria": "Renda fixa",
-      "volumeMediano": 60262054,
-      "volumeMedio": 66781432,
+      "volumeMediano": 58908225,
+      "volumeMedio": 62969788,
       "diasNegociados": 21,
-      "cotacao": 130.84,
-      "dataCotacao": "2026-12-21",
+      "cotacao": 130.95,
+      "dataCotacao": "2026-12-22",
       "variacao3m": 3.1,
       "posicaoGeral": 5
     },
@@ -89,71 +89,71 @@
       "ticker": "SPXR11",
       "nome": "It Now S&P 500 Futures Quanto BRL",
       "categoria": "Bolsa exterior",
-      "volumeMediano": 45529307,
-      "volumeMedio": 53950139,
+      "volumeMediano": 44654466,
+      "volumeMedio": 48129008,
       "diasNegociados": 21,
-      "cotacao": 73.78,
-      "dataCotacao": "2026-12-21",
-      "variacao3m": -2.2,
+      "cotacao": 73.23,
+      "dataCotacao": "2026-12-22",
+      "variacao3m": -4.5,
       "posicaoGeral": 6
-    },
-    {
-      "ticker": "NASD11",
-      "nome": "Trend ETF Nasdaq 100",
-      "categoria": "Bolsa exterior",
-      "volumeMediano": 37114195,
-      "volumeMedio": 42357165,
-      "diasNegociados": 21,
-      "cotacao": 21.89,
-      "dataCotacao": "2026-12-21",
-      "variacao3m": 3.1,
-      "posicaoGeral": 7
     },
     {
       "ticker": "DIVO11",
       "nome": "IT NOW IDIV",
       "categoria": "Bolsa brasileira",
-      "volumeMediano": 31764598,
-      "volumeMedio": 40780075,
+      "volumeMediano": 34512012,
+      "volumeMedio": 41160142,
       "diasNegociados": 21,
-      "cotacao": 120.27,
-      "dataCotacao": "2026-12-21",
-      "variacao3m": -9,
-      "posicaoGeral": 8
+      "cotacao": 119.13,
+      "dataCotacao": "2026-12-22",
+      "variacao3m": -10.4,
+      "posicaoGeral": 7
     },
     {
-      "ticker": "GOLD11",
-      "nome": "Gold - Trend ETF LBMA Ouro",
-      "categoria": "Ouro, dólar e commodities",
-      "volumeMediano": 28143337,
-      "volumeMedio": 29436373,
+      "ticker": "NASD11",
+      "nome": "Trend ETF Nasdaq 100",
+      "categoria": "Bolsa exterior",
+      "volumeMediano": 34000184,
+      "volumeMedio": 39356910,
       "diasNegociados": 21,
-      "cotacao": 21.14,
-      "dataCotacao": "2026-12-21",
-      "variacao3m": -9.6,
-      "posicaoGeral": 9
+      "cotacao": 21.69,
+      "dataCotacao": "2026-12-22",
+      "variacao3m": 0.4,
+      "posicaoGeral": 8
     },
     {
       "ticker": "SPXI11",
       "nome": "It Now S&P500 TRN",
       "categoria": "Bolsa exterior",
       "volumeMediano": 25326663,
-      "volumeMedio": 28109178,
+      "volumeMedio": 27273695,
       "diasNegociados": 21,
-      "cotacao": 56.98,
-      "dataCotacao": "2026-12-21",
-      "variacao3m": 5.4,
+      "cotacao": 56.85,
+      "dataCotacao": "2026-12-22",
+      "variacao3m": 4.6,
+      "posicaoGeral": 9
+    },
+    {
+      "ticker": "GOLD11",
+      "nome": "Gold - Trend ETF LBMA Ouro",
+      "categoria": "Ouro, dólar e commodities",
+      "volumeMediano": 25135892,
+      "volumeMedio": 28604588,
+      "diasNegociados": 21,
+      "cotacao": 21.07,
+      "dataCotacao": "2026-12-22",
+      "variacao3m": -8.4,
       "posicaoGeral": 10
     },
     {
       "ticker": "LFTS11",
       "nome": "Investo Teva Tesouro Selic ETF",
       "categoria": "Renda fixa",
-      "volumeMediano": 20463582,
-      "volumeMedio": 22551125,
+      "volumeMediano": 20168772,
+      "volumeMedio": 21877447,
       "diasNegociados": 21,
-      "cotacao": 164.98,
-      "dataCotacao": "2026-12-21",
+      "cotacao": 165.07,
+      "dataCotacao": "2026-12-22",
       "variacao3m": 3.1,
       "posicaoGeral": 11
     },
@@ -162,10 +162,10 @@
       "nome": "Trend ETF Teva ITBR SELIC Target 760",
       "categoria": "Renda fixa",
       "volumeMediano": 18392536,
-      "volumeMedio": 18104825,
+      "volumeMedio": 18016906,
       "diasNegociados": 21,
       "cotacao": 27.5,
-      "dataCotacao": "2026-12-21",
+      "dataCotacao": "2026-12-22",
       "variacao3m": 3.2,
       "posicaoGeral": 12
     },
@@ -174,35 +174,35 @@
       "nome": "IT Now IMA-B5 P2",
       "categoria": "Renda fixa",
       "volumeMediano": 17812658,
-      "volumeMedio": 31123336,
+      "volumeMedio": 21540196,
       "diasNegociados": 21,
-      "cotacao": 117.23,
-      "dataCotacao": "2026-12-21",
-      "variacao3m": 4.2,
+      "cotacao": 117.35,
+      "dataCotacao": "2026-12-22",
+      "variacao3m": 4.3,
       "posicaoGeral": 13
     },
     {
       "ticker": "HASH11",
       "nome": "Hashdex Nasdaq Crypto Index",
       "categoria": "Cripto",
-      "volumeMediano": 15455991,
-      "volumeMedio": 19258091,
+      "volumeMediano": 15634423,
+      "volumeMedio": 19552641,
       "diasNegociados": 21,
-      "cotacao": 33.64,
-      "dataCotacao": "2026-12-21",
-      "variacao3m": -38.6,
+      "cotacao": 35.2,
+      "dataCotacao": "2026-12-22",
+      "variacao3m": -39.2,
       "posicaoGeral": 14
     },
     {
-      "ticker": "BITH11",
-      "nome": "Hashdex Nasdaq Bitcoin Reference Rate",
-      "categoria": "Cripto",
-      "volumeMediano": 13042514,
-      "volumeMedio": 18200495,
+      "ticker": "AUPO11",
+      "nome": "BTG Pactual Teva AUVP ITBR Liquidez",
+      "categoria": "Renda fixa",
+      "volumeMediano": 12767811,
+      "volumeMedio": 13083864,
       "diasNegociados": 21,
-      "cotacao": 56.76,
-      "dataCotacao": "2026-12-21",
-      "variacao3m": -39.6,
+      "cotacao": 114.01,
+      "dataCotacao": "2026-12-22",
+      "variacao3m": 3.2,
       "posicaoGeral": 15
     }
   ],
@@ -213,11 +213,11 @@
         "nome": "iShares Ibovespa",
         "categoria": "Bolsa brasileira",
         "volumeMediano": 729953757,
-        "volumeMedio": 845697062,
+        "volumeMedio": 845069869,
         "diasNegociados": 21,
-        "cotacao": 165,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -9.6,
+        "cotacao": 163.16,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -11.3,
         "posicaoGeral": 1,
         "posicaoNaCategoria": 1
       },
@@ -226,11 +226,11 @@
         "nome": "iShares BM&FBOVESPA Small Cap Index Fund",
         "categoria": "Bolsa brasileira",
         "volumeMediano": 302177118,
-        "volumeMedio": 377338747,
+        "volumeMedio": 371301168,
         "diasNegociados": 21,
-        "cotacao": 100.51,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -8.4,
+        "cotacao": 98.83,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -11.8,
         "posicaoGeral": 2,
         "posicaoNaCategoria": 2
       },
@@ -238,12 +238,12 @@
         "ticker": "BOVV11",
         "nome": "IT Now Ibovespa",
         "categoria": "Bolsa brasileira",
-        "volumeMediano": 117699565,
-        "volumeMedio": 156366755,
+        "volumeMediano": 128539795,
+        "volumeMedio": 164690898,
         "diasNegociados": 21,
-        "cotacao": 173.12,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -9.6,
+        "cotacao": 171.73,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -10.9,
         "posicaoGeral": 4,
         "posicaoNaCategoria": 3
       },
@@ -251,25 +251,25 @@
         "ticker": "DIVO11",
         "nome": "IT NOW IDIV",
         "categoria": "Bolsa brasileira",
-        "volumeMediano": 31764598,
-        "volumeMedio": 40780075,
+        "volumeMediano": 34512012,
+        "volumeMedio": 41160142,
         "diasNegociados": 21,
-        "cotacao": 120.27,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -9,
-        "posicaoGeral": 8,
+        "cotacao": 119.13,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -10.4,
+        "posicaoGeral": 7,
         "posicaoNaCategoria": 4
       },
       {
         "ticker": "UTLL11",
         "nome": "Investo B3 Utilidade Publica",
         "categoria": "Bolsa brasileira",
-        "volumeMediano": 10857166,
-        "volumeMedio": 13506672,
+        "volumeMediano": 11574663,
+        "volumeMedio": 13797765,
         "diasNegociados": 21,
-        "cotacao": 121.66,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -2,
+        "cotacao": 119.85,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -5,
         "posicaoGeral": 18,
         "posicaoNaCategoria": 5
       }
@@ -279,12 +279,12 @@
         "ticker": "IVVB11",
         "nome": "iShares S&P 500",
         "categoria": "Bolsa exterior",
-        "volumeMediano": 134648448,
-        "volumeMedio": 144541119,
+        "volumeMediano": 129889512,
+        "volumeMedio": 141980689,
         "diasNegociados": 21,
-        "cotacao": 468.55,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": 5.6,
+        "cotacao": 467.93,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": 4.7,
         "posicaoGeral": 3,
         "posicaoNaCategoria": 1
       },
@@ -292,12 +292,12 @@
         "ticker": "SPXR11",
         "nome": "It Now S&P 500 Futures Quanto BRL",
         "categoria": "Bolsa exterior",
-        "volumeMediano": 45529307,
-        "volumeMedio": 53950139,
+        "volumeMediano": 44654466,
+        "volumeMedio": 48129008,
         "diasNegociados": 21,
-        "cotacao": 73.78,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -2.2,
+        "cotacao": 73.23,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -4.5,
         "posicaoGeral": 6,
         "posicaoNaCategoria": 2
       },
@@ -305,13 +305,13 @@
         "ticker": "NASD11",
         "nome": "Trend ETF Nasdaq 100",
         "categoria": "Bolsa exterior",
-        "volumeMediano": 37114195,
-        "volumeMedio": 42357165,
+        "volumeMediano": 34000184,
+        "volumeMedio": 39356910,
         "diasNegociados": 21,
-        "cotacao": 21.89,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": 3.1,
-        "posicaoGeral": 7,
+        "cotacao": 21.69,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": 0.4,
+        "posicaoGeral": 8,
         "posicaoNaCategoria": 3
       },
       {
@@ -319,25 +319,25 @@
         "nome": "It Now S&P500 TRN",
         "categoria": "Bolsa exterior",
         "volumeMediano": 25326663,
-        "volumeMedio": 28109178,
+        "volumeMedio": 27273695,
         "diasNegociados": 21,
-        "cotacao": 56.98,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": 5.4,
-        "posicaoGeral": 10,
+        "cotacao": 56.85,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": 4.6,
+        "posicaoGeral": 9,
         "posicaoNaCategoria": 4
       },
       {
         "ticker": "WRLD11",
         "nome": "Investo FTSE Global Equities ETF",
         "categoria": "Bolsa exterior",
-        "volumeMediano": 7944947,
-        "volumeMedio": 12400470,
+        "volumeMediano": 7413283,
+        "volumeMedio": 11761266,
         "diasNegociados": 21,
-        "cotacao": 153.37,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": 3.9,
-        "posicaoGeral": 22,
+        "cotacao": 153,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": 2.7,
+        "posicaoGeral": 23,
         "posicaoNaCategoria": 5
       }
     ],
@@ -346,11 +346,11 @@
         "ticker": "LFTB11",
         "nome": "Investo ETF Marketvector Brazil Treasury 760 Day Target Duration",
         "categoria": "Renda fixa",
-        "volumeMediano": 60262054,
-        "volumeMedio": 66781432,
+        "volumeMediano": 58908225,
+        "volumeMedio": 62969788,
         "diasNegociados": 21,
-        "cotacao": 130.84,
-        "dataCotacao": "2026-12-21",
+        "cotacao": 130.95,
+        "dataCotacao": "2026-12-22",
         "variacao3m": 3.1,
         "posicaoGeral": 5,
         "posicaoNaCategoria": 1
@@ -359,11 +359,11 @@
         "ticker": "LFTS11",
         "nome": "Investo Teva Tesouro Selic ETF",
         "categoria": "Renda fixa",
-        "volumeMediano": 20463582,
-        "volumeMedio": 22551125,
+        "volumeMediano": 20168772,
+        "volumeMedio": 21877447,
         "diasNegociados": 21,
-        "cotacao": 164.98,
-        "dataCotacao": "2026-12-21",
+        "cotacao": 165.07,
+        "dataCotacao": "2026-12-22",
         "variacao3m": 3.1,
         "posicaoGeral": 11,
         "posicaoNaCategoria": 2
@@ -373,10 +373,10 @@
         "nome": "Trend ETF Teva ITBR SELIC Target 760",
         "categoria": "Renda fixa",
         "volumeMediano": 18392536,
-        "volumeMedio": 18104825,
+        "volumeMedio": 18016906,
         "diasNegociados": 21,
         "cotacao": 27.5,
-        "dataCotacao": "2026-12-21",
+        "dataCotacao": "2026-12-22",
         "variacao3m": 3.2,
         "posicaoGeral": 12,
         "posicaoNaCategoria": 3
@@ -386,11 +386,11 @@
         "nome": "IT Now IMA-B5 P2",
         "categoria": "Renda fixa",
         "volumeMediano": 17812658,
-        "volumeMedio": 31123336,
+        "volumeMedio": 21540196,
         "diasNegociados": 21,
-        "cotacao": 117.23,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": 4.2,
+        "cotacao": 117.35,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": 4.3,
         "posicaoGeral": 13,
         "posicaoNaCategoria": 4
       },
@@ -399,12 +399,12 @@
         "nome": "BTG Pactual Teva AUVP ITBR Liquidez",
         "categoria": "Renda fixa",
         "volumeMediano": 12767811,
-        "volumeMedio": 12985420,
+        "volumeMedio": 13083864,
         "diasNegociados": 21,
-        "cotacao": 114.02,
-        "dataCotacao": "2026-12-21",
+        "cotacao": 114.01,
+        "dataCotacao": "2026-12-22",
         "variacao3m": 3.2,
-        "posicaoGeral": 16,
+        "posicaoGeral": 15,
         "posicaoNaCategoria": 5
       }
     ],
@@ -413,38 +413,38 @@
         "ticker": "GOLD11",
         "nome": "Gold - Trend ETF LBMA Ouro",
         "categoria": "Ouro, dólar e commodities",
-        "volumeMediano": 28143337,
-        "volumeMedio": 29436373,
+        "volumeMediano": 25135892,
+        "volumeMedio": 28604588,
         "diasNegociados": 21,
-        "cotacao": 21.14,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -9.6,
-        "posicaoGeral": 9,
+        "cotacao": 21.07,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -8.4,
+        "posicaoGeral": 10,
         "posicaoNaCategoria": 1
       },
       {
         "ticker": "GOLX11",
         "nome": "Trend ETF B3 Ouro",
         "categoria": "Ouro, dólar e commodities",
-        "volumeMediano": 9471500,
-        "volumeMedio": 10595717,
+        "volumeMediano": 8920120,
+        "volumeMedio": 10108755,
         "diasNegociados": 21,
-        "cotacao": 43.85,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -15.9,
-        "posicaoGeral": 20,
+        "cotacao": 43.63,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -15.7,
+        "posicaoGeral": 21,
         "posicaoNaCategoria": 2
       },
       {
         "ticker": "DOLA11",
         "nome": "BB ETF Indice Futuro De Dolar S&P/B3",
         "categoria": "Ouro, dólar e commodities",
-        "volumeMediano": 7570053,
-        "volumeMedio": 9890061,
+        "volumeMediano": 7401076,
+        "volumeMedio": 8813782,
         "diasNegociados": 21,
-        "cotacao": 11.35,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": 10.7,
+        "cotacao": 11.39,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": 12.2,
         "posicaoGeral": 24,
         "posicaoNaCategoria": 3
       },
@@ -452,26 +452,26 @@
         "ticker": "DOLX11",
         "nome": "Trend ETF S&P/B3 Dollar",
         "categoria": "Ouro, dólar e commodities",
-        "volumeMediano": 3028071,
-        "volumeMedio": 6334843,
+        "volumeMediano": 2801266,
+        "volumeMedio": 5686392,
         "diasNegociados": 21,
-        "cotacao": 52.89,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": 10.4,
-        "posicaoGeral": 44,
+        "cotacao": 53,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": 11.6,
+        "posicaoGeral": 43,
         "posicaoNaCategoria": 4
       },
       {
         "ticker": "GOLB11",
         "nome": "BTG Pactual Futuro de Ouro B3",
         "categoria": "Ouro, dólar e commodities",
-        "volumeMediano": 2992663,
-        "volumeMedio": 4087273,
+        "volumeMediano": 2514290,
+        "volumeMedio": 4006530,
         "diasNegociados": 21,
-        "cotacao": 93.31,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -15.7,
-        "posicaoGeral": 45,
+        "cotacao": 92.49,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -15.9,
+        "posicaoGeral": 46,
         "posicaoNaCategoria": 5
       }
     ],
@@ -480,12 +480,12 @@
         "ticker": "HASH11",
         "nome": "Hashdex Nasdaq Crypto Index",
         "categoria": "Cripto",
-        "volumeMediano": 15455991,
-        "volumeMedio": 19258091,
+        "volumeMediano": 15634423,
+        "volumeMedio": 19552641,
         "diasNegociados": 21,
-        "cotacao": 33.64,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -38.6,
+        "cotacao": 35.2,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -39.2,
         "posicaoGeral": 14,
         "posicaoNaCategoria": 1
       },
@@ -493,52 +493,52 @@
         "ticker": "BITH11",
         "nome": "Hashdex Nasdaq Bitcoin Reference Rate",
         "categoria": "Cripto",
-        "volumeMediano": 13042514,
-        "volumeMedio": 18200495,
+        "volumeMediano": 12385012,
+        "volumeMedio": 17665319,
         "diasNegociados": 21,
-        "cotacao": 56.76,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -39.6,
-        "posicaoGeral": 15,
+        "cotacao": 59.85,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -40.1,
+        "posicaoGeral": 17,
         "posicaoNaCategoria": 2
       },
       {
         "ticker": "ETHE11",
         "nome": "HASHDEX NASDAQ ETHEREUM REFERENCE PRICE ETF",
         "categoria": "Cripto",
-        "volumeMediano": 4438946,
-        "volumeMedio": 5279032,
+        "volumeMediano": 4257050,
+        "volumeMedio": 5151953,
         "diasNegociados": 21,
-        "cotacao": 23.83,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -39.6,
+        "cotacao": 24.87,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -39.1,
         "posicaoGeral": 36,
         "posicaoNaCategoria": 3
-      },
-      {
-        "ticker": "QBTC11",
-        "nome": "QR CME CF Bitcoin Reference Rate",
-        "categoria": "Cripto",
-        "volumeMediano": 4057879,
-        "volumeMedio": 5090351,
-        "diasNegociados": 21,
-        "cotacao": 15.38,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -39.1,
-        "posicaoGeral": 38,
-        "posicaoNaCategoria": 4
       },
       {
         "ticker": "COIN11",
         "nome": "Buena Vista Neos Bitcoin High Income Etf",
         "categoria": "Cripto",
-        "volumeMediano": 3167382,
-        "volumeMedio": 4130267,
+        "volumeMediano": 3058749,
+        "volumeMedio": 3920571,
         "diasNegociados": 21,
-        "cotacao": 25.49,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -42.1,
-        "posicaoGeral": 42,
+        "cotacao": 26.78,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -41.9,
+        "posicaoGeral": 39,
+        "posicaoNaCategoria": 4
+      },
+      {
+        "ticker": "QBTC11",
+        "nome": "QR CME CF Bitcoin Reference Rate",
+        "categoria": "Cripto",
+        "volumeMediano": 3043995,
+        "volumeMedio": 4935648,
+        "diasNegociados": 21,
+        "cotacao": 16.16,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -39.4,
+        "posicaoGeral": 40,
         "posicaoNaCategoria": 5
       }
     ],
@@ -547,13 +547,13 @@
         "ticker": "RVDI11",
         "nome": "INVESTO B3 MARKET NEUTRAL",
         "categoria": "Outros",
-        "volumeMediano": 5115312,
-        "volumeMedio": 4495960,
+        "volumeMediano": 5092568,
+        "volumeMedio": 4020026,
         "diasNegociados": 21,
-        "cotacao": 51.68,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": 3.4,
-        "posicaoGeral": 31,
+        "cotacao": 51.87,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": 3.8,
+        "posicaoGeral": 29,
         "posicaoNaCategoria": 1
       },
       {
@@ -561,11 +561,11 @@
         "nome": "Trend ETF Bloomberg US 3000 Technology",
         "categoria": "Outros",
         "volumeMediano": 4459465,
-        "volumeMedio": 4790892,
+        "volumeMedio": 5112792,
         "diasNegociados": 21,
-        "cotacao": 29.28,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -1.7,
+        "cotacao": 28.71,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -5.6,
         "posicaoGeral": 35,
         "posicaoNaCategoria": 2
       },
@@ -574,36 +574,36 @@
         "nome": "IT Now IFNC",
         "categoria": "Outros",
         "volumeMediano": 3660280,
-        "volumeMedio": 9320940,
+        "volumeMedio": 9580096,
         "diasNegociados": 21,
-        "cotacao": 161.71,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -15.1,
-        "posicaoGeral": 39,
+        "cotacao": 159.68,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -17.5,
+        "posicaoGeral": 38,
         "posicaoNaCategoria": 3
       },
       {
         "ticker": "HODL11",
         "nome": "Investo Etf Marketvector Bitcoin Benchmark",
         "categoria": "Outros",
-        "volumeMediano": 3488366,
-        "volumeMedio": 4606673,
+        "volumeMediano": 2854154,
+        "volumeMedio": 4451095,
         "diasNegociados": 21,
-        "cotacao": 42.46,
-        "dataCotacao": "2026-12-21",
-        "variacao3m": -39.5,
-        "posicaoGeral": 40,
+        "cotacao": 44.68,
+        "dataCotacao": "2026-12-22",
+        "variacao3m": -39.8,
+        "posicaoGeral": 42,
         "posicaoNaCategoria": 4
       },
       {
         "ticker": "MUND11",
         "nome": "Investo FTSE Global All Cap",
         "categoria": "Outros",
-        "volumeMediano": 2491691,
-        "volumeMedio": 2740735,
+        "volumeMediano": 2487365,
+        "volumeMedio": 2699368,
         "diasNegociados": 21,
-        "cotacao": 103.42,
-        "dataCotacao": "2026-12-21",
+        "cotacao": 103.18,
+        "dataCotacao": "2026-12-22",
         "variacao3m": null,
         "posicaoGeral": 47,
         "posicaoNaCategoria": 5
@@ -623,7 +623,7 @@
       "nome": "Galapagos Teva ITBR Tesouro IPCA 10 Anos",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 12.544 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 12.935 por dia (mínimo 500.000)."
     },
     {
       "ticker": "3PRE11",
@@ -644,14 +644,14 @@
       "nome": "Agri BB ETF Iagro FFS B3",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 7.190 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 8.772 por dia (mínimo 500.000)."
     },
     {
       "ticker": "ALUG11",
       "nome": "Investo MSCI US Real Estate ETF",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 220.100 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 217.491 por dia (mínimo 500.000)."
     },
     {
       "ticker": "AMAB11",
@@ -665,14 +665,14 @@
       "nome": "BTG Pactual Teva ITBR IPCA Rendimento",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 474.592 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 496.281 por dia (mínimo 500.000)."
     },
     {
       "ticker": "ARGE11",
       "nome": "Investo Argentina",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 48.924 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 51.841 por dia (mínimo 500.000)."
     },
     {
       "ticker": "AURO11",
@@ -686,7 +686,7 @@
       "nome": "It Now Ibovespa B3 BR+",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 2.806 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 4.192 por dia (mínimo 500.000)."
     },
     {
       "ticker": "B5MB11",
@@ -696,60 +696,67 @@
       "motivo": "Volume mediano de R$ 291.700 por dia (mínimo 500.000)."
     },
     {
+      "ticker": "BANX11",
+      "nome": "TREND ETF IDEX LETRAS FINANCEIRAS S",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 1 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
       "ticker": "BBOI11",
       "nome": "BB ETF Indice Futuro de Boi Gordo B3",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 80.675 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 78.819 por dia (mínimo 500.000)."
     },
     {
       "ticker": "BBSD11",
       "nome": "BB ETF S&P Dividendos Brasil",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 7.214 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 6.030 por dia (mínimo 500.000)."
     },
     {
       "ticker": "BCIC11",
       "nome": "B Index Morningstar Setores Ciclicos Brasil",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 12.493 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 12.389 por dia (mínimo 500.000)."
     },
     {
       "ticker": "BDAP11",
       "nome": "BB ETF Indice DAP5 B3",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 15.402 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 15.341 por dia (mínimo 500.000)."
     },
     {
       "ticker": "BDEF11",
       "nome": "B Index Morningstar Setores Defensivos Brasil",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 26.069 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 25.974 por dia (mínimo 500.000)."
     },
     {
       "ticker": "BDEV11",
       "nome": "B-Index ETF B3 Brasil Setores Estrategicos",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 13.155 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 13.984 por dia (mínimo 500.000)."
     },
     {
       "ticker": "BDOM11",
       "nome": "Investo Marketvector Brazil Domestic Exposure ETF",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 2.732 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 2.349 por dia (mínimo 500.000)."
     },
     {
       "ticker": "BEST11",
       "nome": "Investo Brazil Besst Quality",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 397.684 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 316.393 por dia (mínimo 500.000)."
     },
     {
       "ticker": "BIDB11",
@@ -763,7 +770,7 @@
       "nome": "BB ETF IMA-B",
       "categoria": "Outros",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "BITC11",
@@ -798,7 +805,7 @@
       "nome": "Investo Brasil Bancos B3",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 33.683 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 36.064 por dia (mínimo 500.000)."
     },
     {
       "ticker": "BOVS11",
@@ -812,7 +819,7 @@
       "nome": "B-Index ETF IRF-M P2",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 120.223 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 120.025 por dia (mínimo 500.000)."
     },
     {
       "ticker": "BRAZ11",
@@ -840,7 +847,7 @@
       "nome": "Btg Pactual Teva Iabr Selector",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 19.644 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 17.906 por dia (mínimo 500.000)."
     },
     {
       "ticker": "BTAL11",
@@ -861,28 +868,28 @@
       "nome": "Investo Constancia Fatores Defensividade",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 4.820 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 5.376 por dia (mínimo 500.000)."
     },
     {
       "ticker": "BXPO11",
       "nome": "Investo Marketvector Brazil Global Exposure ETF",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 22.754 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 21.373 por dia (mínimo 500.000)."
     },
     {
       "ticker": "BZEQ11",
       "nome": "BTG Pactual Reference MSCI Brazil 25/50",
       "categoria": "Bolsa brasileira",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 76.136 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 41.179 por dia (mínimo 500.000)."
     },
     {
       "ticker": "CASA11",
       "nome": "Buena Vista Vi",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 63.822 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 61.318 por dia (mínimo 500.000)."
     },
     {
       "ticker": "CLOB11",
@@ -896,14 +903,14 @@
       "nome": "BTG Pactual Teva Acoes Commodities Brasil",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 48.386 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 43.633 por dia (mínimo 500.000)."
     },
     {
       "ticker": "CORN11",
       "nome": "BB ETF Indice Futuro de Milho B3",
       "categoria": "Ouro, dólar e commodities",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 19.631 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 19.546 por dia (mínimo 500.000)."
     },
     {
       "ticker": "CRPT11",
@@ -917,7 +924,7 @@
       "nome": "TREND ETF IDEX CDI CORE ESG",
       "categoria": "Outros",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "DEFI11",
@@ -935,24 +942,24 @@
     },
     {
       "ticker": "DORO11",
-      "nome": "BB ETF OURO CI",
+      "nome": "BB ETF Indice Futuro de Ouro B3",
       "categoria": "Outros",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 1 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "DVER11",
       "nome": "BB ETF Indice Diversidade B3 Investimento Sustentavel",
       "categoria": "Bolsa brasileira",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 74.700 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 67.101 por dia (mínimo 500.000)."
     },
     {
       "ticker": "EBIT11",
       "nome": "Empiricus Teva Bitcoin",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 2.805 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 2.626 por dia (mínimo 500.000)."
     },
     {
       "ticker": "ECOO11",
@@ -973,7 +980,7 @@
       "nome": "Safra ETF Mulheres na Lideranca",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 16.285 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 10.074 por dia (mínimo 500.000)."
     },
     {
       "ticker": "ESGB11",
@@ -981,6 +988,13 @@
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
       "motivo": "Volume mediano de R$ 2.036 por dia (mínimo 500.000)."
+    },
+    {
+      "ticker": "ETHY11",
+      "nome": "Buena Vista Dex Vettafi Neos Ethereum High Income",
+      "categoria": "Cripto",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 461.776 por dia (mínimo 500.000)."
     },
     {
       "ticker": "EUAT11",
@@ -1001,7 +1015,7 @@
       "nome": "Fundo Desenvolvimento Espirito Santo- FUNDES Cotas",
       "categoria": "Outros",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "FDIV11",
@@ -1015,7 +1029,7 @@
       "nome": "BB ETF Renda Fixa Pre Indice Futuro de Taxas de Juros S&P/B3",
       "categoria": "Renda fixa",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 130.887 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 104.518 por dia (mínimo 500.000)."
     },
     {
       "ticker": "FIXX11",
@@ -1029,14 +1043,14 @@
       "nome": "Galapagos FTSE Global Equity All Cap Teva ITBR Tesouro Selic IPCA 2080",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 45.107 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 39.863 por dia (mínimo 500.000)."
     },
     {
       "ticker": "FOMO11",
       "nome": "Hashdex Momentum FI",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 6.537 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 5.883 por dia (mínimo 500.000)."
     },
     {
       "ticker": "FSPE11",
@@ -1050,14 +1064,14 @@
       "nome": "Galapagos SP 500 Teva ITBR Tesouro Selic IPCA 2080",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 55.599 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 37.429 por dia (mínimo 500.000)."
     },
     {
       "ticker": "FSRF11",
       "nome": "Fiset Fl Ref Pfd",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.510 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 1.670 por dia (mínimo 500.000)."
     },
     {
       "ticker": "FSTU11",
@@ -1085,7 +1099,7 @@
       "nome": "Buena Vista Dex Neos International High Income",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 33.562 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 32.208 por dia (mínimo 500.000)."
     },
     {
       "ticker": "GENB11",
@@ -1099,28 +1113,28 @@
       "nome": "Genial Teva Debentures DI Quality High Beta",
       "categoria": "Renda fixa",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 8.135 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 4.354 por dia (mínimo 500.000)."
     },
     {
       "ticker": "GLDI11",
       "nome": "IT Now Gold BRL",
       "categoria": "Ouro, dólar e commodities",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 140.197 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 134.352 por dia (mínimo 500.000)."
     },
     {
       "ticker": "GLDX11",
       "nome": "Investo ETF Solactive Gold Spot Index",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 234.733 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 194.074 por dia (mínimo 500.000)."
     },
     {
       "ticker": "GLMP11",
       "nome": "Galapagos Teva Acoes Energia Limpa IS ESG",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 4.167 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 4.066 por dia (mínimo 500.000)."
     },
     {
       "ticker": "GOAT11",
@@ -1141,28 +1155,28 @@
       "nome": "Galapagos FTSE Global Equities Ex US",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 171.165 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 170.387 por dia (mínimo 500.000)."
     },
     {
       "ticker": "HERT11",
       "nome": "Hedge Brasil Equity Reits",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 13.940 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 11.627 por dia (mínimo 500.000)."
     },
     {
       "ticker": "HGBR11",
       "nome": "Nu iBoxx Investment Grade Hedge Carry BRL",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 426.454 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 398.876 por dia (mínimo 500.000)."
     },
     {
       "ticker": "HTEK11",
       "nome": "IT Now Morningstar XT US Healthcare",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 154.903 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 174.630 por dia (mínimo 500.000)."
     },
     {
       "ticker": "HYPH11",
@@ -1176,7 +1190,7 @@
       "nome": "Galapagos FTSE Hyperliquid Staking Index Fund",
       "categoria": "Outros",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "ISET11",
@@ -1225,14 +1239,14 @@
       "nome": "Buena Vista Neos Russell 2000 High Income Etf",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 102.328 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 87.682 por dia (mínimo 500.000)."
     },
     {
       "ticker": "JOGO11",
       "nome": "Investo ETF Global Video Gaming & Esports",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 79.447 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 43.587 por dia (mínimo 500.000)."
     },
     {
       "ticker": "KNDI11",
@@ -1240,6 +1254,13 @@
       "categoria": "Outros",
       "codigo": "sem_negocio",
       "motivo": "Nenhum negócio nos últimos 21 pregões."
+    },
+    {
+      "ticker": "LIQB11",
+      "nome": "BTG Pactual Teva ITBR Target 750 Indice ETF",
+      "categoria": "Renda fixa",
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 267.137 por dia (mínimo 500.000)."
     },
     {
       "ticker": "LLBR11",
@@ -1253,14 +1274,14 @@
       "nome": "LETO IDEX CDI MARGEM",
       "categoria": "Outros",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "LTNB11",
       "nome": "BTG Pactual IRF-M P2",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 37.938 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 34.005 por dia (mínimo 500.000)."
     },
     {
       "ticker": "MARG11",
@@ -1281,7 +1302,7 @@
       "nome": "BTG Pactual Teva ITBR Tesouro IPCA 2035",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 110 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 111 por dia (mínimo 500.000)."
     },
     {
       "ticker": "MILL11",
@@ -1295,7 +1316,7 @@
       "nome": "Buena Vista Bloomberg Multi-Thematic Total Return",
       "categoria": "Outros",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "NB0211",
@@ -1323,14 +1344,14 @@
       "nome": "Nu Nasdaq Brazil Bitcoin Carry Futures",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 59.561 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 69.331 por dia (mínimo 500.000)."
     },
     {
       "ticker": "NBOV11",
       "nome": "NU Ibovespa B3 BR+",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 73.661 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 96.678 por dia (mínimo 500.000)."
     },
     {
       "ticker": "NCDI11",
@@ -1344,49 +1365,49 @@
       "nome": "Buena Vista Nasdaq Novo Brazil Tot Ret FI -Rl",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 9.503 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 7.259 por dia (mínimo 500.000)."
     },
     {
       "ticker": "NTB511",
       "nome": "BB ETF IMA-B 5 P2",
       "categoria": "Outros",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "NTNF11",
       "nome": "Investo V8 B3 Tesouro Prefixado Juros",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 104.825 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 105.796 por dia (mínimo 500.000)."
     },
     {
       "ticker": "NUCL11",
       "nome": "Investo MVIS Global Uranium & Nuclear Energy ETF",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 108.490 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 105.103 por dia (mínimo 500.000)."
     },
     {
       "ticker": "OBRA11",
       "nome": "Trend ETF Infraestrutura ESG",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 3.022 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 2.877 por dia (mínimo 500.000)."
     },
     {
       "ticker": "OLEO11",
       "nome": "Investo Oil Services",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 3.785 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 3.493 por dia (mínimo 500.000)."
     },
     {
       "ticker": "OROF11",
       "nome": "Galapagos Ouro Fisico Dex",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 4.701 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 2.378 por dia (mínimo 500.000)."
     },
     {
       "ticker": "OURO11",
@@ -1400,7 +1421,7 @@
       "nome": "BTG Pactual Teva Tesouro Ipca Ultra Longo Ce",
       "categoria": "Renda fixa",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 323.924 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 225.803 por dia (mínimo 500.000)."
     },
     {
       "ticker": "PACG11",
@@ -1414,14 +1435,14 @@
       "nome": "BTG Pactual IMA-B 5+",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 328.938 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 64.425 por dia (mínimo 500.000)."
     },
     {
       "ticker": "PEVC11",
       "nome": "Investo BlueStar T10 US List. Alt. Asset Mngr. FII - Invt. NE",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 19.198 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 15.678 por dia (mínimo 500.000)."
     },
     {
       "ticker": "PFJR11",
@@ -1463,14 +1484,14 @@
       "nome": "Investo B3 Energia Eletrica",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 20.189 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 19.546 por dia (mínimo 500.000)."
     },
     {
       "ticker": "PRAF11",
       "nome": "Galapagos Prata Fisica Dex",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 7.889 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 8.704 por dia (mínimo 500.000)."
     },
     {
       "ticker": "PREE11",
@@ -1484,14 +1505,14 @@
       "nome": "Trend ETF IRF-M P2",
       "categoria": "Renda fixa",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 67.274 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 47.189 por dia (mínimo 500.000)."
     },
     {
       "ticker": "PRNX11",
       "nome": "BB ETF IRF-M P2",
       "categoria": "Outros",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "PSVM11",
@@ -1505,7 +1526,7 @@
       "nome": "QR Bloomberg Defi",
       "categoria": "Cripto",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 8.398 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 7.897 por dia (mínimo 500.000)."
     },
     {
       "ticker": "QETH11",
@@ -1526,7 +1547,7 @@
       "nome": "QR CME CF Solana Dollar Reference Rate",
       "categoria": "Cripto",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 191.420 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 187.591 por dia (mínimo 500.000)."
     },
     {
       "ticker": "RARA11",
@@ -1561,7 +1582,7 @@
       "nome": "Buena Vista Bloomberg Us Billionaires Investment Select Index",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.291 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 1.661 por dia (mínimo 500.000)."
     },
     {
       "ticker": "S1BK11",
@@ -1575,14 +1596,14 @@
       "nome": "Investo Marketvector Brazil Small Cap Value ETF",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 33.876 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 26.795 por dia (mínimo 500.000)."
     },
     {
       "ticker": "SELI11",
       "nome": "BB ETF Tesouro Selic B3",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 13.347 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 13.343 por dia (mínimo 500.000)."
     },
     {
       "ticker": "SILK11",
@@ -1596,21 +1617,28 @@
       "nome": "BTG Pactual Smll B3",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 16.523 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 10.054 por dia (mínimo 500.000)."
+    },
+    {
+      "ticker": "SPBB11",
+      "nome": "BB ETF Indice S&P 500 Futures Quanto BRL",
+      "categoria": "Outros",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 1 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "SPUB11",
       "nome": "Safra ETF Ibovespa Empresas Estatais",
       "categoria": "Outros",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "motivo": "Último negócio há 10 pregões (máximo 5)."
     },
     {
       "ticker": "SPVT11",
       "nome": "Safra ETF Ibovespa Empresas Privadas",
       "categoria": "Outros",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 8 pregões (máximo 5)."
+      "motivo": "Último negócio há 9 pregões (máximo 5)."
     },
     {
       "ticker": "SPYR11",
@@ -1624,14 +1652,14 @@
       "nome": "Investo ETF S&P Smallcap 600 Value FDI",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 481.828 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 477.036 por dia (mínimo 500.000)."
     },
     {
       "ticker": "T10R11",
       "nome": "It Now SP Tesouro Americano 10 Anos BRL",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 42.043 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 39.710 por dia (mínimo 500.000)."
     },
     {
       "ticker": "TD3511",
@@ -1645,14 +1673,14 @@
       "nome": "IT Now NTNB 2050",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 5.628 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 5.420 por dia (mínimo 500.000)."
     },
     {
       "ticker": "TD6011",
       "nome": "IT Now NTNB 2060",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 10.974 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 10.720 por dia (mínimo 500.000)."
     },
     {
       "ticker": "TECX11",
@@ -1673,35 +1701,28 @@
       "nome": "ETF Trigono Teva Acoes Micro CAP Small CAP",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 41.716 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 35.730 por dia (mínimo 500.000)."
     },
     {
       "ticker": "TRJR11",
       "nome": "BTG Pactual Teva ITBR Treasury IPCA Total Index Fund",
       "categoria": "Outros",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "USTK11",
       "nome": "Investo ETF MSCI US Technology",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 147.567 por dia (mínimo 500.000)."
-    },
-    {
-      "ticker": "VTBR11",
-      "nome": "Nu FTSE Global All Cap Brl Hedge",
-      "categoria": "Outros",
-      "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 453.597 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 145.195 por dia (mínimo 500.000)."
     },
     {
       "ticker": "VTUS11",
       "nome": "Nu FTSE Global All Cap USD",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 99.001 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 114.707 por dia (mínimo 500.000)."
     },
     {
       "ticker": "WEB311",
@@ -1736,21 +1757,21 @@
       "nome": "Trend ETF IDEX B45",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 52.131 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 55.798 por dia (mínimo 500.000)."
     },
     {
       "ticker": "XB5011",
       "nome": "Trend ETF IDEX B50",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 63.642 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 74.774 por dia (mínimo 500.000)."
     },
     {
       "ticker": "XB6011",
       "nome": "Trend ETF IDEX B60",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 47.465 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 51.320 por dia (mínimo 500.000)."
     },
     {
       "ticker": "XBB511",
@@ -1764,42 +1785,42 @@
       "nome": "Trend ETF IMA-B",
       "categoria": "Outros",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "XBIT11",
       "nome": "Trend ETF Bloomberg Bitcoin Index Methodology",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 304.594 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 308.255 por dia (mínimo 500.000)."
     },
     {
       "ticker": "XBOV11",
       "nome": "Caixa ETF Ibovespa",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 2.897 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 2.708 por dia (mínimo 500.000)."
     },
     {
       "ticker": "XCAP11",
       "nome": "Trend ETF Small Caps Smart Rebal B3",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 169.026 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 130.677 por dia (mínimo 500.000)."
     },
     {
       "ticker": "XDIV11",
       "nome": "Trend ETF Dividendos B3",
       "categoria": "Outros",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "XETH11",
       "nome": "Trend ETF Bloomberg Ethereum",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 45.290 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 63.508 por dia (mínimo 500.000)."
     },
     {
       "ticker": "XF3311",
@@ -1841,7 +1862,7 @@
       "nome": "Hashdex Nasdaq XRP",
       "categoria": "Cripto",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 236.221 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 214.222 por dia (mínimo 500.000)."
     },
     {
       "ticker": "XSPI11",
@@ -1855,7 +1876,7 @@
       "nome": "Trend Giant Valor Brasil",
       "categoria": "Outros",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 308.445 por dia (mínimo 500.000)."
+      "motivo": "Volume mediano de R$ 264.287 por dia (mínimo 500.000)."
     }
   ],
   "modoAuditoria": "diaria",
