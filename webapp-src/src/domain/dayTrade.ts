@@ -45,6 +45,18 @@ export function pivos(maxima: number, minima: number, fechamento: number): Pivos
   }
 }
 
+export type Vies = 'positivo' | 'negativo' | 'neutro'
+
+/** Distância do pivô, em fração da amplitude do pregão, abaixo da qual o viés é neutro. */
+export const FAIXA_NEUTRA_DO_PIVO = 0.1
+
+/** Viés de partida: onde o pregão anterior fechou em relação ao pivô. Descreve o que já aconteceu, não prevê o dia. */
+export function viesDoDia(maxima: number, minima: number, fechamento: number): Vies {
+  const distancia = fechamento - pivos(maxima, minima, fechamento).pivo
+  if (Math.abs(distancia) <= (maxima - minima) * FAIXA_NEUTRA_DO_PIVO) return 'neutro'
+  return distancia > 0 ? 'positivo' : 'negativo'
+}
+
 /** Alíquota do IR sobre o ganho em day trade. */
 export const IR_DAY_TRADE = 0.2
 

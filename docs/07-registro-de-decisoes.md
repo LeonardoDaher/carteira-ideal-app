@@ -2445,3 +2445,5 @@ Pedido do responsável: o 3T26 do BBAS3 já tinha sido divulgado e a fundamental
 - O quadro gratuito não mostra o minério de ferro: entra a ação da Vale em Nova York, identificada como referência. Futuros americanos são CFDs; juros americanos são do fechamento anterior (FRED).
 - Juros futuro (DI) e níveis do WIN e do WDO (pivôs, máxima, mínima, ajuste) vêm dos dados da B3 que o app já tem.
 - Registro salvo só no aparelho (`daytrade-registro`), com exportação em CSV. Ainda não entra em nenhum backup.
+- O botão "Day trade" também fica na página inicial, abaixo de "Simule Ativos".
+- O Pré-mercado abre com o quadro "Tendência e viés do dia" do WIN e do WDO: a tendência é a mesma leitura da tela de Futuros, e o viés de partida compara o fechamento com o pivô (até 10% da amplitude do dia conta como neutro). É descrição do que já aconteceu, sem indicação de compra ou venda (D19).

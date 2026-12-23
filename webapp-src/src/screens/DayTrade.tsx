@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { SNAPSHOT_FUTUROS } from '../data/snapshotFuturos'
-import { jurosFuturos, pivos } from '../domain/dayTrade'
-import { atrPct, rotuloVencimento, type ProdutoFuturo, type SnapshotFuturos } from '../domain/futuros'
+import { jurosFuturos, pivos, viesDoDia } from '../domain/dayTrade'
+import { analisarSerie, atrPct, rotuloVencimento, ROTULO_LEITURA, type ProdutoFuturo, type SnapshotFuturos } from '../domain/futuros'
 import type { AppCtx } from '../state/useAppState'
 import { AbasDaTela, type AbaDaTela } from '../ui/AbasDaTela'
 import { AvisoEducacional } from '../ui/AvisoEducacional'
@@ -67,7 +67,7 @@ export function DayTrade({ ctx, snapshot = SNAPSHOT_FUTUROS }: { ctx: AppCtx; sn
 
   return (
     <div className="screen">
-      <VoltarInicio href="./?tela=simuleAtivos" rotulo="← Simule Ativos" />
+      <VoltarInicio />
 
       <div className="col" style={{ gap: 4 }}>
         <h1 style={{ fontSize: 21 }}>Day trade</h1>
@@ -93,6 +93,8 @@ function PreMercado({ tema, snapshot }: { tema: 'dark' | 'light'; snapshot: Snap
   const juros = di && snapshot.dataPregao ? jurosFuturos(di, snapshot.dataPregao) : []
   return (
     <div className="col" style={{ gap: 14 }}>
+      <Tendencia produtos={snapshot.produtos} dataPregao={snapshot.dataPregao} />
+
       {PAINEIS.map((p) => (
         <PainelTradingView key={p.titulo} titulo={p.titulo} cotacoes={p.cotacoes} tema={tema} />
       ))}
@@ -140,6 +142,38 @@ function Linha({ rotulo, valor }: { rotulo: string; valor: string }) {
     <div className="small" style={{ display: 'flex', justifyContent: 'space-between', gap: 10 }}>
       <span className="muted">{rotulo}</span>
       <strong>{valor}</strong>
+    </div>
+  )
+}
+
+/** Tendência (a mesma leitura da aba Tendência de Futuros) e viés de partida do WIN e do WDO. */
+function Tendencia({ produtos, dataPregao }: { produtos: ProdutoFuturo[]; dataPregao: string | null }) {
+  const linhas = CONTRATOS_DOS_NIVEIS.flatMap((codigo) => {
+    const produto = produtos.find((p) => p.codigo === codigo)
+    const c = produto?.contratos.find((x) => x.ticker === produto.vertice) ?? produto?.contratos[0]
+    const analise = produto && analisarSerie(produto.serie)
+    if (!produto || !c || c.maxima === null || c.minima === null || !analise) return []
+    const fechamento = c.ultimo ?? c.ajuste
+    const dia = c.ajusteAnterior ? (c.ajuste / c.ajusteAnterior - 1) * 100 : null
+    return [{ produto, analise, dia, vies: viesDoDia(c.maxima, c.minima, fechamento), pivo: pivos(c.maxima, c.minima, fechamento).pivo }]
+  })
+  if (!linhas.length) return null
+  return (
+    <div className="card col" style={{ gap: 10 }}>
+      <h2 className="titulo-setor font-display">Tendência e viés do dia</h2>
+      {linhas.map(({ produto, analise, dia, vies, pivo }) => (
+        <div key={produto.codigo} className="card-outline col" style={{ gap: 4 }}>
+          <strong>{produto.apelido}</strong>
+          <Linha rotulo="Tendência (médias de 21 e 80 pregões)" valor={ROTULO_LEITURA[analise.leitura]} />
+          <Linha rotulo="Viés de partida" valor={vies[0].toUpperCase() + vies.slice(1)} />
+          <Linha rotulo="Pivô (referência do dia)" valor={numero(pivo, produto.tick < 1 ? 1 : 0)} />
+          {dia !== null && <Linha rotulo="Ajuste no último pregão" valor={`${dia > 0 ? '+' : ''}${numero(dia, 2)}%`} />}
+        </div>
+      ))}
+      <div className="muted small justify">
+        O viés compara o fechamento do pregão de {dataPregao ? dataBr(dataPregao) : '-'} com o pivô: acima é positivo, abaixo é
+        negativo, perto é neutro. É uma leitura do passado, não uma previsão: notícias e a abertura lá fora podem mudar o dia.
+      </div>
     </div>
   )
 }

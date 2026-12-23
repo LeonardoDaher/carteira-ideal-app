@@ -15,6 +15,7 @@ describe('Day trade', () => {
       expect(screen.getByTitle(`Cotações: ${titulo}`).getAttribute('src')).toContain('https://www.tradingview-widget.com/')
     }
     expect(screen.getByText('Juros futuro no Brasil (DI)')).toBeTruthy()
+    expect(screen.getByText('Tendência e viés do dia')).toBeTruthy()
   })
 
   it('registra uma operação, guarda no aparelho e mostra no histórico', async () => {

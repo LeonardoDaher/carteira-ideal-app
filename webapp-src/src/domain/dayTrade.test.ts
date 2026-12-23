@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { contasDoPlano, errosDoPlano, jurosFuturos, pivos, type PlanoDeTrade } from './dayTrade'
+import { contasDoPlano, errosDoPlano, jurosFuturos, pivos, viesDoDia, type PlanoDeTrade } from './dayTrade'
 import { puDI, diasUteisAproximados, dataVencimentoDI, type ProdutoFuturo } from './futuros'
 
 const plano: PlanoDeTrade = {
@@ -32,6 +32,14 @@ describe('plano de trade', () => {
 describe('pivôs', () => {
   it('usa máxima, mínima e fechamento do pregão anterior', () => {
     expect(pivos(110, 90, 100)).toEqual({ r2: 120, r1: 110, pivo: 100, s1: 90, s2: 80 })
+  })
+})
+
+describe('viés do dia', () => {
+  it('compara o fechamento com o pivô, com faixa neutra', () => {
+    expect(viesDoDia(110, 90, 108)).toBe('positivo')
+    expect(viesDoDia(110, 90, 92)).toBe('negativo')
+    expect(viesDoDia(110, 90, 101)).toBe('neutro')
   })
 })
 
