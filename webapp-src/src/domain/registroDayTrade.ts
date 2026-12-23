@@ -1,6 +1,10 @@
 // Registro das operações de day trade: guarda o plano (stop e alvo) e o que aconteceu (saída), para analisar depois.
 import { IR_DAY_TRADE } from './dayTrade'
 
+export type Estrategia = 'tendencia' | 'lateralidade'
+
+export const NOME_ESTRATEGIA: Record<Estrategia, string> = { tendencia: 'Tendência', lateralidade: 'Lateralidade' }
+
 export interface Operacao {
   id: string
   /** AAAA-MM-DD */
@@ -22,6 +26,10 @@ export interface Operacao {
   setup: string
   seguiuPlano: boolean
   anotacoes: string
+  /** Marcada antes da entrada. Ausente nas operações registradas antes de o campo existir. */
+  estrategia?: Estrategia
+  /** Há uma imagem do gráfico guardada no aparelho com o id da operação. */
+  temImagem?: boolean
 }
 
 /** Resultado em reais, já sem os custos e antes do IR. */
@@ -74,12 +82,12 @@ export function paraCsv(operacoes: Operacao[]): string {
   const numero = (v: number | null) => (v === null ? '' : String(Math.round(v * 10000) / 10000).replace('.', ','))
   // Texto que começa com =, +, - ou @ seria lido como fórmula pela planilha: o apóstrofo impede.
   const texto = (v: string) => `"${(/^[=+\-@]/.test(v) ? `'${v}` : v).replace(/"/g, '""')}"`
-  const cabecalho = ['Data', 'Hora', 'Ativo', 'Lado', 'Contratos', 'Valor por ponto', 'Entrada', 'Saída', 'Stop', 'Alvo', 'Custos', 'Resultado', 'Múltiplo do risco', 'Setup', 'Seguiu o plano', 'Anotações']
+  const cabecalho = ['Data', 'Hora', 'Ativo', 'Lado', 'Contratos', 'Valor por ponto', 'Entrada', 'Saída', 'Stop', 'Alvo', 'Custos', 'Resultado', 'Múltiplo do risco', 'Setup', 'Seguiu o plano', 'Anotações', 'Estratégia']
   const linhas = ordenar(operacoes).map((o) =>
     [
       o.data, o.hora, texto(o.ativo), o.lado, numero(o.contratos), numero(o.multiplicador), numero(o.entrada), numero(o.saida),
       numero(o.stop), numero(o.alvo), numero(o.custos), numero(resultadoDaOperacao(o)), numero(multiploDoRisco(o)), texto(o.setup),
-      o.seguiuPlano ? 'sim' : 'não', texto(o.anotacoes),
+      o.seguiuPlano ? 'sim' : 'não', texto(o.anotacoes), o.estrategia ? NOME_ESTRATEGIA[o.estrategia] : '',
     ].join(';'),
   )
   return [cabecalho.join(';'), ...linhas].join('\r\n')

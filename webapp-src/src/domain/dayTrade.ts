@@ -1,4 +1,4 @@
-// Day trade: contas do pré-mercado (juros do DI) e do plano de trade. Estritamente descritivo (D19): níveis e contas sobre o
+// Day trade: contas do pré-mercado (juros do DI) e do diário de trade. Estritamente descritivo (D19): níveis e contas sobre o
 // que a própria pessoa informa, sem indicar compra, venda ou preço.
 import { curvaDI, diasUteisAproximados, taxaDoPU, type ProdutoFuturo } from './futuros'
 

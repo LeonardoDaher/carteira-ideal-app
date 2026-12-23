@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react'
+import { apagarImagem, lerImagem, prepararImagem, salvarImagem } from '../data/imagensDoDiario'
 import { storage } from '../data/storage'
 import { contasDoPlano, errosDoPlano } from '../domain/dayTrade'
 import type { ProdutoFuturo } from '../domain/futuros'
-import { multiploDoRisco, ordenar, paraCsv, resultadoDaOperacao, resumir, type Operacao } from '../domain/registroDayTrade'
+import { multiploDoRisco, NOME_ESTRATEGIA, ordenar, paraCsv, resultadoDaOperacao, resumir, type Estrategia, type Operacao } from '../domain/registroDayTrade'
+import { IlustracaoEstrategia } from './IlustracaoEstrategia'
 
 export const CHAVE_REGISTRO = 'daytrade-registro'
 
@@ -43,11 +45,12 @@ interface Campos {
   setup: string
   seguiuPlano: boolean
   anotacoes: string
+  estrategia: Estrategia | ''
 }
 
 const camposVazios = (): Campos => ({
   data: hoje(), hora: '', codigo: 'WIN', outroAtivo: '', lado: 'compra', contratos: '1', entrada: '', saida: '', stop: '', alvo: '',
-  custos: '', setup: '', seguiuPlano: true, anotacoes: '',
+  custos: '', setup: '', seguiuPlano: true, anotacoes: '', estrategia: '',
 })
 
 const texto = (v: number | null) => (v === null ? '' : String(v).replace('.', ','))
@@ -71,7 +74,7 @@ function baixarPlanilha(operacoes: Operacao[]) {
   URL.revokeObjectURL(url)
 }
 
-/** Plano de trade: registro diário das operações, guardado só no aparelho, com exportação em planilha. */
+/** Diário de trade: registro diário das operações, guardado só no aparelho, com exportação em planilha. */
 export function RegistroDayTrade({ produtos }: { produtos: ProdutoFuturo[] }) {
   // null enquanto o que está guardado não foi lido: salvar antes disso apagaria o registro.
   const [operacoes, setOperacoes] = useState<Operacao[] | null>(null)
@@ -79,6 +82,9 @@ export function RegistroDayTrade({ produtos }: { produtos: ProdutoFuturo[] }) {
   const [editando, setEditando] = useState<string | null>(null)
   const [erro, setErro] = useState('')
   const [mes, setMes] = useState(() => hoje().slice(0, 7))
+  // Imagem do gráfico no formulário (data: URL); null sem imagem.
+  const [imagem, setImagem] = useState<string | null>(null)
+  const [aberta, setAberta] = useState<{ id: string; dados: string } | null>(null)
 
   useEffect(() => {
     void storage.getItem(CHAVE_REGISTRO).then((s) => setOperacoes(lerGuardadas(s)))
@@ -110,14 +116,35 @@ export function RegistroDayTrade({ produtos }: { produtos: ProdutoFuturo[] }) {
   const avisos = planoCompleto ? errosDoPlano(plano) : []
   const contas = planoCompleto && !avisos.length ? contasDoPlano(plano) : null
 
-  const salvar = () => {
+  const escolherImagem = async (arquivo: File | undefined) => {
+    if (!arquivo) return
+    const dados = await prepararImagem(arquivo)
+    if (dados) setImagem(dados)
+    else setErro('Não consegui abrir essa imagem.')
+  }
+
+  const limpar = () => {
+    setEditando(null)
+    setImagem(null)
+    setErro('')
+  }
+
+  const salvar = async () => {
     const ativo = produto ? produto.apelido : campos.outroAtivo.trim().toUpperCase()
     if (!campos.data || !ativo || !(qtd >= 1) || !(entrada > 0) || !(saida > 0)) {
       setErro('Preencha data, ativo, quantidade, entrada e saída.')
       return
     }
+    if (!campos.estrategia) {
+      setErro('Marque a estratégia: tendência ou lateralidade.')
+      return
+    }
+    const id = editando ?? `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`
+    const temImagem = imagem !== null && (await salvarImagem(id, imagem))
+    const semEspaco = imagem !== null && !temImagem
+    if (!imagem) void apagarImagem(id)
     const operacao: Operacao = {
-      id: editando ?? `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+      id, estrategia: campos.estrategia, temImagem,
       data: campos.data, hora: campos.hora, ativo, lado: campos.lado, contratos: qtd, multiplicador, entrada, saida,
       stop: stop > 0 ? stop : null, alvo: alvo > 0 ? alvo : null, custos, setup: campos.setup.trim(),
       seguiuPlano: campos.seguiuPlano, anotacoes: campos.anotacoes.trim(),
@@ -125,15 +152,19 @@ export function RegistroDayTrade({ produtos }: { produtos: ProdutoFuturo[] }) {
     guardar(editando ? operacoes.map((o) => (o.id === editando ? operacao : o)) : [...operacoes, operacao])
     setMes(operacao.data.slice(0, 7))
     setCampos({ ...camposVazios(), data: campos.data, codigo: campos.codigo, outroAtivo: campos.outroAtivo })
-    setEditando(null)
-    setErro('')
+    setAberta(null)
+    limpar()
+    if (semEspaco) setErro('A operação foi registrada, mas o aparelho não conseguiu guardar a imagem.')
   }
 
   const editar = (o: Operacao) => {
     const pronto = contratos.find((p) => p.apelido === o.ativo)
     setEditando(o.id)
     setErro('')
+    setImagem(null)
+    if (o.temImagem) void lerImagem(o.id).then(setImagem)
     setCampos({
+      estrategia: o.estrategia ?? '',
       data: o.data, hora: o.hora, codigo: pronto?.codigo ?? OUTRO, outroAtivo: pronto ? '' : o.ativo, lado: o.lado,
       contratos: String(o.contratos), entrada: texto(o.entrada), saida: texto(o.saida), stop: texto(o.stop), alvo: texto(o.alvo),
       custos: texto(o.custos || null), setup: o.setup, seguiuPlano: o.seguiuPlano, anotacoes: o.anotacoes,
@@ -143,8 +174,9 @@ export function RegistroDayTrade({ produtos }: { produtos: ProdutoFuturo[] }) {
   const excluir = (o: Operacao) => {
     if (!window.confirm(`Excluir a operação de ${o.ativo} em ${dataBr(o.data)}?`)) return
     guardar(operacoes.filter((x) => x.id !== o.id))
+    void apagarImagem(o.id)
     if (editando === o.id) {
-      setEditando(null)
+      limpar()
       setCampos(camposVazios())
     }
   }
@@ -165,14 +197,25 @@ export function RegistroDayTrade({ produtos }: { produtos: ProdutoFuturo[] }) {
     <div className="col" style={{ gap: 14 }}>
       <div className="card col" style={{ gap: 12 }}>
         <h2 className="titulo-setor font-display">{editando ? 'Alterar operação' : 'Nova operação'}</h2>
-        <div className="grade-tickers" role="group" aria-label="Ativo">
+        <div className="col small" style={{ gap: 6, fontWeight: 600 }}>
+          Estratégia (marque antes da entrada)
+          <div className="grade-tickers" role="group" aria-label="Estratégia" style={{ gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
+            {(Object.keys(NOME_ESTRATEGIA) as Estrategia[]).map((e) => (
+              <button key={e} className={`chip ${campos.estrategia === e ? 'selected' : ''}`} aria-pressed={campos.estrategia === e} onClick={() => mudar({ estrategia: e })}>
+                {NOME_ESTRATEGIA[e]}
+              </button>
+            ))}
+          </div>
+        </div>
+        {campos.estrategia && <IlustracaoEstrategia estrategia={campos.estrategia} />}
+        <div className="grade-tickers" role="group" aria-label="Ativo" style={{ gridTemplateColumns: 'repeat(3, minmax(0, 1fr))' }}>
           {[...contratos.map((p) => [p.codigo, p.apelido]), [OUTRO, 'Outro']].map(([codigo, rotulo]) => (
             <button key={codigo} className={`chip ${campos.codigo === codigo ? 'selected' : ''}`} aria-pressed={campos.codigo === codigo} onClick={() => mudar({ codigo })}>
               {rotulo}
             </button>
           ))}
         </div>
-        <div className="grade-tickers" role="group" aria-label="Posição">
+        <div className="grade-tickers" role="group" aria-label="Posição" style={{ gridTemplateColumns: 'repeat(2, minmax(0, 1fr))' }}>
           {(['compra', 'venda'] as const).map((l) => (
             <button key={l} className={`chip ${campos.lado === l ? 'selected' : ''}`} aria-pressed={campos.lado === l} onClick={() => mudar({ lado: l })}>
               {l === 'compra' ? 'Compra' : 'Venda'}
@@ -208,11 +251,21 @@ export function RegistroDayTrade({ produtos }: { produtos: ProdutoFuturo[] }) {
           Anotações
           <textarea className="input-cotas" rows={3} value={campos.anotacoes} onChange={(e) => mudar({ anotacoes: e.target.value })} placeholder="Por que entrou, por que saiu, o que sentiu" style={{ padding: '10px 12px', fontSize: 16, width: '100%' }} />
         </label>
+        <label className="col small" style={{ gap: 4, fontWeight: 600 }}>
+          Imagem do gráfico
+          <input type="file" accept="image/*" onChange={(e) => { void escolherImagem(e.target.files?.[0]); e.target.value = '' }} />
+        </label>
+        {imagem && (
+          <div className="col" style={{ gap: 6 }}>
+            <img src={imagem} alt="Gráfico anexado" style={{ width: '100%', borderRadius: 10 }} />
+            <button className="chip" style={{ alignSelf: 'flex-start' }} onClick={() => setImagem(null)}>Remover imagem</button>
+          </div>
+        )}
         {erro && <div className="small" role="alert" style={{ fontWeight: 700 }}>{erro}</div>}
-        <div className="grade-tickers">
-          <button className="chip selected" onClick={salvar}>{editando ? 'Salvar alteração' : 'Registrar operação'}</button>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+          <button className="chip selected" onClick={() => void salvar()}>{editando ? 'Salvar alteração' : 'Registrar operação'}</button>
           {editando && (
-            <button className="chip" onClick={() => { setEditando(null); setCampos(camposVazios()); setErro('') }}>Cancelar</button>
+            <button className="chip" onClick={() => { limpar(); setCampos(camposVazios()) }}>Cancelar</button>
           )}
         </div>
       </div>
@@ -245,12 +298,19 @@ export function RegistroDayTrade({ produtos }: { produtos: ProdutoFuturo[] }) {
                   <Linha rotulo={`${dataBr(o.data)}${o.hora ? ` ${o.hora}` : ''} · ${o.ativo} · ${o.lado} · ${o.contratos}`} valor={reais(resultadoDaOperacao(o))} />
                   <div className="muted">
                     {numero(o.entrada, o.entrada % 1 ? 2 : 0)} → {numero(o.saida, o.saida % 1 ? 2 : 0)}
+                    {o.estrategia && ` · ${NOME_ESTRATEGIA[o.estrategia]}`}
                     {multiplo !== null && ` · ${numero(multiplo, 1)}R`}
                     {o.setup && ` · ${o.setup}`}
                     {!o.seguiuPlano && ' · fora do plano'}
                   </div>
                   {o.anotacoes && <div className="muted">{o.anotacoes}</div>}
-                  <div className="grade-tickers">
+                  {aberta?.id === o.id && <img src={aberta.dados} alt={`Gráfico da operação de ${o.ativo}`} style={{ width: '100%', borderRadius: 10 }} />}
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+                    {o.temImagem && (
+                      <button className="chip" onClick={() => (aberta?.id === o.id ? setAberta(null) : void lerImagem(o.id).then((dados) => setAberta(dados ? { id: o.id, dados } : null)))}>
+                        {aberta?.id === o.id ? 'Fechar gráfico' : 'Ver gráfico'}
+                      </button>
+                    )}
                     <button className="chip" onClick={() => editar(o)}>Alterar</button>
                     <button className="chip" onClick={() => excluir(o)}>Excluir</button>
                   </div>
@@ -265,7 +325,7 @@ export function RegistroDayTrade({ produtos }: { produtos: ProdutoFuturo[] }) {
           </button>
         )}
         <div className="muted small justify">
-          O registro fica salvo só neste aparelho. Limpar os dados do navegador apaga o histórico: exporte a planilha de tempos em tempos.
+          O registro fica salvo só neste aparelho. Limpar os dados do navegador apaga o histórico: exporte a planilha de tempos em tempos. As imagens não vão na planilha.
         </div>
       </div>
     </div>

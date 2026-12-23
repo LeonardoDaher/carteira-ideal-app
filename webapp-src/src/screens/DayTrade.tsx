@@ -13,7 +13,7 @@ type AbaDayTrade = 'preMercado' | 'plano'
 
 const ABAS: AbaDaTela<AbaDayTrade>[] = [
   { id: 'preMercado', emoji: '🌅', titulo: 'Pré-mercado', descricao: 'Ásia, EUA, commodities e juros' },
-  { id: 'plano', emoji: '📝', titulo: 'Plano de trade', descricao: 'Registro das operações do dia' },
+  { id: 'plano', emoji: '📝', titulo: 'Diário de trade', descricao: 'Registro das operações do dia' },
 ]
 
 export const PAINEIS: { titulo: string; cotacoes: Cotacao[] }[] = [
@@ -59,7 +59,7 @@ const numero = (v: number, casas = 0) => v.toLocaleString('pt-BR', { minimumFrac
 const dataBr = (iso: string) => iso.slice(0, 10).split('-').reverse().join('/')
 
 /**
- * Day trade: pré-mercado (cotações de fora, pelo TradingView, e juros do DI pela B3) e plano de trade (registro diário das
+ * Day trade: pré-mercado (cotações de fora, pelo TradingView, e juros do DI pela B3) e diário de trade (registro das
  * operações, guardado no aparelho). Estritamente descritivo (D19).
  */
 export function DayTrade({ ctx, snapshot = SNAPSHOT_FUTUROS }: { ctx: AppCtx; snapshot?: SnapshotFuturos }) {
