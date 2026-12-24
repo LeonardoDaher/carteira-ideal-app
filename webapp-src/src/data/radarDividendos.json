@@ -1,15 +1,14 @@
 {
-  "geradoEm": "2026-12-19T09:36:13.991Z",
+  "geradoEm": "2026-12-24T10:49:10.343Z",
   "publicado": true,
-  "dataReferencia": "2026-12-19",
+  "dataReferencia": "2026-12-24",
   "consultadas": 314,
-  "comPagamento": 194,
+  "comPagamento": 195,
   "falhas": [
     "DMMO3",
     "GUAR3",
     "MBLY3",
-    "ODPV3",
-    "PETR4"
+    "ODPV3"
   ],
   "pagamentos": [
     {
@@ -7741,6 +7740,30 @@
       "mes": "2026-12"
     },
     {
+      "ticker": "PETR4",
+      "nome": "Petrobras",
+      "setor": "Petróleo e gás",
+      "tipo": "DIVIDENDO",
+      "valor": 0.47156696,
+      "dataCom": "2026-08-21",
+      "pagamentoEm": "2026-12-21",
+      "aprovadoEm": "2026-08-06",
+      "referencia": "Anual/2026",
+      "mes": "2026-12"
+    },
+    {
+      "ticker": "PETR4",
+      "nome": "Petrobras",
+      "setor": "Petróleo e gás",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.20250435,
+      "dataCom": "2026-08-21",
+      "pagamentoEm": "2026-12-21",
+      "aprovadoEm": "2026-08-06",
+      "referencia": "Anual/2026",
+      "mes": "2026-12"
+    },
+    {
       "ticker": "AFLT3",
       "nome": "Afluente Transmissão",
       "setor": "Energia elétrica: transmissão",
@@ -7945,6 +7968,18 @@
       "mes": "2026-12"
     },
     {
+      "ticker": "PETR4",
+      "nome": "Petrobras",
+      "setor": "Petróleo e gás",
+      "tipo": "DIVIDENDO",
+      "valor": 1.21035949,
+      "dataCom": "2026-12-07",
+      "pagamentoEm": "2026-12-23",
+      "aprovadoEm": "2026-11-23",
+      "referencia": "Anual/2026",
+      "mes": "2026-12"
+    },
+    {
       "ticker": "CGAS5",
       "nome": "Comgás",
       "setor": "Distribuição de combustíveis e etanol",
@@ -8002,6 +8037,18 @@
       "pagamentoEm": "2026-12-28",
       "aprovadoEm": "2026-05-08",
       "referencia": "Complementar/2026",
+      "mes": "2026-12"
+    },
+    {
+      "ticker": "MELK3",
+      "nome": "Melnick",
+      "setor": "Construção civil e incorporação",
+      "tipo": "DIVIDENDO",
+      "valor": 0.10031426563,
+      "dataCom": "2026-04-29",
+      "pagamentoEm": "2026-12-29",
+      "aprovadoEm": "2026-04-29",
+      "referencia": "Complementar/2025",
       "mes": "2026-12"
     },
     {
@@ -8125,6 +8172,30 @@
       "mes": "2026-12"
     },
     {
+      "ticker": "MDIA3",
+      "nome": "M. Dias Branco",
+      "setor": "Alimentos e bebidas",
+      "tipo": "DIVIDENDO",
+      "valor": 0.03,
+      "dataCom": "2026-12-18",
+      "pagamentoEm": "2026-12-30",
+      "aprovadoEm": "2025-12-12",
+      "referencia": "Mensal/2026",
+      "mes": "2026-12"
+    },
+    {
+      "ticker": "PFRM3",
+      "nome": "Profarma",
+      "setor": "Medicamentos e saúde animal",
+      "tipo": "DIVIDENDO",
+      "valor": 0.57091324416,
+      "dataCom": "2026-12-21",
+      "pagamentoEm": "2026-12-30",
+      "aprovadoEm": "2026-12-16",
+      "referencia": "Anual/2026",
+      "mes": "2026-12"
+    },
+    {
       "ticker": "RDOR3",
       "nome": "Rede D'Or",
       "setor": "Hospitais, planos e diagnósticos",
@@ -8161,6 +8232,18 @@
       "mes": "2026-12"
     },
     {
+      "ticker": "WIZC3",
+      "nome": "Wiz Soluções",
+      "setor": "Seguros e previdência",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 1.0549218942,
+      "dataCom": "2026-12-22",
+      "pagamentoEm": "2026-12-30",
+      "aprovadoEm": "2026-12-22",
+      "referencia": "Anual/2026",
+      "mes": "2026-12"
+    },
+    {
       "ticker": "YDUQ3",
       "nome": "Yduqs",
       "setor": "Educação",
@@ -8170,18 +8253,6 @@
       "pagamentoEm": "2026-12-30",
       "aprovadoEm": "2026-12-10",
       "referencia": "Anual/2026",
-      "mes": "2026-12"
-    },
-    {
-      "ticker": "ABEV3",
-      "nome": "Ambev",
-      "setor": "Alimentos e bebidas",
-      "tipo": "JRS CAP PROPRIO",
-      "valor": 0.269,
-      "dataCom": "2025-12-18",
-      "pagamentoEm": "2026-12-31",
-      "aprovadoEm": "2025-12-09",
-      "referencia": "Anual/2025",
       "mes": "2026-12"
     },
     {
@@ -8218,18 +8289,6 @@
       "pagamentoEm": "2026-12-31",
       "aprovadoEm": "2025-12-26",
       "referencia": "Anual/2025",
-      "mes": "2026-12"
-    },
-    {
-      "ticker": "MELK3",
-      "nome": "Melnick",
-      "setor": "Construção civil e incorporação",
-      "tipo": "DIVIDENDO",
-      "valor": 0.10037312151,
-      "dataCom": "2026-04-29",
-      "pagamentoEm": "2026-12-31",
-      "aprovadoEm": "2026-04-29",
-      "referencia": "Complementar/2025",
       "mes": "2026-12"
     },
     {
@@ -8293,6 +8352,18 @@
       "mes": "2027-01"
     },
     {
+      "ticker": "ALOS3",
+      "nome": "Allos",
+      "setor": "Shoppings e imóveis comerciais",
+      "tipo": "DIVIDENDO",
+      "valor": 0.291922806,
+      "dataCom": "2026-12-18",
+      "pagamentoEm": "2027-01-05",
+      "aprovadoEm": "2026-12-15",
+      "referencia": "Mensal/2025",
+      "mes": "2027-01"
+    },
+    {
       "ticker": "ALUP11",
       "nome": "Alupar",
       "setor": "Energia elétrica: transmissão",
@@ -8302,6 +8373,18 @@
       "pagamentoEm": "2027-01-05",
       "aprovadoEm": "2026-11-05",
       "referencia": "3º Trimestre/2026",
+      "mes": "2027-01"
+    },
+    {
+      "ticker": "POMO4",
+      "nome": "Marcopolo",
+      "setor": "Autopeças e veículos",
+      "tipo": "DIVIDENDO",
+      "valor": 0.08,
+      "dataCom": "2026-12-22",
+      "pagamentoEm": "2027-01-06",
+      "aprovadoEm": "2026-12-17",
+      "referencia": "Anual/2026",
       "mes": "2027-01"
     },
     {
@@ -8317,6 +8400,18 @@
       "mes": "2027-01"
     },
     {
+      "ticker": "LREN3",
+      "nome": "Lojas Renner",
+      "setor": "Moda e vestuário",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.248519,
+      "dataCom": "2026-12-22",
+      "pagamentoEm": "2027-01-12",
+      "aprovadoEm": "2026-12-17",
+      "referencia": "4º Trimestre/2026",
+      "mes": "2027-01"
+    },
+    {
       "ticker": "SUZB3",
       "nome": "Suzano",
       "setor": "Papel, celulose e madeira",
@@ -8326,6 +8421,18 @@
       "pagamentoEm": "2027-01-12",
       "aprovadoEm": "2026-12-03",
       "referencia": "3º Trimestre/2026",
+      "mes": "2027-01"
+    },
+    {
+      "ticker": "BMEB3",
+      "nome": "Banco Mercantil do Brasil",
+      "setor": "Bancos",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 1.3076,
+      "dataCom": "2026-12-22",
+      "pagamentoEm": "2027-01-13",
+      "aprovadoEm": "2026-12-17",
+      "referencia": "2º Semestre/2026",
       "mes": "2027-01"
     },
     {
@@ -8377,6 +8484,18 @@
       "mes": "2027-01"
     },
     {
+      "ticker": "TIMS3",
+      "nome": "TIM",
+      "setor": "Telecomunicações",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.1830192615,
+      "dataCom": "2026-12-21",
+      "pagamentoEm": "2027-01-22",
+      "aprovadoEm": "2026-12-14",
+      "referencia": "4º Trimestre/2026",
+      "mes": "2027-01"
+    },
+    {
       "ticker": "FRAS3",
       "nome": "Fras-le",
       "setor": "Autopeças e veículos",
@@ -8386,6 +8505,18 @@
       "pagamentoEm": "2027-01-25",
       "aprovadoEm": "2026-12-14",
       "referencia": "Anual/2026",
+      "mes": "2027-01"
+    },
+    {
+      "ticker": "MOTV3",
+      "nome": "Motiva (ex-CCR)",
+      "setor": "Transporte e infraestrutura",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.13889530415,
+      "dataCom": "2026-12-21",
+      "pagamentoEm": "2027-01-26",
+      "aprovadoEm": "2026-12-16",
+      "referencia": "Complementar/2026",
       "mes": "2027-01"
     },
     {
@@ -8401,6 +8532,18 @@
       "mes": "2027-01"
     },
     {
+      "ticker": "PEAB3",
+      "nome": "Participações Aliança da Bahia",
+      "setor": "Bolsa, holdings e serviços financeiros",
+      "tipo": "DIVIDENDO",
+      "valor": 0.78859605151,
+      "dataCom": "2026-12-21",
+      "pagamentoEm": "2027-01-31",
+      "aprovadoEm": "2026-12-16",
+      "referencia": "Anual/2026",
+      "mes": "2027-01"
+    },
+    {
       "ticker": "EGIE3",
       "nome": "Engie Brasil",
       "setor": "Energia elétrica: geração",
@@ -8410,6 +8553,18 @@
       "pagamentoEm": "2027-02-05",
       "aprovadoEm": "2026-08-05",
       "referencia": "1º Semestre/2026",
+      "mes": "2027-02"
+    },
+    {
+      "ticker": "PETR4",
+      "nome": "Petrobras",
+      "setor": "Petróleo e gás",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.59366387,
+      "dataCom": "2026-12-21",
+      "pagamentoEm": "2027-02-22",
+      "aprovadoEm": "2026-12-02",
+      "referencia": "Anual/2026",
       "mes": "2027-02"
     },
     {
@@ -8461,6 +8616,18 @@
       "mes": "2027-03"
     },
     {
+      "ticker": "WEGE3",
+      "nome": "WEG",
+      "setor": "Máquinas, equipamentos e aeroespacial",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.087575758,
+      "dataCom": "2026-12-18",
+      "pagamentoEm": "2027-03-10",
+      "aprovadoEm": "2026-12-15",
+      "referencia": "4º Trimestre/2026",
+      "mes": "2027-03"
+    },
+    {
       "ticker": "INTB3",
       "nome": "Intelbras",
       "setor": "Hardware e eletrônicos",
@@ -8482,6 +8649,42 @@
       "pagamentoEm": "2027-03-16",
       "aprovadoEm": "2025-12-29",
       "referencia": "Anual/2024",
+      "mes": "2027-03"
+    },
+    {
+      "ticker": "PGMN3",
+      "nome": "Pague Menos",
+      "setor": "Farmácias, higiene e beleza",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.2370769266,
+      "dataCom": "2026-12-22",
+      "pagamentoEm": "2027-03-17",
+      "aprovadoEm": "2026-12-15",
+      "referencia": "Anual/2026",
+      "mes": "2027-03"
+    },
+    {
+      "ticker": "PETR4",
+      "nome": "Petrobras",
+      "setor": "Petróleo e gás",
+      "tipo": "DIVIDENDO",
+      "valor": 0.3619396,
+      "dataCom": "2026-12-21",
+      "pagamentoEm": "2027-03-22",
+      "aprovadoEm": "2026-12-02",
+      "referencia": "Anual/2026",
+      "mes": "2027-03"
+    },
+    {
+      "ticker": "PETR4",
+      "nome": "Petrobras",
+      "setor": "Petróleo e gás",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.23172427,
+      "dataCom": "2026-12-21",
+      "pagamentoEm": "2027-03-22",
+      "aprovadoEm": "2026-12-02",
+      "referencia": "Anual/2026",
       "mes": "2027-03"
     },
     {
@@ -8590,6 +8793,18 @@
       "pagamentoEm": "2027-04-30",
       "aprovadoEm": "2026-09-30",
       "referencia": "3º Trimestre/2026",
+      "mes": "2027-04"
+    },
+    {
+      "ticker": "MYPK3",
+      "nome": "Iochpe-Maxion",
+      "setor": "Máquinas, equipamentos e aeroespacial",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.2520737,
+      "dataCom": "2026-12-21",
+      "pagamentoEm": "2027-04-30",
+      "aprovadoEm": "2026-12-16",
+      "referencia": "4º Trimestre/2026",
       "mes": "2027-04"
     },
     {
@@ -8761,6 +8976,18 @@
       "mes": "2027-04"
     },
     {
+      "ticker": "AUAU3",
+      "nome": "Petz Cobasi",
+      "setor": "Farmácias, higiene e beleza",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.1676676649,
+      "dataCom": "2026-12-21",
+      "pagamentoEm": "2027-05-17",
+      "aprovadoEm": "2026-12-16",
+      "referencia": "Anual/2026",
+      "mes": "2027-05"
+    },
+    {
       "ticker": "EMBJ3",
       "nome": "Embraer",
       "setor": "Máquinas, equipamentos e aeroespacial",
@@ -8782,6 +9009,18 @@
       "pagamentoEm": "2027-05-24",
       "aprovadoEm": "2026-08-13",
       "referencia": "3º Trimestre/2026",
+      "mes": "2027-05"
+    },
+    {
+      "ticker": "EMBJ3",
+      "nome": "Embraer",
+      "setor": "Máquinas, equipamentos e aeroespacial",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.14891130223,
+      "dataCom": "2026-12-21",
+      "pagamentoEm": "2027-05-24",
+      "aprovadoEm": "2026-12-10",
+      "referencia": "4º Trimestre/2026",
       "mes": "2027-05"
     },
     {
@@ -9013,6 +9252,18 @@
       "mes": "2027-06"
     },
     {
+      "ticker": "CMIG4",
+      "nome": "Cemig",
+      "setor": "Energia elétrica: transmissão",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.11359686721,
+      "dataCom": "2026-12-22",
+      "pagamentoEm": "2027-06-30",
+      "aprovadoEm": "2026-12-10",
+      "referencia": "Anual/2026",
+      "mes": "2027-06"
+    },
+    {
       "ticker": "MDNE3",
       "nome": "Moura Dubeux",
       "setor": "Construção civil e incorporação",
@@ -9119,18 +9370,6 @@
       "aprovadoEm": "2026-12-14",
       "referencia": "4º Trimestre/2026",
       "mes": "2027-07"
-    },
-    {
-      "ticker": "WEGE3",
-      "nome": "WEG",
-      "setor": "Máquinas, equipamentos e aeroespacial",
-      "tipo": "DIVIDENDO",
-      "valor": 0.412831673,
-      "dataCom": "2025-12-19",
-      "pagamentoEm": "2027-08-11",
-      "aprovadoEm": "2025-12-19",
-      "referencia": "1º Semestre/2025",
-      "mes": "2027-08"
     },
     {
       "ticker": "ODER4",
@@ -9421,6 +9660,18 @@
       "mes": "2027-12"
     },
     {
+      "ticker": "CMIG4",
+      "nome": "Cemig",
+      "setor": "Energia elétrica: transmissão",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.11359686721,
+      "dataCom": "2026-12-22",
+      "pagamentoEm": "2027-12-30",
+      "aprovadoEm": "2026-12-10",
+      "referencia": "Anual/2026",
+      "mes": "2027-12"
+    },
+    {
       "ticker": "GEPA4",
       "nome": "Rio Paranapanema Energia",
       "setor": "Energia elétrica: geração",
@@ -9577,18 +9828,6 @@
       "mes": "2028-06"
     },
     {
-      "ticker": "WEGE3",
-      "nome": "WEG",
-      "setor": "Máquinas, equipamentos e aeroespacial",
-      "tipo": "DIVIDENDO",
-      "valor": 0.412831673,
-      "dataCom": "2025-12-19",
-      "pagamentoEm": "2028-08-16",
-      "aprovadoEm": "2025-12-19",
-      "referencia": "1º Semestre/2025",
-      "mes": "2028-08"
-    },
-    {
       "ticker": "SHUL4",
       "nome": "Schulz",
       "setor": "Máquinas, equipamentos e aeroespacial",
@@ -9649,18 +9888,6 @@
       "mes": "2028-12"
     },
     {
-      "ticker": "BLAU3",
-      "nome": "Blau Farmacêutica",
-      "setor": "Medicamentos e saúde animal",
-      "tipo": "DIVIDENDO",
-      "valor": 0.56280720444,
-      "dataCom": "2025-12-18",
-      "pagamentoEm": "2028-12-31",
-      "aprovadoEm": "2025-12-15",
-      "referencia": "Complementar/2025",
-      "mes": "2028-12"
-    },
-    {
       "ticker": "GEPA4",
       "nome": "Rio Paranapanema Energia",
       "setor": "Energia elétrica: geração",
@@ -9709,6 +9936,18 @@
       "mes": null
     },
     {
+      "ticker": "CEAB3",
+      "nome": "C&A",
+      "setor": "Moda e vestuário",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.85116984,
+      "dataCom": "2026-12-22",
+      "pagamentoEm": null,
+      "aprovadoEm": "2026-12-17",
+      "referencia": "Anual/2026",
+      "mes": null
+    },
+    {
       "ticker": "CGRA4",
       "nome": "Grazziotin",
       "setor": "Moda e vestuário",
@@ -9733,6 +9972,18 @@
       "mes": null
     },
     {
+      "ticker": "CSMG3",
+      "nome": "Copasa",
+      "setor": "Saneamento e resíduos",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.1706161306,
+      "dataCom": "2026-12-22",
+      "pagamentoEm": null,
+      "aprovadoEm": "2026-12-17",
+      "referencia": "4º Trimestre/2026",
+      "mes": null
+    },
+    {
       "ticker": "EUCA4",
       "nome": "Eucatex",
       "setor": "Papel, celulose e madeira",
@@ -9742,6 +9993,18 @@
       "pagamentoEm": null,
       "aprovadoEm": "2025-12-16",
       "referencia": "Anual/2025",
+      "mes": null
+    },
+    {
+      "ticker": "EUCA4",
+      "nome": "Eucatex",
+      "setor": "Papel, celulose e madeira",
+      "tipo": "JRS CAP PROPRIO",
+      "valor": 0.55976,
+      "dataCom": "2026-12-21",
+      "pagamentoEm": null,
+      "aprovadoEm": "2026-12-15",
+      "referencia": "Anual/2026",
       "mes": null
     },
     {
@@ -9778,18 +10041,6 @@
       "pagamentoEm": null,
       "aprovadoEm": "2025-12-30",
       "referencia": "3º Trimestre/2025",
-      "mes": null
-    },
-    {
-      "ticker": "MTSA4",
-      "nome": "Metisa",
-      "setor": "Máquinas, equipamentos e aeroespacial",
-      "tipo": "DIVIDENDO",
-      "valor": 1.65,
-      "dataCom": "2025-12-18",
-      "pagamentoEm": null,
-      "aprovadoEm": "2025-12-11",
-      "referencia": "Anual/2024",
       "mes": null
     },
     {
