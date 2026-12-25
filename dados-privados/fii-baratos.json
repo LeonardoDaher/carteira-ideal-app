@@ -3,14 +3,14 @@
   "acessoRestrito": true,
   "instagram": "acarteiraideal",
   "versaoMetodologia": "1.5.0",
-  "geradoEm": "2026-12-24T17:12:53.919Z",
-  "dataExecucao": "2026-12-24",
+  "geradoEm": "2026-12-25T08:14:48.886Z",
+  "dataExecucao": "2026-12-25",
   "dataCotacoes": "2026-12-20",
   "ultimoPregaoDiario": "2026-12-18",
   "competenciaReferencia": "2026-10",
   "pastaAuditoria": "auditoria/fii-baratos/2026-12-01",
-  "hashResultado": "10d1f51dff2ca4d094df8c4d10048b68cc4cc935488de6a7bebeef681631185c",
-  "hashInsumos": "31e9f8815c4133b786724f4b06d5b4a45608606a3a61a003ab95dcb0b549443a",
+  "hashResultado": "88124449392f95e2bf46fa1c5bfe6aee7863d37238c8033216a60ccaa1baab34",
+  "hashInsumos": "3b76ca94f91d1f71ac7757b394dd02d40f299d3a1325370ae48b754accf18ebd",
   "hashConfig": "52e4151b4f1891858892ad3aecd873f6f47676f67503d261015a6cec375abec7",
   "tamanhoDaLista": 15,
   "universo": 216,
@@ -1801,7 +1801,7 @@
       "setor": "Shoppings",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-16 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-16 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "BICE11",
@@ -1809,7 +1809,7 @@
       "setor": "Papel (CRI)",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-16 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-16 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "BIPE11",
@@ -1818,6 +1818,14 @@
       "etapa": "precos",
       "codigo": "sem_preco_diario",
       "motivo": "Sem preço diário da B3 (histórico com 21 pregões, mínimo 21; fundo fora do histórico)."
+    },
+    {
+      "ticker": "BLMO11",
+      "nome": "VBI OFFICE FUND II FII",
+      "setor": "Escritórios",
+      "etapa": "precos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Cotação de 2026-12-17 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "BTSG11",
@@ -1833,7 +1841,7 @@
       "setor": "Outros",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 17 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 18 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "BTWR11",
@@ -1852,12 +1860,20 @@
       "motivo": "Sem preço diário da B3 (histórico com 21 pregões, mínimo 21; fundo fora do histórico)."
     },
     {
+      "ticker": "CXTL11",
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIARIO CAIXA SEQ LOGISTICA RENDA",
+      "setor": "Logística",
+      "etapa": "precos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Cotação de 2026-12-17 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+    },
+    {
       "ticker": "DOVL11",
       "nome": "DOVEL FII",
       "setor": "Papel (CRI)",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 17 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-07 (B3 (boletim diário)), 18 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "ERPA11",
@@ -1865,7 +1881,23 @@
       "setor": "Híbrido",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-15 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-15 (B3 (boletim diário)), 10 dias antes da execução (máximo 7)."
+    },
+    {
+      "ticker": "GLCR11",
+      "nome": "FII GALAPAGOS HEDGE FUND",
+      "setor": "Papel (CRI)",
+      "etapa": "precos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Cotação de 2026-12-17 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+    },
+    {
+      "ticker": "GLPF11",
+      "nome": "FII GALAPAGOS FEEDER LOGIST RESP LTDA",
+      "setor": "Logística",
+      "etapa": "precos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Cotação de 2026-12-17 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "HBRH11",
@@ -1889,7 +1921,7 @@
       "setor": "Escritórios",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 27 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 28 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "JASC11",
@@ -1897,7 +1929,7 @@
       "setor": "Varejo e renda urbana",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-15 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-15 (B3 (boletim diário)), 10 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "JPPA11",
@@ -1921,7 +1953,7 @@
       "setor": "Híbrido",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-14 (B3 (boletim diário)), 10 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-14 (B3 (boletim diário)), 11 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "LVBI11",
@@ -1929,7 +1961,7 @@
       "setor": "Logística",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-14 (B3 (boletim diário)), 10 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-14 (B3 (boletim diário)), 11 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "OUJP11",
@@ -1937,7 +1969,7 @@
       "setor": "Papel (CRI)",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-11 (B3 (boletim diário)), 13 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-11 (B3 (boletim diário)), 14 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "PMFO11",
@@ -1945,7 +1977,7 @@
       "setor": "Fundo de fundos",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 27 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-11-27 (B3 (boletim diário)), 28 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "PNRC11",
@@ -2009,7 +2041,7 @@
       "setor": "Logística",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-16 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-16 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "STRX11",
@@ -2025,7 +2057,7 @@
       "setor": "Escritórios",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-15 (B3 (boletim diário)), 9 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-15 (B3 (boletim diário)), 10 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "VCRR11",
@@ -2033,7 +2065,7 @@
       "setor": "Logística",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-14 (B3 (boletim diário)), 10 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-14 (B3 (boletim diário)), 11 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "VERE11",
@@ -2042,6 +2074,14 @@
       "etapa": "precos",
       "codigo": "sem_preco_diario",
       "motivo": "Sem preço diário da B3 (histórico com 21 pregões, mínimo 21; fundo fora do histórico)."
+    },
+    {
+      "ticker": "VGRH11",
+      "nome": "HEDGE VGR CRÉDITO FII DE RESP LTDA",
+      "setor": "Híbrido",
+      "etapa": "precos",
+      "codigo": "cotacao_defasada",
+      "motivo": "Cotação de 2026-12-17 (B3 (boletim diário)), 8 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "VJFD11",
@@ -2073,7 +2113,7 @@
       "setor": "Papel (CRI)",
       "etapa": "precos",
       "codigo": "cotacao_defasada",
-      "motivo": "Cotação de 2026-12-10 (B3 (boletim diário)), 14 dias antes da execução (máximo 7)."
+      "motivo": "Cotação de 2026-12-10 (B3 (boletim diário)), 15 dias antes da execução (máximo 7)."
     },
     {
       "ticker": "XPIN11",
@@ -2098,14 +2138,6 @@
       "etapa": "dados",
       "codigo": "dados_insuficientes",
       "motivo": "só 8 meses com rendimento nos últimos 12"
-    },
-    {
-      "ticker": "VGRH11",
-      "nome": "HEDGE VGR CRÉDITO FII DE RESP LTDA",
-      "setor": "Híbrido",
-      "etapa": "dados",
-      "codigo": "dados_insuficientes",
-      "motivo": "só 2 meses com rendimento nos últimos 12"
     },
     {
       "ticker": "ABCP11",
@@ -2186,14 +2218,6 @@
       "etapa": "classificacao",
       "codigo": "misto",
       "motivo": "imóveis 36%, recebíveis 0%, cotas 55%"
-    },
-    {
-      "ticker": "BLMO11",
-      "nome": "VBI OFFICE FUND II FII",
-      "setor": "Escritórios",
-      "etapa": "tijolo",
-      "codigo": "liquidez_baixa",
-      "motivo": "volume mediano de R$ 0 por dia (mínimo 300.000)"
     },
     {
       "ticker": "BNFS11",
@@ -2306,14 +2330,6 @@
       "etapa": "classificacao",
       "codigo": "fundo_de_fundos",
       "motivo": "imóveis 0%, recebíveis 0%, cotas 94%"
-    },
-    {
-      "ticker": "CXTL11",
-      "nome": "FUNDO DE INVESTIMENTO IMOBILIARIO CAIXA SEQ LOGISTICA RENDA",
-      "setor": "Logística",
-      "etapa": "tijolo",
-      "codigo": "liquidez_baixa",
-      "motivo": "volume mediano de R$ 0 por dia (mínimo 300.000)"
     },
     {
       "ticker": "CYCR11",
@@ -2450,22 +2466,6 @@
       "etapa": "classificacao",
       "codigo": "fundo_de_fundos",
       "motivo": "imóveis 18%, recebíveis 8%, cotas 70%"
-    },
-    {
-      "ticker": "GLCR11",
-      "nome": "FII GALAPAGOS HEDGE FUND",
-      "setor": "Papel (CRI)",
-      "etapa": "papel",
-      "codigo": "liquidez_baixa",
-      "motivo": "volume mediano de R$ 749 por dia (mínimo 300.000)"
-    },
-    {
-      "ticker": "GLPF11",
-      "nome": "FII GALAPAGOS FEEDER LOGIST RESP LTDA",
-      "setor": "Logística",
-      "etapa": "classificacao",
-      "codigo": "fundo_de_fundos",
-      "motivo": "imóveis 0%, recebíveis 1%, cotas 99%"
     },
     {
       "ticker": "GRUL11",
