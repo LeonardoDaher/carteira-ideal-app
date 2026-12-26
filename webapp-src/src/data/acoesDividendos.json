@@ -1,19 +1,19 @@
 {
   "publicado": true,
   "versaoMetodologia": "1.1.0",
-  "geradoEm": "2026-12-25T10:32:54.215Z",
-  "dataExecucao": "2026-12-25",
+  "geradoEm": "2026-12-26T09:59:12.326Z",
+  "dataExecucao": "2026-12-26",
   "dataPrecos": "2026-12-23",
   "pastaAuditoria": "auditoria/acoes-dividendos/2026-12-01",
-  "hashResultado": "843065e10f5c71d0cffb87a5cedeade9044deba33cd797b65005445281f63714",
-  "hashInsumos": "f6f972084ee9d5fc5c6efa4aa18280322841a4c06b6b3f27c23561c5a183f815",
+  "hashResultado": "f32d36819abd5177c0b057ec5a3473a020e9fe62a9ca7ddf3d54cedfb438c676",
+  "hashInsumos": "1af2084f833eec514b80f568453cc6e46ac4097cb44b79019e9755e2da774073",
   "hashConfig": "f484e5d2dfa904f32eb1a3d137e710ecb515a1e5f96a46c9c18ea953516979c4",
   "modoAuditoria": "diaria",
   "auditoriaCompletaEm": "2026-12-01",
   "tamanhoDaLista": 15,
   "rankingAteOnde": 100,
   "universo": 229,
-  "avaliadas": 103,
+  "avaliadas": 102,
   "aviso": "Não é recomendação de investimento. Esta lista ordena as ações da B3 pelo dividend yield dos últimos 12 meses: os proventos em dinheiro por ação (dividendos e juros sobre capital próprio, brutos) com data com nos últimos 12 meses, divididos pelo preço de fechamento mais recente, com dados publicados pela B3, pela mesma fórmula para todas, sem nota nem opinião nossa. Dividend yield alto não quer dizer que a ação é boa nem que o pagamento vai se repetir: pode vir de um provento extraordinário, de preço em queda ou de lucro que não volta. O passado não garante o futuro. Rentabilidade passada não garante rentabilidade futura e investir em ações pode causar perda de parte ou de todo o dinheiro aplicado. Converse com um profissional certificado antes de investir.",
   "parametros": {
     "janelaDias": 365,
@@ -24,7 +24,7 @@
   },
   "contagens": {
     "ranking": 100,
-    "exclusoes": 126
+    "exclusoes": 127
   },
   "dyPorTicker": {
     "PETR4": 0.12451,
@@ -55,7 +55,6 @@
     "MTSA4": 0.023919,
     "FRAS3": 0.026605,
     "POMO4": 0.094855,
-    "LEVE3": 0.09502,
     "RSUL4": 0,
     "MOTV3": 0.058254,
     "ECOR3": 0.044089,
@@ -258,12 +257,12 @@
       "id": "dados_b3",
       "descricao": "A B3 não tem proventos publicados para a empresa",
       "entram": 144,
-      "saem": 30
+      "saem": 31
     },
     {
       "id": "proventos",
       "descricao": "Não pagou proventos em dinheiro nos últimos 365 dias (2025-12-23 a 2026-12-23)",
-      "entram": 114,
+      "entram": 113,
       "saem": 11
     }
   ],
@@ -1178,48 +1177,6 @@
     },
     {
       "posicao": 20,
-      "ticker": "LEVE3",
-      "nome": "Mahle Metal Leve",
-      "setor": "Autopeças e veículos",
-      "classe": "ON",
-      "cotacao": 32.06,
-      "dataCotacao": "2026-12-23",
-      "dy": 0.09502,
-      "proventosPorAcao": 3.046355,
-      "dividendos": 2.036268,
-      "jcp": 1.010087,
-      "rendimentos": 0,
-      "pagamentos": 3,
-      "ultimaDataCom": "2026-12-16",
-      "primeiraDataCom": "2026-04-29",
-      "historicoParcial": false,
-      "ajustesAplicados": [],
-      "alertas": [],
-      "proventos": [
-        {
-          "dataCom": "2026-12-16",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.2431419
-        },
-        {
-          "dataCom": "2026-11-13",
-          "tipo": "JRS CAP PROPRIO",
-          "valor": 0.76694499
-        },
-        {
-          "dataCom": "2026-04-29",
-          "tipo": "DIVIDENDO",
-          "valor": 1.78290401
-        },
-        {
-          "dataCom": "2026-04-29",
-          "tipo": "DIVIDENDO",
-          "valor": 0.25336381
-        }
-      ]
-    },
-    {
-      "posicao": 21,
       "ticker": "POMO4",
       "nome": "Marcopolo",
       "setor": "Autopeças e veículos",
@@ -1256,7 +1213,7 @@
       ]
     },
     {
-      "posicao": 22,
+      "posicao": 21,
       "ticker": "CMIG4",
       "nome": "Cemig",
       "setor": "Energia elétrica: transmissão",
@@ -1328,7 +1285,7 @@
       ]
     },
     {
-      "posicao": 23,
+      "posicao": 22,
       "ticker": "CPLE3",
       "nome": "Copel",
       "setor": "Energia elétrica: distribuição",
@@ -1375,7 +1332,7 @@
       ]
     },
     {
-      "posicao": 24,
+      "posicao": 23,
       "ticker": "CPFE3",
       "nome": "CPFL Energia",
       "setor": "Energia elétrica: distribuição",
@@ -1402,7 +1359,7 @@
       ]
     },
     {
-      "posicao": 25,
+      "posicao": 24,
       "ticker": "PSSA3",
       "nome": "Porto Seguro",
       "setor": "Seguros e previdência",
@@ -1454,7 +1411,7 @@
       ]
     },
     {
-      "posicao": 26,
+      "posicao": 25,
       "ticker": "JHSF3",
       "nome": "JHSF",
       "setor": "Shoppings e imóveis comerciais",
@@ -1536,7 +1493,7 @@
       ]
     },
     {
-      "posicao": 27,
+      "posicao": 26,
       "ticker": "CURY3",
       "nome": "Cury",
       "setor": "Construção civil e incorporação",
@@ -1580,7 +1537,7 @@
       ]
     },
     {
-      "posicao": 28,
+      "posicao": 27,
       "ticker": "FIQE3",
       "nome": "Unifique",
       "setor": "Telecomunicações",
@@ -1644,7 +1601,7 @@
       ]
     },
     {
-      "posicao": 29,
+      "posicao": 28,
       "ticker": "SANB11",
       "nome": "Santander Brasil",
       "setor": "Bancos",
@@ -1691,7 +1648,7 @@
       ]
     },
     {
-      "posicao": 30,
+      "posicao": 29,
       "ticker": "TAEE11",
       "nome": "Taesa",
       "setor": "Energia elétrica: transmissão",
@@ -1743,7 +1700,7 @@
       ]
     },
     {
-      "posicao": 31,
+      "posicao": 30,
       "ticker": "ISAE4",
       "nome": "ISA Energia",
       "setor": "Energia elétrica: transmissão",
@@ -1815,7 +1772,7 @@
       ]
     },
     {
-      "posicao": 32,
+      "posicao": 31,
       "ticker": "CAML3",
       "nome": "Camil",
       "setor": "Alimentos e bebidas",
@@ -1857,7 +1814,7 @@
       ]
     },
     {
-      "posicao": 33,
+      "posicao": 32,
       "ticker": "SEER3",
       "nome": "Ser Educacional",
       "setor": "Educação",
@@ -1899,7 +1856,7 @@
       ]
     },
     {
-      "posicao": 34,
+      "posicao": 33,
       "ticker": "CXSE3",
       "nome": "Caixa Seguridade",
       "setor": "Seguros e previdência",
@@ -1946,7 +1903,7 @@
       ]
     },
     {
-      "posicao": 35,
+      "posicao": 34,
       "ticker": "TGMA3",
       "nome": "Tegma",
       "setor": "Transporte e infraestrutura",
@@ -1988,7 +1945,7 @@
       ]
     },
     {
-      "posicao": 36,
+      "posicao": 35,
       "ticker": "PINE4",
       "nome": "Banco Pine",
       "setor": "Bancos",
@@ -2035,7 +1992,7 @@
       ]
     },
     {
-      "posicao": 37,
+      "posicao": 36,
       "ticker": "UGPA3",
       "nome": "Ultrapar",
       "setor": "Distribuição de combustíveis e etanol",
@@ -2067,7 +2024,7 @@
       ]
     },
     {
-      "posicao": 38,
+      "posicao": 37,
       "ticker": "BMGB4",
       "nome": "Banco BMG",
       "setor": "Bancos",
@@ -2104,7 +2061,7 @@
       ]
     },
     {
-      "posicao": 39,
+      "posicao": 38,
       "ticker": "B3SA3",
       "nome": "B3",
       "setor": "Bolsa, holdings e serviços financeiros",
@@ -2176,7 +2133,7 @@
       ]
     },
     {
-      "posicao": 40,
+      "posicao": 39,
       "ticker": "RANI3",
       "nome": "Irani",
       "setor": "Papel, celulose e madeira",
@@ -2223,7 +2180,7 @@
       ]
     },
     {
-      "posicao": 41,
+      "posicao": 40,
       "ticker": "MOTV3",
       "nome": "Motiva (ex-CCR)",
       "setor": "Transporte e infraestrutura",
@@ -2260,7 +2217,7 @@
       ]
     },
     {
-      "posicao": 42,
+      "posicao": 41,
       "ticker": "BRAP4",
       "nome": "Bradespar",
       "setor": "Mineração",
@@ -2292,7 +2249,7 @@
       ]
     },
     {
-      "posicao": 43,
+      "posicao": 42,
       "ticker": "EVEN3",
       "nome": "Even",
       "setor": "Construção civil e incorporação",
@@ -2319,7 +2276,7 @@
       ]
     },
     {
-      "posicao": 44,
+      "posicao": 43,
       "ticker": "RENT3",
       "nome": "Localiza",
       "setor": "Locação de veículos e frotas",
@@ -2356,7 +2313,7 @@
       ]
     },
     {
-      "posicao": 45,
+      "posicao": 44,
       "ticker": "SMFT3",
       "nome": "Smart Fit",
       "setor": "Turismo, lazer e restaurantes",
@@ -2398,7 +2355,7 @@
       ]
     },
     {
-      "posicao": 46,
+      "posicao": 45,
       "ticker": "HYPE3",
       "nome": "Hypera Pharma",
       "setor": "Medicamentos e saúde animal",
@@ -2440,7 +2397,7 @@
       ]
     },
     {
-      "posicao": 47,
+      "posicao": 46,
       "ticker": "ASAI3",
       "nome": "Assaí",
       "setor": "Varejo alimentar",
@@ -2472,7 +2429,7 @@
       ]
     },
     {
-      "posicao": 48,
+      "posicao": 47,
       "ticker": "CMIN3",
       "nome": "CSN Mineração",
       "setor": "Mineração",
@@ -2509,7 +2466,7 @@
       ]
     },
     {
-      "posicao": 49,
+      "posicao": 48,
       "ticker": "ECOR3",
       "nome": "Ecorodovias",
       "setor": "Transporte e infraestrutura",
@@ -2536,7 +2493,7 @@
       ]
     },
     {
-      "posicao": 50,
+      "posicao": 49,
       "ticker": "EGIE3",
       "nome": "Engie Brasil",
       "setor": "Energia elétrica: geração",
@@ -2573,7 +2530,7 @@
       ]
     },
     {
-      "posicao": 51,
+      "posicao": 50,
       "ticker": "PNVL3",
       "nome": "Panvel (Dimed)",
       "setor": "Farmácias, higiene e beleza",
@@ -2660,7 +2617,7 @@
       ]
     },
     {
-      "posicao": 52,
+      "posicao": 51,
       "ticker": "MULT3",
       "nome": "Multiplan",
       "setor": "Shoppings e imóveis comerciais",
@@ -2702,7 +2659,7 @@
       ]
     },
     {
-      "posicao": 53,
+      "posicao": 52,
       "ticker": "BBAS3",
       "nome": "Banco do Brasil",
       "setor": "Bancos",
@@ -2764,7 +2721,7 @@
       ]
     },
     {
-      "posicao": 54,
+      "posicao": 53,
       "ticker": "MILS3",
       "nome": "Mills",
       "setor": "Serviços e locação de equipamentos",
@@ -2791,7 +2748,7 @@
       ]
     },
     {
-      "posicao": 55,
+      "posicao": 54,
       "ticker": "TEND3",
       "nome": "Tenda",
       "setor": "Construção civil e incorporação",
@@ -2818,7 +2775,7 @@
       ]
     },
     {
-      "posicao": 56,
+      "posicao": 55,
       "ticker": "VBBR3",
       "nome": "Vibra Energia",
       "setor": "Distribuição de combustíveis e etanol",
@@ -2855,7 +2812,7 @@
       ]
     },
     {
-      "posicao": 57,
+      "posicao": 56,
       "ticker": "VALE3",
       "nome": "Vale",
       "setor": "Mineração",
@@ -2887,7 +2844,7 @@
       ]
     },
     {
-      "posicao": 58,
+      "posicao": 57,
       "ticker": "GOAU4",
       "nome": "Metalúrgica Gerdau",
       "setor": "Siderurgia e metalurgia",
@@ -2929,7 +2886,7 @@
       ]
     },
     {
-      "posicao": 59,
+      "posicao": 58,
       "ticker": "ABEV3",
       "nome": "Ambev",
       "setor": "Alimentos e bebidas",
@@ -2973,7 +2930,7 @@
       ]
     },
     {
-      "posicao": 60,
+      "posicao": 59,
       "ticker": "GGBR4",
       "nome": "Gerdau",
       "setor": "Siderurgia e metalurgia",
@@ -3015,7 +2972,7 @@
       ]
     },
     {
-      "posicao": 61,
+      "posicao": 60,
       "ticker": "VIVT3",
       "nome": "Vivo (Telefônica Brasil)",
       "setor": "Telecomunicações",
@@ -3087,7 +3044,7 @@
       ]
     },
     {
-      "posicao": 62,
+      "posicao": 61,
       "ticker": "BMOB3",
       "nome": "Bemobi",
       "setor": "Software e serviços de TI",
@@ -3129,7 +3086,7 @@
       ]
     },
     {
-      "posicao": 63,
+      "posicao": 62,
       "ticker": "TIMS3",
       "nome": "TIM",
       "setor": "Telecomunicações",
@@ -3171,7 +3128,7 @@
       ]
     },
     {
-      "posicao": 64,
+      "posicao": 63,
       "ticker": "SBSP3",
       "nome": "Sabesp",
       "setor": "Saneamento e resíduos",
@@ -3214,7 +3171,7 @@
       ]
     },
     {
-      "posicao": 65,
+      "posicao": 64,
       "ticker": "FLRY3",
       "nome": "Fleury",
       "setor": "Hospitais, planos e diagnósticos",
@@ -3246,7 +3203,7 @@
       ]
     },
     {
-      "posicao": 66,
+      "posicao": 65,
       "ticker": "ALUP11",
       "nome": "Alupar",
       "setor": "Energia elétrica: transmissão",
@@ -3293,7 +3250,7 @@
       ]
     },
     {
-      "posicao": 67,
+      "posicao": 66,
       "ticker": "TFCO4",
       "nome": "Track&Field",
       "setor": "Moda e vestuário",
@@ -3335,7 +3292,7 @@
       ]
     },
     {
-      "posicao": 68,
+      "posicao": 67,
       "ticker": "SIMH3",
       "nome": "Simpar",
       "setor": "Locação de veículos e frotas",
@@ -3362,7 +3319,7 @@
       ]
     },
     {
-      "posicao": 69,
+      "posicao": 68,
       "ticker": "IGTI11",
       "nome": "Iguatemi",
       "setor": "Shoppings e imóveis comerciais",
@@ -3404,7 +3361,7 @@
       ]
     },
     {
-      "posicao": 70,
+      "posicao": 69,
       "ticker": "EZTC3",
       "nome": "EZTEC",
       "setor": "Construção civil e incorporação",
@@ -3441,7 +3398,7 @@
       ]
     },
     {
-      "posicao": 71,
+      "posicao": 70,
       "ticker": "ANIM3",
       "nome": "Ânima",
       "setor": "Educação",
@@ -3468,7 +3425,7 @@
       ]
     },
     {
-      "posicao": 72,
+      "posicao": 71,
       "ticker": "ITSA4",
       "nome": "Itaúsa",
       "setor": "Bolsa, holdings e serviços financeiros",
@@ -3520,7 +3477,7 @@
       ]
     },
     {
-      "posicao": 73,
+      "posicao": 72,
       "ticker": "IRBR3",
       "nome": "IRB Brasil RE",
       "setor": "Seguros e previdência",
@@ -3567,7 +3524,7 @@
       ]
     },
     {
-      "posicao": 74,
+      "posicao": 73,
       "ticker": "FRAS3",
       "nome": "Fras-le",
       "setor": "Autopeças e veículos",
@@ -3599,7 +3556,7 @@
       ]
     },
     {
-      "posicao": 75,
+      "posicao": 74,
       "ticker": "MYPK3",
       "nome": "Iochpe-Maxion",
       "setor": "Máquinas, equipamentos e aeroespacial",
@@ -3626,7 +3583,7 @@
       ]
     },
     {
-      "posicao": 76,
+      "posicao": 75,
       "ticker": "RADL3",
       "nome": "RaiaDrogasil",
       "setor": "Farmácias, higiene e beleza",
@@ -3673,7 +3630,7 @@
       ]
     },
     {
-      "posicao": 77,
+      "posicao": 76,
       "ticker": "MLAS3",
       "nome": "Multilaser",
       "setor": "Hardware e eletrônicos",
@@ -3700,7 +3657,7 @@
       ]
     },
     {
-      "posicao": 78,
+      "posicao": 77,
       "ticker": "ITUB4",
       "nome": "Itaú Unibanco",
       "setor": "Bancos",
@@ -3792,7 +3749,7 @@
       ]
     },
     {
-      "posicao": 79,
+      "posicao": 78,
       "ticker": "MDIA3",
       "nome": "M. Dias Branco",
       "setor": "Alimentos e bebidas",
@@ -3874,7 +3831,7 @@
       ]
     },
     {
-      "posicao": 80,
+      "posicao": 79,
       "ticker": "CSMG3",
       "nome": "Copasa",
       "setor": "Saneamento e resíduos",
@@ -3921,7 +3878,7 @@
       ]
     },
     {
-      "posicao": 81,
+      "posicao": 80,
       "ticker": "INTB3",
       "nome": "Intelbras",
       "setor": "Hardware e eletrônicos",
@@ -3953,7 +3910,7 @@
       ]
     },
     {
-      "posicao": 82,
+      "posicao": 81,
       "ticker": "TOTS3",
       "nome": "Totvs",
       "setor": "Software e serviços de TI",
@@ -3995,7 +3952,7 @@
       ]
     },
     {
-      "posicao": 83,
+      "posicao": 82,
       "ticker": "RDOR3",
       "nome": "Rede D'Or",
       "setor": "Hospitais, planos e diagnósticos",
@@ -4037,7 +3994,7 @@
       ]
     },
     {
-      "posicao": 84,
+      "posicao": 83,
       "ticker": "SUZB3",
       "nome": "Suzano",
       "setor": "Papel, celulose e madeira",
@@ -4069,7 +4026,7 @@
       ]
     },
     {
-      "posicao": 85,
+      "posicao": 84,
       "ticker": "BPAC11",
       "nome": "BTG Pactual",
       "setor": "Bancos",
@@ -4101,7 +4058,7 @@
       ]
     },
     {
-      "posicao": 86,
+      "posicao": 85,
       "ticker": "SAPR11",
       "nome": "Sanepar",
       "setor": "Saneamento e resíduos",
@@ -4128,7 +4085,7 @@
       ]
     },
     {
-      "posicao": 87,
+      "posicao": 86,
       "ticker": "TTEN3",
       "nome": "3tentos",
       "setor": "Agronegócio, açúcar e etanol",
@@ -4155,7 +4112,7 @@
       ]
     },
     {
-      "posicao": 88,
+      "posicao": 87,
       "ticker": "LWSA3",
       "nome": "Locaweb",
       "setor": "Software e serviços de TI",
@@ -4182,7 +4139,7 @@
       ]
     },
     {
-      "posicao": 89,
+      "posicao": 88,
       "ticker": "SMTO3",
       "nome": "São Martinho",
       "setor": "Agronegócio, açúcar e etanol",
@@ -4209,7 +4166,7 @@
       ]
     },
     {
-      "posicao": 90,
+      "posicao": 89,
       "ticker": "OPCT3",
       "nome": "OceanPact",
       "setor": "Petróleo e gás",
@@ -4236,7 +4193,7 @@
       ]
     },
     {
-      "posicao": 91,
+      "posicao": 90,
       "ticker": "BRAV3",
       "nome": "Brava Energia",
       "setor": "Petróleo e gás",
@@ -4263,7 +4220,7 @@
       ]
     },
     {
-      "posicao": 92,
+      "posicao": 91,
       "ticker": "VULC3",
       "nome": "Vulcabras",
       "setor": "Calçados e artigos esportivos",
@@ -4290,7 +4247,7 @@
       ]
     },
     {
-      "posicao": 93,
+      "posicao": 92,
       "ticker": "EQTL3",
       "nome": "Equatorial",
       "setor": "Energia elétrica: distribuição",
@@ -4322,7 +4279,7 @@
       ]
     },
     {
-      "posicao": 94,
+      "posicao": 93,
       "ticker": "ENGI11",
       "nome": "Energisa",
       "setor": "Energia elétrica: distribuição",
@@ -4349,7 +4306,7 @@
       ]
     },
     {
-      "posicao": 95,
+      "posicao": 94,
       "ticker": "MGLU3",
       "nome": "Magazine Luiza",
       "setor": "Varejo de eletro, móveis e e-commerce",
@@ -4376,7 +4333,7 @@
       ]
     },
     {
-      "posicao": 96,
+      "posicao": 95,
       "ticker": "WEGE3",
       "nome": "WEG",
       "setor": "Máquinas, equipamentos e aeroespacial",
@@ -4418,7 +4375,7 @@
       ]
     },
     {
-      "posicao": 97,
+      "posicao": 96,
       "ticker": "COGN3",
       "nome": "Cogna",
       "setor": "Educação",
@@ -4445,7 +4402,7 @@
       ]
     },
     {
-      "posicao": 98,
+      "posicao": 97,
       "ticker": "BEEF3",
       "nome": "Minerva",
       "setor": "Carnes e proteínas",
@@ -4472,7 +4429,7 @@
       ]
     },
     {
-      "posicao": 99,
+      "posicao": 98,
       "ticker": "RAIL3",
       "nome": "Rumo",
       "setor": "Transporte e infraestrutura",
@@ -4499,7 +4456,7 @@
       ]
     },
     {
-      "posicao": 100,
+      "posicao": 99,
       "ticker": "EMBJ3",
       "nome": "Embraer",
       "setor": "Máquinas, equipamentos e aeroespacial",
@@ -4537,6 +4494,33 @@
           "dataCom": "2026-05-11",
           "tipo": "DIVIDENDO",
           "valor": 0.01074142
+        }
+      ]
+    },
+    {
+      "posicao": 100,
+      "ticker": "QUAL3",
+      "nome": "Qualicorp",
+      "setor": "Hospitais, planos e diagnósticos",
+      "classe": "ON",
+      "cotacao": 1.68,
+      "dataCotacao": "2026-12-23",
+      "dy": 0.005346,
+      "proventosPorAcao": 0.008982,
+      "dividendos": 0.008982,
+      "jcp": 0,
+      "rendimentos": 0,
+      "pagamentos": 1,
+      "ultimaDataCom": "2026-06-29",
+      "primeiraDataCom": "2026-06-29",
+      "historicoParcial": false,
+      "ajustesAplicados": [],
+      "alertas": [],
+      "proventos": [
+        {
+          "dataCom": "2026-06-29",
+          "tipo": "DIVIDENDO",
+          "valor": 0.0089816
         }
       ]
     }
@@ -5293,6 +5277,14 @@
       "etapa": "dados_b3",
       "codigo": "sem_dados_b3",
       "motivo": "A B3 não tem proventos publicados para a empresa."
+    },
+    {
+      "ticker": "LEVE3",
+      "nome": "Mahle Metal Leve",
+      "setor": "Autopeças e veículos",
+      "etapa": "dados_b3",
+      "codigo": "sem_dados_b3",
+      "motivo": "A B3 não tem cadastro para este código."
     },
     {
       "ticker": "HBSA3",
