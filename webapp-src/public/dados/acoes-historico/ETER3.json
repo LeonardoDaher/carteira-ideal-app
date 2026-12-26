@@ -1,9 +1,9 @@
 {
   "ticker": "ETER3",
-  "geradoEm": "2026-12-19T12:31:29.258Z",
+  "geradoEm": "2026-12-26T13:27:02.260Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2024-08-12",
-  "ate": "2026-12-18",
+  "ate": "2026-12-23",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -595,6 +595,9 @@
     ["2026-12-15",3.54,3.59,3.49,3.58,292],
     ["2026-12-16",3.53,3.56,3.45,3.46,269],
     ["2026-12-17",3.46,3.46,3.3,3.37,636],
-    ["2026-12-18",3.32,3.4,3.23,3.4,356]
+    ["2026-12-18",3.32,3.4,3.23,3.4,356],
+    ["2026-12-21",3.44,3.6,3.23,3.53,1078],
+    ["2026-12-22",3.45,3.65,3.45,3.45,324],
+    ["2026-12-23",3.46,3.9,3.45,3.86,1251]
   ]
 }

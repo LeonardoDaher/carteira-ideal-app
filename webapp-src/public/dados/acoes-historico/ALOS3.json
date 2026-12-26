@@ -1,9 +1,9 @@
 {
   "ticker": "ALOS3",
-  "geradoEm": "2026-12-19T12:31:29.258Z",
+  "geradoEm": "2026-12-26T13:27:02.260Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2023-10-25",
-  "ate": "2026-12-18",
+  "ate": "2026-12-23",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -793,6 +793,9 @@
     ["2026-12-15",26.7,27.02,26.49,26.8,119913],
     ["2026-12-16",27,27.53,26.76,27.38,170565],
     ["2026-12-17",27.51,27.69,26.99,27.16,80708],
-    ["2026-12-18",27.14,27.17,26.75,27.17,161295]
+    ["2026-12-18",27.14,27.17,26.75,27.17,161295],
+    ["2026-12-21",26.9,27.43,26.9,27.21,99246],
+    ["2026-12-22",26.89,27.09,26.61,26.98,79055],
+    ["2026-12-23",27.12,27.47,26.87,27.25,67347]
   ]
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "EMBJ3",
-  "geradoEm": "2026-12-19T12:31:29.258Z",
+  "geradoEm": "2026-12-26T13:27:02.260Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2025-11-03",
-  "ate": "2026-12-18",
+  "ate": "2026-12-23",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -287,6 +287,9 @@
     ["2026-12-15",112.78,113.45,111.6,111.6,346315],
     ["2026-12-16",111.6,113.14,111.6,111.9,467912],
     ["2026-12-17",112.17,112.81,110.4,110.93,401460],
-    ["2026-12-18",111.02,111.65,108.3,111.65,519558]
+    ["2026-12-18",111.02,111.65,108.3,111.65,519558],
+    ["2026-12-21",111.45,113.11,110.12,111.65,457778],
+    ["2026-12-22",109.5,112,108.9,111.65,434049],
+    ["2026-12-23",112.15,115.82,111.32,115.47,621737]
   ]
 }

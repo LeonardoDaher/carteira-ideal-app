@@ -1,9 +1,9 @@
 {
   "ticker": "ISAE3",
-  "geradoEm": "2026-12-19T12:31:29.258Z",
+  "geradoEm": "2026-12-26T13:27:02.260Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2024-11-18",
-  "ate": "2026-12-18",
+  "ate": "2026-12-23",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -526,6 +526,9 @@
     ["2026-12-15",34.76,34.99,34.06,34.93,55],
     ["2026-12-16",35.19,36,35.03,35.21,152],
     ["2026-12-17",36,36,34.87,35.41,74],
-    ["2026-12-18",35.45,36.29,35.45,36.25,39]
+    ["2026-12-18",35.45,36.29,35.45,36.25,39],
+    ["2026-12-21",36.75,40.15,36.31,37.84,246],
+    ["2026-12-22",37.85,38.33,37.23,37.85,75],
+    ["2026-12-23",37.91,37.99,37.23,37.99,34]
   ]
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "RIAA3",
-  "geradoEm": "2026-12-19T12:31:29.258Z",
+  "geradoEm": "2026-12-26T13:27:02.260Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2026-02-05",
-  "ate": "2026-12-18",
+  "ate": "2026-12-23",
   "ajustes": [],
   "saltosRestantes": [{"data":"2026-10-26","de":11.55,"para":6.44}],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -224,6 +224,9 @@
     ["2026-12-15",5.09,5.18,5.03,5.12,9931],
     ["2026-12-16",5.17,5.22,5.06,5.2,9321],
     ["2026-12-17",5.24,5.36,5.17,5.21,8668],
-    ["2026-12-18",5.18,5.36,5.16,5.21,11141]
+    ["2026-12-18",5.18,5.36,5.16,5.21,11141],
+    ["2026-12-21",5.26,5.31,5.2,5.29,6881],
+    ["2026-12-22",5.2,5.31,5.13,5.2,7615],
+    ["2026-12-23",5.2,5.27,5.12,5.26,8300]
   ]
 }

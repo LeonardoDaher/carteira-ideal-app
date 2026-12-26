@@ -1,9 +1,9 @@
 {
   "ticker": "AURE3",
-  "geradoEm": "2026-12-19T12:31:29.258Z",
+  "geradoEm": "2026-12-26T13:27:02.260Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2022-03-28",
-  "ate": "2026-12-18",
+  "ate": "2026-12-23",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -1189,6 +1189,9 @@
     ["2026-12-15",11.91,12.01,11.71,11.73,29541],
     ["2026-12-16",11.81,11.97,11.59,11.9,31665],
     ["2026-12-17",11.97,12.04,11.72,11.84,31830],
-    ["2026-12-18",11.81,11.9,11.68,11.88,32815]
+    ["2026-12-18",11.81,11.9,11.68,11.88,32815],
+    ["2026-12-21",11.88,12.15,11.88,12.07,23381],
+    ["2026-12-22",11.9,12.09,11.8,12.02,32841],
+    ["2026-12-23",11.99,12.1,11.95,11.98,14521]
   ]
 }

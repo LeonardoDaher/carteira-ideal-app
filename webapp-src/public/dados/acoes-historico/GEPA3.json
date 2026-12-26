@@ -1,9 +1,9 @@
 {
   "ticker": "GEPA3",
-  "geradoEm": "2026-12-19T12:31:29.258Z",
+  "geradoEm": "2026-12-26T13:27:02.260Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2022-01-20",
-  "ate": "2026-12-18",
+  "ate": "2026-12-22",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -449,6 +449,7 @@
     ["2026-12-02",34,34,34,34,3],
     ["2026-12-03",34,34,34,34,3],
     ["2026-12-16",32.01,33.5,32.01,33.5,13],
-    ["2026-12-18",32,32,32,32,6]
+    ["2026-12-18",32,32,32,32,6],
+    ["2026-12-22",31,33,31,33,6]
   ]
 }

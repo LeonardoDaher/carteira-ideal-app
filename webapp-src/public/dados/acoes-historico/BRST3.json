@@ -1,9 +1,9 @@
 {
   "ticker": "BRST3",
-  "geradoEm": "2026-12-19T12:31:29.258Z",
+  "geradoEm": "2026-12-26T13:27:02.260Z",
   "fonte": "B3 - Séries Históricas de Cotações (COTAHIST)",
   "de": "2024-12-05",
-  "ate": "2026-12-18",
+  "ate": "2026-12-23",
   "ajustes": [],
   "saltosRestantes": [],
   "_leia": "Candles diários [data, abertura, máxima, mínima, fechamento, volume em R$ mil] do COTAHIST da B3, ajustados a desdobramentos e grupamentos (ver \"ajustes\"). Não ajusta dividendos. Gerado por scripts/atualizar-historico-acoes.mjs; não editar à mão.",
@@ -514,6 +514,9 @@
     ["2026-12-15",2.51,2.52,2.3,2.43,2268],
     ["2026-12-16",2.44,2.49,2.35,2.38,3086],
     ["2026-12-17",2.4,2.43,2.37,2.42,1027],
-    ["2026-12-18",2.44,2.44,2.38,2.4,690]
+    ["2026-12-18",2.44,2.44,2.38,2.4,690],
+    ["2026-12-21",2.41,2.45,2.4,2.4,668],
+    ["2026-12-22",2.41,2.46,2.36,2.46,671],
+    ["2026-12-23",2.46,2.46,2.38,2.41,869]
   ]
 }
