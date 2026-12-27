@@ -147,6 +147,21 @@ function valorDoExercicio(linhas, cons, def, fonte) {
 // Registro de um período (exercício ou TTM)
 // ---------------------------------------------------------------------------------------
 
+/**
+ * Lucro dos controladores confiável. Algumas empresas (ex.: SEER3) entregam a conta 3.11.01 zerada na DFP mesmo com lucro ou prejuízo
+ * no consolidado; nos 12 meses (DFP + ITR acumulado - ITR do ano anterior) esse zero vira um valor parcial e errado.
+ * Regra: conta zerada com lucro consolidado diferente de zero é dado inválido. Sem não controladores (nada de minoritários no PL),
+ * o lucro dos controladores é o consolidado; com minoritários não dá para separar, então fica null (o app usa o consolidado).
+ * `suspeito` força a regra mesmo com valor diferente de zero (12 meses montados com exercício zerado).
+ */
+export function lucroControladoresConfiavel(v, suspeito = false) {
+  const ctrl = v.lucroControladores
+  const cons = v.lucroConsolidado
+  if (ctrl != null && !(ctrl === 0 && cons) && !(suspeito && cons)) return ctrl
+  if (cons == null || cons === 0) return ctrl ?? null
+  return (v.minoritarios ?? 0) === 0 ? cons : null
+}
+
 /** Campos de um período em R$ mil; null quando o dado não existe na demonstração. */
 function registro(v) {
   const ebitda = v.ebit != null && v.depreciacao != null ? v.ebit + Math.abs(v.depreciacao) : null
@@ -164,7 +179,7 @@ function registro(v) {
     despesaFinanceira: v.despesasFinanceiras == null ? null : mil(Math.abs(v.despesasFinanceiras)),
     equivalencia: mil(v.equivalencia),
     lucroLiquido: mil(v.lucroConsolidado),
-    lucroControladores: mil(v.lucroControladores),
+    lucroControladores: mil(lucroControladoresConfiavel(v, v.controladoresSuspeito === true)),
     fco: mil(v.fco),
     capex: v.capex == null ? null : mil(Math.abs(v.capex)),
     dividendosPagos: v.dividendosPagos == null ? null : mil(Math.abs(v.dividendosPagos)),
@@ -336,6 +351,7 @@ export function montarEmpresa({ ticker, nome, setor, financeira = false, cnpj, c
   }
 
   const anual = []
+  let ultimoExercicioZerado = false
   const reapresentados = []
   for (const d of cadeia.slice().reverse()) {
     const fonte = fonteDoExercicio(c.docs, d.dtRefer)
@@ -381,6 +397,7 @@ export function montarEmpresa({ ticker, nome, setor, financeira = false, cnpj, c
     if (fonte.fallback && original && v.lucroConsolidado !== original.valor && Math.abs(v.lucroConsolidado - original.valor) > 0.02 * Math.max(Math.abs(original.valor), 1)) {
       reapresentados.push(d.dtRefer.slice(0, 4))
     }
+    ultimoExercicioZerado = v.lucroControladores === 0 && !!v.lucroConsolidado
     anual.push({ exercicio: d.dtRefer, consolidacao: consExercicio === 'con' ? 'consolidada' : 'individual', ...registro(v), link: d.linkDoc ?? null })
   }
   if (reapresentados.length) alertas.push(`reapresentado:${reapresentados.join(',')}`)
@@ -410,6 +427,7 @@ export function montarEmpresa({ ticker, nome, setor, financeira = false, cnpj, c
     },
   }
   const vTtm = lerPeriodo(leitoresTtm)
+  vTtm.controladoresSuspeito = ultimoExercicioZerado
   const ttm = vTtm.lucroConsolidado == null || vTtm.patrimonioLiquido == null ? null : { periodoAte: ultimo.dtRefer, documento: `${ultimo.doc} de ${ultimo.dtRefer}`, consolidacao: cons === 'con' ? 'consolidada' : 'individual', ...registro(vTtm), link: ultimo.linkDoc ?? null }
   if (!ttm) alertas.push('ttm_indisponivel')
   if (!anual.length) return { erro: 'Nenhum exercício completo (DFP) com lucro, ativo e patrimônio líquido.', etapa: 'sem_exercicios' }

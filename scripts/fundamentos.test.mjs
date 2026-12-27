@@ -266,3 +266,22 @@ describe('formatarFundamentos', () => {
     assert.ok(texto.split('\n').some((l) => l.trim().startsWith('"A":')))
   })
 })
+
+describe('lucroControladoresConfiavel (conta 3.11.01 zerada na CVM)', async () => {
+  const { lucroControladoresConfiavel } = await import('./fundamentos-calculo.mjs')
+  it('mantém o valor informado quando é coerente', () => {
+    assert.equal(lucroControladoresConfiavel({ lucroConsolidado: 100, lucroControladores: 80, minoritarios: 5 }), 80)
+  })
+  it('conta zerada com lucro consolidado e sem minoritários: usa o consolidado', () => {
+    assert.equal(lucroControladoresConfiavel({ lucroConsolidado: -222_148, lucroControladores: 0, minoritarios: 0 }), -222_148)
+  })
+  it('conta zerada com minoritários: não dá para separar, vira null', () => {
+    assert.equal(lucroControladoresConfiavel({ lucroConsolidado: 100, lucroControladores: 0, minoritarios: 7 }), null)
+  })
+  it('12 meses montados com exercício zerado (valor parcial errado): usa o consolidado', () => {
+    assert.equal(lucroControladoresConfiavel({ lucroConsolidado: 293_312, lucroControladores: 78_876, minoritarios: 0 }, true), 293_312)
+  })
+  it('lucro consolidado zero de verdade continua zero', () => {
+    assert.equal(lucroControladoresConfiavel({ lucroConsolidado: 0, lucroControladores: 0, minoritarios: 0 }), 0)
+  })
+})
