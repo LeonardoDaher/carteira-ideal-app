@@ -3,16 +3,16 @@
   "acessoRestrito": true,
   "instagram": "acarteiraideal",
   "versaoMetodologia": "1.1.0",
-  "geradoEm": "2026-12-30T18:11:01.391Z",
-  "dataExecucao": "2026-12-30",
-  "ultimoPregao": "2026-12-29",
+  "geradoEm": "2026-12-31T08:35:50.863Z",
+  "dataExecucao": "2026-12-31",
+  "ultimoPregao": "2026-12-30",
   "pastaAuditoria": "auditoria/top15-bdrs/2026-12-01",
-  "hashResultado": "e5746ef9263d749681e45c70c9203431f5ddacbb5142cd1a23c52c66fe34322d",
-  "hashInsumos": "c544cf01efe4971d66d21ebdf5469c4f5f37aacf4f21743e232fc4eec9bd26ad",
+  "hashResultado": "d1bcb40c345d11a1e6eb12902713801fbfbd7a7240fa9f035ca480703cfc2c61",
+  "hashInsumos": "571e8905bfd2cfdeab07f3ed43a48891183011d1b3033aa59f23708d913b866e",
   "hashConfig": "e7992464b62cc9f147361297a8c2d39a8c96fac5e528ac5d5ccf03e1e3b4c395",
   "tamanhoDaLista": 15,
-  "universo": 706,
-  "elegiveis": 54,
+  "universo": 705,
+  "elegiveis": 57,
   "aviso": "Não é recomendação de investimento. “Maior desconto” significa só que o preço do BDR está abaixo do maior fechamento dos últimos 12 meses. Isso não é desconto de valor: o preço do BDR depende da ação lá fora e do câmbio, e uma queda grande costuma refletir um problema real da empresa ou do setor, não uma pechincha. A triagem não analisa balanço, dívida nem lucro das empresas estrangeiras. Os números vêm do Boletim de Preços da B3, são do passado, podem conter erros, e desdobramentos ainda não confirmados podem distorcer o preço. Rentabilidade passada não garante rentabilidade futura e BDRs podem causar perda de parte ou de todo o dinheiro aplicado. Converse com um profissional certificado antes de investir.",
   "parametros": {
     "tamanhoDaLista": 15,
@@ -30,20 +30,20 @@
   "contagens": {
     "ranking": 15,
     "aConferir": 16,
-    "exclusoes": 636
+    "exclusoes": 632
   },
   "ranking": [
     {
       "ticker": "A1MT34",
       "nome": "Applied Materials, Inc.",
       "setor": "Indústria",
-      "cotacao": 168.82,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 167.05,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 380.31,
       "dataMaxima": "2026-06-30",
-      "desconto": 0.5561,
-      "variacao3m": -31.7,
-      "volumeMediano": 1696115,
+      "desconto": 0.5608,
+      "variacao3m": -33.9,
+      "volumeMediano": 1674316,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": 0.1,
@@ -53,13 +53,13 @@
       "ticker": "ITLC34",
       "nome": "Intel Corporation",
       "setor": "Semicondutores e hardware",
-      "cotacao": 54.35,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 54.24,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 121,
       "dataMaxima": "2026-06-22",
-      "desconto": 0.5508,
-      "variacao3m": -50.5,
-      "volumeMediano": 15050886,
+      "desconto": 0.5517,
+      "variacao3m": -49.5,
+      "volumeMediano": 14917987,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": 0.1667,
@@ -69,12 +69,12 @@
       "ticker": "L1RC34",
       "nome": "L1RC34",
       "setor": "Indústria",
-      "cotacao": 23.45,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 24.58,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 51.35,
       "dataMaxima": "2026-06-30",
-      "desconto": 0.5433,
-      "variacao3m": -35.3,
+      "desconto": 0.5213,
+      "variacao3m": -34,
       "volumeMediano": 1235203,
       "diasNegociados": 21,
       "pregoesComDado": 253,
@@ -82,195 +82,195 @@
       "posicao": 3
     },
     {
-      "ticker": "BABA34",
-      "nome": "Alibaba Group Holding Limited ADR",
-      "setor": "Varejo e e-commerce",
-      "cotacao": 16.51,
-      "dataCotacao": "2026-12-29",
-      "maximaFechamento12m": 33.4,
-      "dataMaxima": "2026-01-22",
-      "desconto": 0.5057,
-      "variacao3m": -19.5,
-      "volumeMediano": 4008903,
-      "diasNegociados": 21,
-      "pregoesComDado": 253,
-      "acoesPorBdr": null,
-      "posicao": 4
-    },
-    {
       "ticker": "W1DC34",
       "nome": "Western Digital Corporation",
       "setor": "Semicondutores e hardware",
-      "cotacao": 1995.95,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 2009,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 4000,
       "dataMaxima": "2026-06-19",
-      "desconto": 0.501,
-      "variacao3m": -15.4,
+      "desconto": 0.4978,
+      "variacao3m": -15,
       "volumeMediano": 2287808,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": 1,
+      "posicao": 4
+    },
+    {
+      "ticker": "BABA34",
+      "nome": "Alibaba Group Holding Limited ADR",
+      "setor": "Varejo e e-commerce",
+      "cotacao": 16.81,
+      "dataCotacao": "2026-12-30",
+      "maximaFechamento12m": 33.4,
+      "dataMaxima": "2026-01-22",
+      "desconto": 0.4967,
+      "variacao3m": -16.8,
+      "volumeMediano": 3507948,
+      "diasNegociados": 21,
+      "pregoesComDado": 253,
+      "acoesPorBdr": null,
       "posicao": 5
     },
     {
       "ticker": "ORCL34",
       "nome": "Oracle Corp",
       "setor": "Software e internet",
-      "cotacao": 109,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 109.27,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 207.1,
       "dataMaxima": "2026-06-01",
-      "desconto": 0.4737,
-      "variacao3m": -9.9,
-      "volumeMediano": 11586999,
+      "desconto": 0.4724,
+      "variacao3m": -8.2,
+      "volumeMediano": 14408643,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": 0.166666667,
       "posicao": 6
     },
     {
+      "ticker": "N1OW34",
+      "nome": "N1OW34",
+      "setor": "Software e internet",
+      "cotacao": 9.38,
+      "dataCotacao": "2026-12-30",
+      "maximaFechamento12m": 17.5,
+      "dataMaxima": "2026-10-26",
+      "desconto": 0.464,
+      "variacao3m": -32.7,
+      "volumeMediano": 395797,
+      "diasNegociados": 21,
+      "pregoesComDado": 253,
+      "acoesPorBdr": null,
+      "posicao": 7
+    },
+    {
       "ticker": "M2RV34",
       "nome": "Marvell Technology, Inc.",
       "setor": "Semicondutores e hardware",
-      "cotacao": 90.46,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 90.25,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 166.5,
       "dataMaxima": "2026-06-19",
-      "desconto": 0.4567,
-      "variacao3m": -33.1,
-      "volumeMediano": 7554567,
+      "desconto": 0.458,
+      "variacao3m": -33.8,
+      "volumeMediano": 7442982,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": 0.1,
-      "posicao": 7
+      "posicao": 8
     },
     {
       "ticker": "CATP34",
       "nome": "CATP34",
       "setor": "Indústria",
-      "cotacao": 208.19,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 205.88,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 354.33,
       "dataMaxima": "2026-06-25",
-      "desconto": 0.4124,
-      "variacao3m": -20.4,
+      "desconto": 0.419,
+      "variacao3m": -22.9,
       "volumeMediano": 1337755,
-      "diasNegociados": 21,
-      "pregoesComDado": 253,
-      "acoesPorBdr": null,
-      "posicao": 8
-    },
-    {
-      "ticker": "SSFO34",
-      "nome": "SSFO34",
-      "setor": "Software e internet",
-      "cotacao": 40.41,
-      "dataCotacao": "2026-12-29",
-      "maximaFechamento12m": 67.49,
-      "dataMaxima": "2025-12-29",
-      "desconto": 0.4012,
-      "variacao3m": -29.3,
-      "volumeMediano": 389422,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": null,
       "posicao": 9
     },
     {
-      "ticker": "MUTC34",
-      "nome": "Micron Technology Inc",
-      "setor": "Semicondutores e hardware",
-      "cotacao": 670.94,
-      "dataCotacao": "2026-12-29",
-      "maximaFechamento12m": 1040,
-      "dataMaxima": "2026-06-25",
-      "desconto": 0.3549,
-      "variacao3m": -28.3,
-      "volumeMediano": 87915726,
+      "ticker": "SSFO34",
+      "nome": "SSFO34",
+      "setor": "Software e internet",
+      "cotacao": 39.88,
+      "dataCotacao": "2026-12-30",
+      "maximaFechamento12m": 67.49,
+      "dataMaxima": "2025-12-29",
+      "desconto": 0.4091,
+      "variacao3m": -30.2,
+      "volumeMediano": 389422,
       "diasNegociados": 21,
       "pregoesComDado": 253,
-      "acoesPorBdr": 0.1666667,
+      "acoesPorBdr": null,
       "posicao": 10
     },
     {
       "ticker": "NVDC34",
       "nome": "NVIDIA Corporation",
       "setor": "Semicondutores e hardware",
-      "cotacao": 16.54,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 16.26,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 25.49,
       "dataMaxima": "2026-10-02",
-      "desconto": 0.3511,
-      "variacao3m": -31.9,
-      "volumeMediano": 284703868,
+      "desconto": 0.3621,
+      "variacao3m": -32.8,
+      "volumeMediano": 262417661,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": 0.02083,
       "posicao": 11
     },
     {
+      "ticker": "MUTC34",
+      "nome": "Micron Technology Inc",
+      "setor": "Semicondutores e hardware",
+      "cotacao": 664.5,
+      "dataCotacao": "2026-12-30",
+      "maximaFechamento12m": 1040,
+      "dataMaxima": "2026-06-25",
+      "desconto": 0.3611,
+      "variacao3m": -30.2,
+      "volumeMediano": 87298708,
+      "diasNegociados": 21,
+      "pregoesComDado": 253,
+      "acoesPorBdr": 0.1666667,
+      "posicao": 12
+    },
+    {
       "ticker": "NFLX34",
       "nome": "Netflix, Inc.",
       "setor": "Software e internet",
-      "cotacao": 7.13,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 7.18,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 10.8,
       "dataMaxima": "2026-04-15",
-      "desconto": 0.3398,
-      "variacao3m": -4.6,
-      "volumeMediano": 8159331,
+      "desconto": 0.3352,
+      "variacao3m": -2.3,
+      "volumeMediano": 7075281,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": 0.02,
-      "posicao": 12
+      "posicao": 13
     },
     {
       "ticker": "AURA33",
       "nome": "Aura Minerals Inc",
       "setor": "Mineração de ouro",
-      "cotacao": 122.64,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 122.35,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 181.8,
       "dataMaxima": "2026-04-17",
-      "desconto": 0.3254,
-      "variacao3m": -13.6,
+      "desconto": 0.327,
+      "variacao3m": -15.6,
       "volumeMediano": 98752706,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": 1,
-      "posicao": 13
-    },
-    {
-      "ticker": "FCXO34",
-      "nome": "Freeport-McMoRan, Inc.",
-      "setor": "Mineração e metais",
-      "cotacao": 96.59,
-      "dataCotacao": "2026-12-29",
-      "maximaFechamento12m": 136.55,
-      "dataMaxima": "2026-08-25",
-      "desconto": 0.2926,
-      "variacao3m": -23,
-      "volumeMediano": 683451,
-      "diasNegociados": 21,
-      "pregoesComDado": 253,
-      "acoesPorBdr": 0.3333333,
       "posicao": 14
     },
     {
-      "ticker": "MELI34",
-      "nome": "MercadoLibre, Inc.",
-      "setor": "Varejo e e-commerce",
-      "cotacao": 70.6,
-      "dataCotacao": "2026-12-29",
-      "maximaFechamento12m": 99.44,
-      "dataMaxima": "2026-01-28",
-      "desconto": 0.29,
-      "variacao3m": -6.3,
-      "volumeMediano": 79875012,
+      "ticker": "U1BE34",
+      "nome": "U1BE34",
+      "setor": "Transporte e logística",
+      "cotacao": 83.29,
+      "dataCotacao": "2026-12-30",
+      "maximaFechamento12m": 119.17,
+      "dataMaxima": "2026-01-08",
+      "desconto": 0.3011,
+      "variacao3m": -8.5,
+      "volumeMediano": 1773606,
       "diasNegociados": 21,
       "pregoesComDado": 253,
-      "acoesPorBdr": 0.00833,
+      "acoesPorBdr": null,
       "posicao": 15
     }
   ],
@@ -279,12 +279,12 @@
       "ticker": "S1TX34",
       "nome": "Seagate Technology Holdings PLC",
       "setor": "Semicondutores e hardware",
-      "cotacao": 62.69,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 62.99,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 5780,
       "dataMaxima": "2026-06-22",
-      "desconto": 0.9892,
-      "variacao3m": -26.4,
+      "desconto": 0.9891,
+      "variacao3m": -27.1,
       "volumeMediano": 2195620,
       "diasNegociados": 21,
       "pregoesComDado": 253,
@@ -298,12 +298,12 @@
       "ticker": "K1LA34",
       "nome": "K1LA34",
       "setor": "Semicondutores e hardware",
-      "cotacao": 39.06,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 39.1,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 3000,
       "dataMaxima": "2026-06-11",
       "desconto": 0.987,
-      "variacao3m": -19.2,
+      "variacao3m": -19.6,
       "volumeMediano": 670365,
       "diasNegociados": 21,
       "pregoesComDado": 253,
@@ -317,13 +317,13 @@
       "ticker": "BKNG34",
       "nome": "BKNG34",
       "setor": "Turismo, lazer e serviços",
-      "cotacao": 5,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 5.04,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 174.47,
       "dataMaxima": "2025-12-26",
-      "desconto": 0.9713,
-      "variacao3m": 5.7,
-      "volumeMediano": 423013,
+      "desconto": 0.9711,
+      "variacao3m": 2,
+      "volumeMediano": 404117,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": null,
@@ -336,12 +336,12 @@
       "ticker": "D1EL34",
       "nome": "Dell Technologies Inc",
       "setor": "Semicondutores e hardware",
-      "cotacao": 81.19,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 81.21,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 2550,
       "dataMaxima": "2026-08-13",
       "desconto": 0.9682,
-      "variacao3m": -27.5,
+      "variacao3m": -30.6,
       "volumeMediano": 6134844,
       "diasNegociados": 21,
       "pregoesComDado": 253,
@@ -355,13 +355,13 @@
       "ticker": "C1DN34",
       "nome": "C1DN34",
       "setor": "Software e internet",
-      "cotacao": 46.3,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 45.95,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 1032.55,
       "dataMaxima": "2026-06-02",
-      "desconto": 0.9552,
-      "variacao3m": -5.3,
-      "volumeMediano": 312058,
+      "desconto": 0.9555,
+      "variacao3m": -7.4,
+      "volumeMediano": 344388,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": null,
@@ -374,15 +374,15 @@
       "ticker": "N1TA34",
       "nome": "N1TA34",
       "setor": "Semicondutores e hardware",
-      "cotacao": 81.52,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 83.68,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 1081.06,
       "dataMaxima": "2026-08-14",
-      "desconto": 0.9246,
-      "variacao3m": 10.3,
-      "volumeMediano": 479862,
+      "desconto": 0.9226,
+      "variacao3m": 13.5,
+      "volumeMediano": 552105,
       "diasNegociados": 21,
-      "pregoesComDado": 252,
+      "pregoesComDado": 253,
       "acoesPorBdr": null,
       "alertas": [
         "salto_de_preco",
@@ -393,13 +393,13 @@
       "ticker": "S1NP34",
       "nome": "S1NP34",
       "setor": "Software e internet",
-      "cotacao": 59.64,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 59.04,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 713.96,
       "dataMaxima": "2026-01-12",
-      "desconto": 0.9165,
-      "variacao3m": 8.7,
-      "volumeMediano": 813512,
+      "desconto": 0.9173,
+      "variacao3m": 9.9,
+      "volumeMediano": 819895,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": null,
@@ -412,15 +412,34 @@
       "ticker": "G1LW34",
       "nome": "G1LW34",
       "setor": "Semicondutores e hardware",
-      "cotacao": 150.39,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 149.1,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 1322.5,
       "dataMaxima": "2026-06-29",
-      "desconto": 0.8863,
-      "variacao3m": -25,
+      "desconto": 0.8873,
+      "variacao3m": -26.3,
       "volumeMediano": 942687,
       "diasNegociados": 21,
-      "pregoesComDado": 252,
+      "pregoesComDado": 253,
+      "acoesPorBdr": null,
+      "alertas": [
+        "salto_de_preco",
+        "desconto_extremo"
+      ]
+    },
+    {
+      "ticker": "C1HK34",
+      "nome": "C1HK34",
+      "setor": "Software e internet",
+      "cotacao": 93.69,
+      "dataCotacao": "2026-12-30",
+      "maximaFechamento12m": 519,
+      "dataMaxima": "2025-12-30",
+      "desconto": 0.8195,
+      "variacao3m": 64.1,
+      "volumeMediano": 375794,
+      "diasNegociados": 20,
+      "pregoesComDado": 247,
       "acoesPorBdr": null,
       "alertas": [
         "salto_de_preco",
@@ -431,13 +450,13 @@
       "ticker": "S2GM34",
       "nome": "S2GM34",
       "setor": "Mineração e metais",
-      "cotacao": 7.37,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 7.15,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 38.84,
       "dataMaxima": "2026-05-07",
-      "desconto": 0.8102,
-      "variacao3m": -56.6,
-      "volumeMediano": 570183,
+      "desconto": 0.8159,
+      "variacao3m": -56.8,
+      "volumeMediano": 561036,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": null,
@@ -449,12 +468,12 @@
       "ticker": "F1TN34",
       "nome": "Fortinet Inc",
       "setor": "Software e internet",
-      "cotacao": 99.98,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 103.69,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 432.6,
       "dataMaxima": "2026-08-04",
-      "desconto": 0.7689,
-      "variacao3m": 28.4,
+      "desconto": 0.7603,
+      "variacao3m": 40.1,
       "volumeMediano": 2327304,
       "diasNegociados": 21,
       "pregoesComDado": 253,
@@ -468,13 +487,13 @@
       "ticker": "M2ST34",
       "nome": "Strategy Inc -A",
       "setor": "Financeiro",
-      "cotacao": 5.05,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 5.07,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 14,
       "dataMaxima": "2026-01-14",
-      "desconto": 0.6393,
-      "variacao3m": -58,
-      "volumeMediano": 35561093,
+      "desconto": 0.6379,
+      "variacao3m": -56.8,
+      "volumeMediano": 35418836,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": null,
@@ -486,13 +505,13 @@
       "ticker": "C2RW34",
       "nome": "CrowdStrike Holdings, Inc.",
       "setor": "Software e internet",
-      "cotacao": 68.18,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 70.6,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 186.96,
       "dataMaxima": "2026-06-01",
-      "desconto": 0.6353,
-      "variacao3m": 10.8,
-      "volumeMediano": 2655646,
+      "desconto": 0.6224,
+      "variacao3m": 20.9,
+      "volumeMediano": 2751060,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": 0.04545,
@@ -505,13 +524,13 @@
       "ticker": "C2OI34",
       "nome": "Coinbase Global, Inc.",
       "setor": "Financeiro",
-      "cotacao": 21.94,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 21.33,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 55.5,
       "dataMaxima": "2025-12-22",
-      "desconto": 0.6047,
-      "variacao3m": -47,
-      "volumeMediano": 3053287,
+      "desconto": 0.6157,
+      "variacao3m": -46.9,
+      "volumeMediano": 3238857,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": 0.04,
@@ -520,34 +539,16 @@
       ]
     },
     {
-      "ticker": "N1OW34",
-      "nome": "N1OW34",
-      "setor": "Software e internet",
-      "cotacao": 9.2,
-      "dataCotacao": "2026-12-29",
-      "maximaFechamento12m": 17.5,
-      "dataMaxima": "2026-10-26",
-      "desconto": 0.4743,
-      "variacao3m": -36.3,
-      "volumeMediano": 391586,
-      "diasNegociados": 21,
-      "pregoesComDado": 253,
-      "acoesPorBdr": null,
-      "alertas": [
-        "salto_de_preco"
-      ]
-    },
-    {
       "ticker": "NIKE34",
       "nome": "NIKE34",
       "setor": "Consumo não durável",
-      "cotacao": 95.94,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 94.41,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 110.57,
       "dataMaxima": "2026-11-16",
-      "desconto": 0.1323,
-      "variacao3m": 419.2,
-      "volumeMediano": 967600,
+      "desconto": 0.1462,
+      "variacao3m": 413.1,
+      "volumeMediano": 1015660,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": null,
@@ -559,13 +560,13 @@
       "ticker": "M1RN34",
       "nome": "Moderna, Inc.",
       "setor": "Saúde e farmacêuticas",
-      "cotacao": 71.2,
-      "dataCotacao": "2026-12-29",
+      "cotacao": 74.15,
+      "dataCotacao": "2026-12-30",
       "maximaFechamento12m": 75.39,
       "dataMaxima": "2026-11-09",
-      "desconto": 0.0556,
-      "variacao3m": 42.4,
-      "volumeMediano": 7309255,
+      "desconto": 0.0164,
+      "variacao3m": 44.1,
+      "volumeMediano": 6841515,
       "diasNegociados": 21,
       "pregoesComDado": 253,
       "acoesPorBdr": 0.05,
@@ -580,28 +581,28 @@
       "nome": "A1AP34",
       "setor": "Varejo e e-commerce",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 3.156 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 2.318 por dia (mínimo 300.000)."
     },
     {
       "ticker": "A1CR34",
       "nome": "A1CR34",
       "setor": "Química e agroindústria",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "A1DC34",
       "nome": "A1DC34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 14 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "A1DI34",
       "nome": "A1DI34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 19.322 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 18.959 por dia (mínimo 300.000)."
     },
     {
       "ticker": "A1DM34",
@@ -615,14 +616,14 @@
       "nome": "A1EG34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 783 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 390 por dia (mínimo 300.000)."
     },
     {
       "ticker": "A1EN34",
       "nome": "A1EN34",
       "setor": "Energia elétrica e saneamento",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 7 pregões (máximo 5)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "A1EP34",
@@ -636,7 +637,7 @@
       "nome": "A1FL34",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 6 pregões (máximo 5)."
+      "motivo": "Último negócio há 7 pregões (máximo 5)."
     },
     {
       "ticker": "A1GI34",
@@ -650,7 +651,7 @@
       "nome": "A1GN34",
       "setor": "Automóveis e bens duráveis",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "A1GT34",
@@ -664,21 +665,14 @@
       "nome": "A1IV34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 2.498 por dia (mínimo 300.000)."
-    },
-    {
-      "ticker": "A1KA34",
-      "nome": "A1KA34",
-      "setor": "Software e internet",
-      "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 277.713 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 2.435 por dia (mínimo 300.000)."
     },
     {
       "ticker": "A1LB34",
       "nome": "A1LB34",
       "setor": "Química e agroindústria",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.137 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 845 por dia (mínimo 300.000)."
     },
     {
       "ticker": "A1LG34",
@@ -706,7 +700,7 @@
       "nome": "A1ME34",
       "setor": "Indústria",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "A1MP34",
@@ -720,7 +714,7 @@
       "nome": "A1ON34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "A1OS34",
@@ -741,28 +735,28 @@
       "nome": "A1PD34",
       "setor": "Química e agroindústria",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "A1PH34",
       "nome": "A1PH34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 61.324 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 46.855 por dia (mínimo 300.000)."
     },
     {
       "ticker": "A1PL34",
       "nome": "A1PL34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 75.552 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 77.563 por dia (mínimo 300.000)."
     },
     {
       "ticker": "A1PO34",
       "nome": "A1PO34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 12.199 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 8.657 por dia (mínimo 300.000)."
     },
     {
       "ticker": "A1PP34",
@@ -773,17 +767,17 @@
     },
     {
       "ticker": "A1RC34",
-      "nome": "A1RC34",
+      "nome": "ARCO DORADOS",
       "setor": "Turismo, lazer e serviços",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "motivo": "Último negócio há 10 pregões (máximo 5)."
     },
     {
       "ticker": "A1RE34",
       "nome": "A1RE34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 275 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 123 por dia (mínimo 300.000)."
     },
     {
       "ticker": "A1RG34",
@@ -794,52 +788,52 @@
     },
     {
       "ticker": "A1SN34",
-      "nome": "A1SN34",
+      "nome": "ASCENDIS PHA",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 7 pregões (máximo 5)."
+      "motivo": "Último negócio há 8 pregões (máximo 5)."
     },
     {
       "ticker": "A1SU34",
       "nome": "A1SU34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "A1TH34",
       "nome": "A1TH34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 109 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 117 por dia (mínimo 300.000)."
     },
     {
       "ticker": "A1TM34",
-      "nome": "A1TM34",
+      "nome": "ATMOS ENERGY",
       "setor": "Energia elétrica e saneamento",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "motivo": "Último negócio há 10 pregões (máximo 5)."
     },
     {
       "ticker": "A1TT34",
       "nome": "A1TT34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "A1UT34",
       "nome": "A1UT34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "A1WK34",
       "nome": "A1WK34",
       "setor": "Energia elétrica e saneamento",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "A1ZN34",
@@ -853,21 +847,21 @@
       "nome": "A2FY34",
       "setor": "Turismo, lazer e serviços",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 5.943 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 5.369 por dia (mínimo 300.000)."
     },
     {
       "ticker": "A2LC34",
-      "nome": "A2LC34",
+      "nome": "ALCON INC",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "motivo": "Último negócio há 10 pregões (máximo 5)."
     },
     {
       "ticker": "A2MB34",
       "nome": "A2MB34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 11.777 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 10.262 por dia (mínimo 300.000)."
     },
     {
       "ticker": "A2RE34",
@@ -881,7 +875,7 @@
       "nome": "A2RR34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "A2RW34",
@@ -895,7 +889,7 @@
       "nome": "A2SO34",
       "setor": "Varejo e e-commerce",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 6 pregões (máximo 5)."
+      "motivo": "Último negócio há 7 pregões (máximo 5)."
     },
     {
       "ticker": "A2XO34",
@@ -916,14 +910,14 @@
       "nome": "AALL34",
       "setor": "Transporte e logística",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 15.026 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 24.943 por dia (mínimo 300.000)."
     },
     {
       "ticker": "ABBV34",
       "nome": "ABBV34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 33.812 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 51.750 por dia (mínimo 300.000)."
     },
     {
       "ticker": "ABTT34",
@@ -958,14 +952,14 @@
       "nome": "ADPR34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 730 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 307 por dia (mínimo 300.000)."
     },
     {
       "ticker": "AIGB34",
       "nome": "AIGB34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "AIRB34",
@@ -986,7 +980,7 @@
       "nome": "Anthropic, PBC",
       "setor": "Software e internet",
       "codigo": "historico_curto",
-      "motivo": "Só 26 pregões de histórico (mínimo 240) para medir a máxima de 12 meses."
+      "motivo": "Só 27 pregões de histórico (mínimo 240) para medir a máxima de 12 meses."
     },
     {
       "ticker": "APTV34",
@@ -1000,42 +994,42 @@
       "nome": "ARMT34",
       "setor": "Mineração e metais",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 36.695 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 32.167 por dia (mínimo 300.000)."
     },
     {
       "ticker": "ARNC34",
       "nome": "ARNC34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 8.107 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 8.303 por dia (mínimo 300.000)."
     },
     {
       "ticker": "ATTB34",
       "nome": "ATTB34",
       "setor": "Telecomunicações e mídia",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 11.218 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 12.124 por dia (mínimo 300.000)."
     },
     {
       "ticker": "AWII34",
       "nome": "AWII34",
       "setor": "Indústria",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "AXPB34",
       "nome": "AXPB34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 53.261 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 42.130 por dia (mínimo 300.000)."
     },
     {
       "ticker": "AZOI34",
       "nome": "AZOI34",
       "setor": "Varejo e e-commerce",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 755 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 404 por dia (mínimo 300.000)."
     },
     {
       "ticker": "B1AM34",
@@ -1056,21 +1050,21 @@
       "nome": "B1BT34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "B1BW34",
       "nome": "B1BW34",
       "setor": "Varejo e e-commerce",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "B1CS34",
       "nome": "B1CS34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 488 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 467 por dia (mínimo 300.000)."
     },
     {
       "ticker": "B1DX34",
@@ -1080,11 +1074,18 @@
       "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
+      "ticker": "B1FC34",
+      "nome": "B1FC34",
+      "setor": "Consumo não durável",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 1 dos últimos 21 pregões (mínimo 15)."
+    },
+    {
       "ticker": "B1IL34",
       "nome": "B1IL34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 2.433 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 2.588 por dia (mínimo 300.000)."
     },
     {
       "ticker": "B1KR34",
@@ -1095,38 +1096,38 @@
     },
     {
       "ticker": "B1LL34",
-      "nome": "B1LL34",
+      "nome": "BALL CORP",
       "setor": "Química e agroindústria",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 18 pregões (máximo 5)."
+      "motivo": "Último negócio há 19 pregões (máximo 5)."
     },
     {
       "ticker": "B1ME34",
       "nome": "B1ME34",
       "setor": "Saúde e farmacêuticas",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "B1MR34",
-      "nome": "B1MR34",
+      "nome": "BIOMARIN PHA",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 10 pregões (máximo 5)."
+      "motivo": "Último negócio há 11 pregões (máximo 5)."
     },
     {
       "ticker": "B1NT34",
       "nome": "B1NT34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 4.230 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 4.147 por dia (mínimo 300.000)."
     },
     {
       "ticker": "B1PP34",
       "nome": "B1PP34",
       "setor": "Petróleo e gás",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 6.212 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 6.239 por dia (mínimo 300.000)."
     },
     {
       "ticker": "B1RF34",
@@ -1140,21 +1141,21 @@
       "nome": "B1SA34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 266 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 621 por dia (mínimo 300.000)."
     },
     {
       "ticker": "B1SX34",
       "nome": "B1SX34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 32.011 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 26.464 por dia (mínimo 300.000)."
     },
     {
       "ticker": "B1TI34",
       "nome": "B1TI34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 92.274 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 99.603 por dia (mínimo 300.000)."
     },
     {
       "ticker": "B1WA34",
@@ -1165,17 +1166,17 @@
     },
     {
       "ticker": "B1ZE34",
-      "nome": "B1ZE34",
+      "nome": "BRAZE INC",
       "setor": "Software e internet",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 17 pregões (máximo 5)."
+      "motivo": "Último negócio há 18 pregões (máximo 5)."
     },
     {
       "ticker": "B2AH34",
       "nome": "B2AH34",
       "setor": "Serviços e meios de pagamento",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "B2AP34",
@@ -1189,35 +1190,35 @@
       "nome": "B2HI34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 2.052 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.708 por dia (mínimo 300.000)."
     },
     {
       "ticker": "B2LN34",
       "nome": "B2LN34",
       "setor": "Software e internet",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "B2MB34",
       "nome": "B2MB34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 14 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "B2RK34",
       "nome": "B2RK34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "B2YN34",
       "nome": "B2YN34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 48.009 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 51.472 por dia (mínimo 300.000)."
     },
     {
       "ticker": "BBYY34",
@@ -1228,17 +1229,17 @@
     },
     {
       "ticker": "BCSA34",
-      "nome": "BCSA34",
+      "nome": "SANTANDER",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 11 pregões (máximo 5)."
+      "motivo": "Último negócio há 12 pregões (máximo 5)."
     },
     {
       "ticker": "BHVN34",
-      "nome": "BHVN34",
+      "nome": "BIOHAVEN LTD",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "motivo": "Último negócio há 10 pregões (máximo 5)."
     },
     {
       "ticker": "BIDU34",
@@ -1252,14 +1253,14 @@
       "nome": "BIIB34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "BILB34",
       "nome": "BILB34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 644 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 649 por dia (mínimo 300.000)."
     },
     {
       "ticker": "BLAK34",
@@ -1280,7 +1281,7 @@
       "nome": "BOEI34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 79.894 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 79.428 por dia (mínimo 300.000)."
     },
     {
       "ticker": "BONY34",
@@ -1294,7 +1295,7 @@
       "nome": "BOXP34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "C1AB34",
@@ -1305,10 +1306,10 @@
     },
     {
       "ticker": "C1AG34",
-      "nome": "C1AG34",
+      "nome": "CONAGRA BRAN",
       "setor": "Consumo não durável",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 11 pregões (máximo 5)."
+      "motivo": "Último negócio há 12 pregões (máximo 5)."
     },
     {
       "ticker": "C1AH34",
@@ -1322,7 +1323,7 @@
       "nome": "C1BL34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 10.436 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 8.981 por dia (mínimo 300.000)."
     },
     {
       "ticker": "C1BO34",
@@ -1361,10 +1362,10 @@
     },
     {
       "ticker": "C1DP34",
-      "nome": "C1DP34",
+      "nome": "COPT DEFENSE",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 12 pregões (máximo 5)."
+      "motivo": "Último negócio há 13 pregões (máximo 5)."
     },
     {
       "ticker": "C1DW34",
@@ -1378,35 +1379,28 @@
       "nome": "C1FI34",
       "setor": "Química e agroindústria",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "C1GP34",
       "nome": "C1GP34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 171 por dia (mínimo 300.000)."
-    },
-    {
-      "ticker": "C1HK34",
-      "nome": "C1HK34",
-      "setor": "Software e internet",
-      "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 230.705 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 140 por dia (mínimo 300.000)."
     },
     {
       "ticker": "C1HR34",
-      "nome": "C1HR34",
+      "nome": "CH ROBINSON",
       "setor": "Transporte e logística",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 18 pregões (máximo 5)."
+      "motivo": "Último negócio há 19 pregões (máximo 5)."
     },
     {
       "ticker": "C1HT34",
       "nome": "C1HT34",
       "setor": "Telecomunicações e mídia",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 6 pregões (máximo 5)."
+      "motivo": "Último negócio há 7 pregões (máximo 5)."
     },
     {
       "ticker": "C1IC34",
@@ -1427,7 +1421,7 @@
       "nome": "C1MI34",
       "setor": "Indústria",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 132 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 88 por dia (mínimo 300.000)."
     },
     {
       "ticker": "C1NC34",
@@ -1441,42 +1435,42 @@
       "nome": "C1NS34",
       "setor": "Química e agroindústria",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "C1OO34",
-      "nome": "C1OO34",
+      "nome": "COOPER COMPA",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 15 pregões (máximo 5)."
+      "motivo": "Último negócio há 16 pregões (máximo 5)."
     },
     {
       "ticker": "C1PB34",
       "nome": "C1PB34",
       "setor": "Consumo não durável",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "C1PR34",
       "nome": "C1PR34",
       "setor": "Varejo e e-commerce",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 379 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 331 por dia (mínimo 300.000)."
     },
     {
       "ticker": "C1RB34",
       "nome": "C1RB34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 52.348 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 46.648 por dia (mínimo 300.000)."
     },
     {
       "ticker": "C1RH34",
       "nome": "C1RH34",
       "setor": "Mineração e metais",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.343 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.871 por dia (mínimo 300.000)."
     },
     {
       "ticker": "C1RR34",
@@ -1489,15 +1483,15 @@
       "ticker": "C1TA34",
       "nome": "C1TA34",
       "setor": "Serviços e meios de pagamento",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "C1TV34",
       "nome": "C1TV34",
       "setor": "Química e agroindústria",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 11.140 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 14.093 por dia (mínimo 300.000)."
     },
     {
       "ticker": "C2AC34",
@@ -1511,7 +1505,7 @@
       "nome": "C2CA34",
       "setor": "Consumo não durável",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "C2EM34",
@@ -1524,15 +1518,15 @@
       "ticker": "C2GN34",
       "nome": "C2GN34",
       "setor": "Semicondutores e hardware",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "C2HD34",
       "nome": "C2HD34",
       "setor": "Turismo, lazer e serviços",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 7 pregões (máximo 5)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "C2HP34",
@@ -1553,7 +1547,7 @@
       "nome": "C2OU34",
       "setor": "Serviços e meios de pagamento",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "C2PT34",
@@ -1567,14 +1561,14 @@
       "nome": "C2RN34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "C2RS34",
       "nome": "C2RS34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 140 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 195 por dia (mínimo 300.000)."
     },
     {
       "ticker": "CAON34",
@@ -1615,29 +1609,29 @@
       "ticker": "CINF34",
       "nome": "CINF34",
       "setor": "Financeiro",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "CLOV34",
       "nome": "CLOV34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "CLXC34",
       "nome": "CLXC34",
       "setor": "Consumo não durável",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "CMCS34",
       "nome": "CMCS34",
       "setor": "Turismo, lazer e serviços",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 30.737 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 30.430 por dia (mínimo 300.000)."
     },
     {
       "ticker": "CNIC34",
@@ -1658,14 +1652,14 @@
       "nome": "COLG34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 25.353 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 21.126 por dia (mínimo 300.000)."
     },
     {
       "ticker": "COPH34",
       "nome": "COPH34",
       "setor": "Petróleo e gás",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 68.713 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 47.632 por dia (mínimo 300.000)."
     },
     {
       "ticker": "COTY34",
@@ -1679,7 +1673,7 @@
       "nome": "COWC34",
       "setor": "Varejo e e-commerce",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 103.417 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 58.242 por dia (mínimo 300.000)."
     },
     {
       "ticker": "CPRL34",
@@ -1692,15 +1686,15 @@
       "ticker": "CRIN34",
       "nome": "CRIN34",
       "setor": "Varejo e e-commerce",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "CRIP34",
-      "nome": "CRIP34",
+      "nome": "CTRIPCOM",
       "setor": "Turismo, lazer e serviços",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 17 pregões (máximo 5)."
+      "motivo": "Último negócio há 18 pregões (máximo 5)."
     },
     {
       "ticker": "CSXC34",
@@ -1713,15 +1707,15 @@
       "ticker": "CTSH34",
       "nome": "CTSH34",
       "setor": "Software e internet",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "CVSH34",
       "nome": "CVSH34",
       "setor": "Varejo e e-commerce",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 13.270 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 11.919 por dia (mínimo 300.000)."
     },
     {
       "ticker": "D1EX34",
@@ -1742,14 +1736,14 @@
       "nome": "D1OC34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "D1OM34",
       "nome": "D1OM34",
       "setor": "Energia elétrica e saneamento",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "D1OW34",
@@ -1767,24 +1761,24 @@
     },
     {
       "ticker": "D1TE34",
-      "nome": "D1TE34",
+      "nome": "DTE ENERGY C",
       "setor": "Energia elétrica e saneamento",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 7 pregões (máximo 5)."
+      "motivo": "Último negócio há 8 pregões (máximo 5)."
     },
     {
       "ticker": "D1VN34",
-      "nome": "D1VN34",
+      "nome": "DEVON ENERGY",
       "setor": "Petróleo e gás",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 14 pregões (máximo 5)."
+      "motivo": "Último negócio há 15 pregões (máximo 5)."
     },
     {
       "ticker": "D1XC34",
-      "nome": "D1XC34",
+      "nome": "DXC TECHNOLO",
       "setor": "Software e internet",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 11 pregões (máximo 5)."
+      "motivo": "Último negócio há 12 pregões (máximo 5)."
     },
     {
       "ticker": "D2AR34",
@@ -1809,31 +1803,31 @@
     },
     {
       "ticker": "D2OC34",
-      "nome": "D2OC34",
+      "nome": "DOXIMITY INC",
       "setor": "Software e internet",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 15 pregões (máximo 5)."
+      "motivo": "Último negócio há 16 pregões (máximo 5)."
     },
     {
       "ticker": "D2OX34",
       "nome": "D2OX34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "D2PZ34",
       "nome": "D2PZ34",
       "setor": "Turismo, lazer e serviços",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "D2TC34",
       "nome": "D2TC34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 3.745 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 3.039 por dia (mínimo 300.000)."
     },
     {
       "ticker": "DBAG34",
@@ -1844,38 +1838,38 @@
     },
     {
       "ticker": "DDNB34",
-      "nome": "DDNB34",
+      "nome": "DUPONT N INC",
       "setor": "Química e agroindústria",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 10 pregões (máximo 5)."
+      "motivo": "Último negócio há 11 pregões (máximo 5)."
     },
     {
       "ticker": "DEAI34",
       "nome": "DEAI34",
       "setor": "Transporte e logística",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 79 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 157 por dia (mínimo 300.000)."
     },
     {
       "ticker": "DEEC34",
       "nome": "DEEC34",
       "setor": "Indústria",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 85.236 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 79.209 por dia (mínimo 300.000)."
     },
     {
       "ticker": "DEFT31",
       "nome": "DEFI TECHNOLOGIES INC",
       "setor": "Financeiro",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 7 pregões (máximo 5)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "DEOP34",
       "nome": "DEOP34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 12.073 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 11.670 por dia (mínimo 300.000)."
     },
     {
       "ticker": "DGCO34",
@@ -1889,14 +1883,14 @@
       "nome": "DHER34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 9.124 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 8.029 por dia (mínimo 300.000)."
     },
     {
       "ticker": "DLTR34",
       "nome": "DLTR34",
       "setor": "Varejo e e-commerce",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "DUKB34",
@@ -1910,14 +1904,14 @@
       "nome": "DUOL34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 934 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 660 por dia (mínimo 300.000)."
     },
     {
       "ticker": "DVAI34",
       "nome": "DVAI34",
       "setor": "Serviços de saúde",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 14 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "E1CL34",
@@ -1931,7 +1925,7 @@
       "nome": "E1CO34",
       "setor": "Petróleo e gás",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 22.727 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 14.645 por dia (mínimo 300.000)."
     },
     {
       "ticker": "E1DU34",
@@ -1949,10 +1943,10 @@
     },
     {
       "ticker": "E1LV34",
-      "nome": "E1LV34",
+      "nome": "ELEV HEALTH",
       "setor": "Serviços de saúde",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 12 pregões (máximo 5)."
+      "motivo": "Último negócio há 13 pregões (máximo 5)."
     },
     {
       "ticker": "E1MN34",
@@ -1965,8 +1959,8 @@
       "ticker": "E1MR34",
       "nome": "E1MR34",
       "setor": "Semicondutores e hardware",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "E1OG34",
@@ -1980,7 +1974,7 @@
       "nome": "E1QN34",
       "setor": "Petróleo e gás",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 7.377 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 7.326 por dia (mínimo 300.000)."
     },
     {
       "ticker": "E1RI34",
@@ -2001,7 +1995,7 @@
       "nome": "E1TN34",
       "setor": "Indústria",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 80.563 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 42.284 por dia (mínimo 300.000)."
     },
     {
       "ticker": "E1XC34",
@@ -2021,8 +2015,8 @@
       "ticker": "E2AG34",
       "nome": "E2AG34",
       "setor": "Mineração e metais",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 7 pregões (máximo 5)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "E2EF34",
@@ -2033,17 +2027,17 @@
     },
     {
       "ticker": "E2NO34",
-      "nome": "E2NO34",
+      "nome": "ENOVIS CORP",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 8 pregões (máximo 5)."
+      "motivo": "Último negócio há 9 pregões (máximo 5)."
     },
     {
       "ticker": "E2NP34",
       "nome": "E2NP34",
       "setor": "Indústria",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 3.798 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 3.417 por dia (mínimo 300.000)."
     },
     {
       "ticker": "E2NT34",
@@ -2057,28 +2051,28 @@
       "nome": "E2PA34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 14 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "E2ST34",
       "nome": "E2ST34",
       "setor": "Software e internet",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "E2TS34",
-      "nome": "E2TS34",
+      "nome": "ETSY INC",
       "setor": "Varejo e e-commerce",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 7 pregões (máximo 5)."
+      "motivo": "Último negócio há 8 pregões (máximo 5)."
     },
     {
       "ticker": "EBAY34",
       "nome": "EBAY34",
       "setor": "Varejo e e-commerce",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 8 pregões (máximo 5)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "ELCI34",
@@ -2092,21 +2086,21 @@
       "nome": "EQIX34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 32.385 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 29.179 por dia (mínimo 300.000)."
     },
     {
       "ticker": "EVEB31",
       "nome": "EVE HOLDING. INC.",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 132.715 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 129.832 por dia (mínimo 300.000)."
     },
     {
       "ticker": "EVTC31",
       "nome": "EVERTEC INC",
       "setor": "Serviços e meios de pagamento",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 5.240 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 4.920 por dia (mínimo 300.000)."
     },
     {
       "ticker": "EXGR34",
@@ -2141,14 +2135,14 @@
       "nome": "F1FI34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 56.902 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 89.528 por dia (mínimo 300.000)."
     },
     {
       "ticker": "F1IS34",
       "nome": "F1IS34",
       "setor": "Serviços e meios de pagamento",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "F1MC34",
@@ -2162,21 +2156,21 @@
       "nome": "F1NI34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.140 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.091 por dia (mínimo 300.000)."
     },
     {
       "ticker": "F1RA34",
-      "nome": "F1RA34",
+      "nome": "FRANKLIN TEM",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 16 pregões (máximo 5)."
+      "motivo": "Último negócio há 17 pregões (máximo 5)."
     },
     {
       "ticker": "F1SL34",
       "nome": "F1SL34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 18.074 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 15.054 por dia (mínimo 300.000)."
     },
     {
       "ticker": "F2IC34",
@@ -2197,28 +2191,28 @@
       "nome": "F2NV34",
       "setor": "Mineração e metais",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 765 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 660 por dia (mínimo 300.000)."
     },
     {
       "ticker": "F2RS34",
       "nome": "F2RS34",
       "setor": "Software e internet",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "F2RT34",
-      "nome": "F2RT34",
+      "nome": "FIRST IND RT",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 19 pregões (máximo 5)."
+      "motivo": "Último negócio há 20 pregões (máximo 5)."
     },
     {
       "ticker": "F2VR34",
       "nome": "F2VR34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 670 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 695 por dia (mínimo 300.000)."
     },
     {
       "ticker": "FASL34",
@@ -2243,10 +2237,10 @@
     },
     {
       "ticker": "FMSC34",
-      "nome": "FMSC34",
+      "nome": "FRESENIUS",
       "setor": "Serviços de saúde",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 18 pregões (máximo 5)."
+      "motivo": "Último negócio há 19 pregões (máximo 5)."
     },
     {
       "ticker": "FMXB34",
@@ -2267,28 +2261,28 @@
       "nome": "FSLR34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 45.570 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 28.168 por dia (mínimo 300.000)."
     },
     {
       "ticker": "G1AM34",
       "nome": "G1AM34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "G1AR34",
-      "nome": "G1AR34",
+      "nome": "GARTNER INC",
       "setor": "Software e internet",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "motivo": "Último negócio há 10 pregões (máximo 5)."
     },
     {
       "ticker": "G1DS34",
       "nome": "G1DS34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 113.534 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 18.271 por dia (mínimo 300.000)."
     },
     {
       "ticker": "G1FI34",
@@ -2365,21 +2359,21 @@
       "nome": "G2D INVESTMENTS LTD",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 26.693 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 22.251 por dia (mínimo 300.000)."
     },
     {
       "ticker": "G2EV34",
       "nome": "G2EV34",
       "setor": "Indústria",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 126.062 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 91.095 por dia (mínimo 300.000)."
     },
     {
       "ticker": "G2NT34",
-      "nome": "G2NT34",
+      "nome": "GENTEX CORP",
       "setor": "Indústria",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 17 pregões (máximo 5)."
+      "motivo": "Último negócio há 18 pregões (máximo 5)."
     },
     {
       "ticker": "G2WR34",
@@ -2393,14 +2387,14 @@
       "nome": "GDBR34",
       "setor": "Semicondutores e hardware",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "GEHC34",
-      "nome": "GEHC34",
+      "nome": "GEHEALTHCARE",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 11 pregões (máximo 5)."
+      "motivo": "Último negócio há 12 pregões (máximo 5)."
     },
     {
       "ticker": "GEOO34",
@@ -2428,14 +2422,14 @@
       "nome": "GOGL35",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 110.561 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 105.491 por dia (mínimo 300.000)."
     },
     {
       "ticker": "GPRK34",
       "nome": "GPRK34",
       "setor": "Petróleo e gás",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 7.881 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 2.765 por dia (mínimo 300.000)."
     },
     {
       "ticker": "GPRO34",
@@ -2446,24 +2440,24 @@
     },
     {
       "ticker": "GPSI34",
-      "nome": "GPSI34",
+      "nome": "GAP",
       "setor": "Varejo e e-commerce",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 18 pregões (máximo 5)."
+      "motivo": "Último negócio há 19 pregões (máximo 5)."
     },
     {
       "ticker": "GROP31",
       "nome": "BRAZIL POTASH CORP.",
       "setor": "Mineração e metais",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 2.056 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 4.352 por dia (mínimo 300.000)."
     },
     {
       "ticker": "H1AS34",
       "nome": "H1AS34",
       "setor": "Automóveis e bens duráveis",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 14 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "H1BA34",
@@ -2484,7 +2478,7 @@
       "nome": "H1DB34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "H1EI34",
@@ -2505,7 +2499,7 @@
       "nome": "H1HH34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "H1IG34",
@@ -2523,10 +2517,10 @@
     },
     {
       "ticker": "H1LT34",
-      "nome": "H1LT34",
+      "nome": "HILTON WORLD",
       "setor": "Turismo, lazer e serviços",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 8 pregões (máximo 5)."
+      "motivo": "Último negócio há 9 pregões (máximo 5)."
     },
     {
       "ticker": "H1OG34",
@@ -2540,7 +2534,7 @@
       "nome": "H1PE34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 26.845 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 26.757 por dia (mínimo 300.000)."
     },
     {
       "ticker": "H1RL34",
@@ -2565,10 +2559,10 @@
     },
     {
       "ticker": "H1TH34",
-      "nome": "H1TH34",
+      "nome": "H WORLD GRP",
       "setor": "Turismo, lazer e serviços",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 17 pregões (máximo 5)."
+      "motivo": "Último negócio há 18 pregões (máximo 5)."
     },
     {
       "ticker": "H1UM34",
@@ -2589,28 +2583,28 @@
       "nome": "H2UB34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 2.344 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 2.191 por dia (mínimo 300.000)."
     },
     {
       "ticker": "HALI34",
       "nome": "HALI34",
       "setor": "Serviços industriais",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "HIWP34",
-      "nome": "HIWP34",
+      "nome": "HIGHWOODS PR",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 11 pregões (máximo 5)."
+      "motivo": "Último negócio há 12 pregões (máximo 5)."
     },
     {
       "ticker": "HMRN31",
       "nome": "HOMERUN RESOURCES INC",
       "setor": "Serviços industriais",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 12 pregões (máximo 5)."
+      "motivo": "Último negócio há 13 pregões (máximo 5)."
     },
     {
       "ticker": "HOME34",
@@ -2631,28 +2625,28 @@
       "nome": "HOND34",
       "setor": "Automóveis e bens duráveis",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "HPQB34",
       "nome": "HPQB34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 104.709 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 102.277 por dia (mínimo 300.000)."
     },
     {
       "ticker": "HSHY34",
       "nome": "HSHY34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 6.306 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 6.203 por dia (mínimo 300.000)."
     },
     {
       "ticker": "I1BN34",
       "nome": "I1BN34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "I1CE34",
@@ -2672,29 +2666,29 @@
       "ticker": "I1EX34",
       "nome": "I1EX34",
       "setor": "Indústria",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "I1FO34",
       "nome": "I1FO34",
       "setor": "Software e internet",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 11 pregões (máximo 5)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "I1HG34",
       "nome": "I1HG34",
       "setor": "Turismo, lazer e serviços",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "I1LM34",
       "nome": "I1LM34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 3.599 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.241 por dia (mínimo 300.000)."
     },
     {
       "ticker": "I1NC34",
@@ -2712,10 +2706,10 @@
     },
     {
       "ticker": "I1QV34",
-      "nome": "I1QV34",
+      "nome": "IQVIA HOLDIN",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "motivo": "Último negócio há 10 pregões (máximo 5)."
     },
     {
       "ticker": "I1QY34",
@@ -2729,7 +2723,7 @@
       "nome": "I1RM34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "I1RP34",
@@ -2743,21 +2737,21 @@
       "nome": "I1SR34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 16.686 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 15.487 por dia (mínimo 300.000)."
     },
     {
       "ticker": "I1TW34",
       "nome": "I1TW34",
       "setor": "Indústria",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "I1XC34",
       "nome": "I1XC34",
       "setor": "Financeiro",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 16 pregões (máximo 5)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "I2ND34",
@@ -2792,7 +2786,7 @@
       "nome": "IBKR34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "IBMB34",
@@ -2813,7 +2807,7 @@
       "nome": "Inter & Co., Inc.",
       "setor": "Financeiro",
       "codigo": "historico_curto",
-      "motivo": "Só 48 pregões de histórico (mínimo 240) para medir a máxima de 12 meses."
+      "motivo": "Só 49 pregões de histórico (mínimo 240) para medir a máxima de 12 meses."
     },
     {
       "ticker": "INGG34",
@@ -2827,35 +2821,35 @@
       "nome": "INTU34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 34.113 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 33.337 por dia (mínimo 300.000)."
     },
     {
       "ticker": "J1CI34",
-      "nome": "J1CI34",
+      "nome": "JOHNSON CONT",
       "setor": "Indústria",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 7 pregões (máximo 5)."
+      "motivo": "Último negócio há 8 pregões (máximo 5)."
     },
     {
       "ticker": "J1EF34",
       "nome": "J1EF34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "J1KH34",
       "nome": "J1KH34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "J2AZ34",
       "nome": "J2AZ34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.966 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 2.390 por dia (mínimo 300.000)."
     },
     {
       "ticker": "J2BL34",
@@ -2890,14 +2884,14 @@
       "nome": "K1BF34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 459 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 314 por dia (mínimo 300.000)."
     },
     {
       "ticker": "K1EY34",
-      "nome": "K1EY34",
+      "nome": "KEYCORP",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 8 pregões (máximo 5)."
+      "motivo": "Último negócio há 9 pregões (máximo 5)."
     },
     {
       "ticker": "K1IM34",
@@ -2908,10 +2902,10 @@
     },
     {
       "ticker": "K1RC34",
-      "nome": "K1RC34",
+      "nome": "KROGER CO",
       "setor": "Varejo e e-commerce",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 11 pregões (máximo 5)."
+      "motivo": "Último negócio há 12 pregões (máximo 5)."
     },
     {
       "ticker": "K1SG34",
@@ -2925,21 +2919,21 @@
       "nome": "K1SS34",
       "setor": "Varejo e e-commerce",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "K1TC34",
       "nome": "K1TC34",
       "setor": "Telecomunicações e mídia",
-      "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 395 por dia (mínimo 300.000)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 14 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "K1YS34",
-      "nome": "K1YS34",
+      "nome": "KRYSTAL INC",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 8 pregões (máximo 5)."
+      "motivo": "Último negócio há 9 pregões (máximo 5)."
     },
     {
       "ticker": "K2CG34",
@@ -2953,7 +2947,7 @@
       "nome": "KHCB34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 3.551 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 2.195 por dia (mínimo 300.000)."
     },
     {
       "ticker": "KMBB34",
@@ -2967,14 +2961,14 @@
       "nome": "KMIC34",
       "setor": "Serviços industriais",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "L1AM34",
-      "nome": "L1AM34",
+      "nome": "LAMAR ADVERT",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 7 pregões (máximo 5)."
+      "motivo": "Último negócio há 8 pregões (máximo 5)."
     },
     {
       "ticker": "L1DO34",
@@ -2995,7 +2989,7 @@
       "nome": "L1HX34",
       "setor": "Semicondutores e hardware",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "L1MN34",
@@ -3005,32 +2999,25 @@
       "motivo": "Volume mediano de R$ 2.132 por dia (mínimo 300.000)."
     },
     {
-      "ticker": "L1NC34",
-      "nome": "L1NC34",
-      "setor": "Financeiro",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 20 pregões (máximo 5)."
-    },
-    {
       "ticker": "L1OE34",
       "nome": "L1OE34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "L1TM34",
       "nome": "L1TM34",
       "setor": "Transporte e logística",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "L1UL34",
       "nome": "L1UL34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 21.109 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 20.464 por dia (mínimo 300.000)."
     },
     {
       "ticker": "L1VS34",
@@ -3041,17 +3028,17 @@
     },
     {
       "ticker": "L1WH34",
-      "nome": "L1WH34",
+      "nome": "LAMB WESTON",
       "setor": "Consumo não durável",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 13 pregões (máximo 5)."
+      "motivo": "Último negócio há 14 pregões (máximo 5)."
     },
     {
       "ticker": "L1YB34",
       "nome": "L1YB34",
       "setor": "Química e agroindústria",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "L1YG34",
@@ -3069,10 +3056,10 @@
     },
     {
       "ticker": "L2IV34",
-      "nome": "L2IV34",
+      "nome": "LIVANOVA PLC",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 8 pregões (máximo 5)."
+      "motivo": "Último negócio há 9 pregões (máximo 5)."
     },
     {
       "ticker": "L2PL34",
@@ -3083,31 +3070,31 @@
     },
     {
       "ticker": "L2RN34",
-      "nome": "L2RN34",
+      "nome": "STRIDE INC",
       "setor": "Turismo, lazer e serviços",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 13 pregões (máximo 5)."
+      "motivo": "Último negócio há 14 pregões (máximo 5)."
     },
     {
       "ticker": "L2SC34",
       "nome": "L2SC34",
       "setor": "Semicondutores e hardware",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 14 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "LKFT34",
       "nome": "LKFT34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "LMTB34",
       "nome": "LMTB34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 14.303 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 17.589 por dia (mínimo 300.000)."
     },
     {
       "ticker": "LOWC34",
@@ -3128,7 +3115,7 @@
       "nome": "M1CH34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 20.703 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 16.635 por dia (mínimo 300.000)."
     },
     {
       "ticker": "M1CK34",
@@ -3146,66 +3133,59 @@
     },
     {
       "ticker": "M1HK34",
-      "nome": "M1HK34",
+      "nome": "MOHAWK INDUS",
       "setor": "Indústria",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 13 pregões (máximo 5)."
+      "motivo": "Último negócio há 14 pregões (máximo 5)."
     },
     {
       "ticker": "M1KC34",
       "nome": "M1KC34",
       "setor": "Consumo não durável",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
-    },
-    {
-      "ticker": "M1KT34",
-      "nome": "M1KT34",
-      "setor": "Financeiro",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 20 pregões (máximo 5)."
+      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "M1LC34",
       "nome": "M1LC34",
       "setor": "Turismo, lazer e serviços",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "M1LM34",
       "nome": "M1LM34",
       "setor": "Mineração e metais",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 6 pregões (máximo 5)."
+      "motivo": "Último negócio há 7 pregões (máximo 5)."
     },
     {
       "ticker": "M1MC34",
       "nome": "M1MC34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.428 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.389 por dia (mínimo 300.000)."
     },
     {
       "ticker": "M1NS34",
       "nome": "M1NS34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 47.849 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 40.022 por dia (mínimo 300.000)."
     },
     {
       "ticker": "M1PC34",
       "nome": "M1PC34",
       "setor": "Petróleo e gás",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 855 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.040 por dia (mínimo 300.000)."
     },
     {
       "ticker": "M1SC34",
       "nome": "M1SC34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "M1SI34",
@@ -3216,24 +3196,24 @@
     },
     {
       "ticker": "M1TB34",
-      "nome": "M1TB34",
+      "nome": "MT BANK COR",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 8 pregões (máximo 5)."
+      "motivo": "Último negócio há 9 pregões (máximo 5)."
     },
     {
       "ticker": "M1TC34",
       "nome": "M1TC34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "M1TD34",
-      "nome": "M1TD34",
+      "nome": "METTLER-TOLE",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 12 pregões (máximo 5)."
+      "motivo": "Último negócio há 13 pregões (máximo 5)."
     },
     {
       "ticker": "M1TT34",
@@ -3275,14 +3255,14 @@
       "nome": "M2PT34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.885 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.516 por dia (mínimo 300.000)."
     },
     {
       "ticker": "MACY34",
       "nome": "MACY34",
       "setor": "Varejo e e-commerce",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 509 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 330 por dia (mínimo 300.000)."
     },
     {
       "ticker": "MCOR34",
@@ -3296,7 +3276,7 @@
       "nome": "MDLZ34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 7.058 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 13.385 por dia (mínimo 300.000)."
     },
     {
       "ticker": "MDTC34",
@@ -3317,21 +3297,21 @@
       "nome": "MMMC34",
       "setor": "Indústria",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 10.243 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 10.146 por dia (mínimo 300.000)."
     },
     {
       "ticker": "MOOO34",
       "nome": "MOOO34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 711 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 690 por dia (mínimo 300.000)."
     },
     {
       "ticker": "MOSC34",
       "nome": "MOSC34",
       "setor": "Química e agroindústria",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 77.690 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 69.200 por dia (mínimo 300.000)."
     },
     {
       "ticker": "MRCK34",
@@ -3345,35 +3325,35 @@
       "nome": "MSBR34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 37.678 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 35.706 por dia (mínimo 300.000)."
     },
     {
       "ticker": "N1BI34",
       "nome": "N1BI34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.466 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.849 por dia (mínimo 300.000)."
     },
     {
       "ticker": "N1CL34",
       "nome": "N1CL34",
       "setor": "Turismo, lazer e serviços",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "N1DA34",
       "nome": "N1DA34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 22.716 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 23.020 por dia (mínimo 300.000)."
     },
     {
       "ticker": "N1GG34",
       "nome": "N1GG34",
       "setor": "Energia elétrica e saneamento",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 228 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 234 por dia (mínimo 300.000)."
     },
     {
       "ticker": "N1IC34",
@@ -3387,21 +3367,21 @@
       "nome": "N1IS34",
       "setor": "Energia elétrica e saneamento",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "N1OV34",
-      "nome": "N1OV34",
+      "nome": "NOV INC",
       "setor": "Serviços industriais",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 19 pregões (máximo 5)."
+      "motivo": "Último negócio há 20 pregões (máximo 5)."
     },
     {
       "ticker": "N1RG34",
       "nome": "N1RG34",
       "setor": "Energia elétrica e saneamento",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.037 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.071 por dia (mínimo 300.000)."
     },
     {
       "ticker": "N1UE34",
@@ -3415,21 +3395,21 @@
       "nome": "N1VO34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 289.765 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 272.820 por dia (mínimo 300.000)."
     },
     {
       "ticker": "N1VR34",
       "nome": "N1VR34",
       "setor": "Automóveis e bens duráveis",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "N1VS34",
       "nome": "N1VS34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.946 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.542 por dia (mínimo 300.000)."
     },
     {
       "ticker": "N1WG34",
@@ -3443,14 +3423,14 @@
       "nome": "N1WL34",
       "setor": "Indústria",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "N1XP34",
       "nome": "N1XP34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 3.841 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 6.368 por dia (mínimo 300.000)."
     },
     {
       "ticker": "N2LY34",
@@ -3471,28 +3451,28 @@
       "nome": "NETE34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 5.386 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 6.747 por dia (mínimo 300.000)."
     },
     {
       "ticker": "NEXT34",
       "nome": "NEXT34",
       "setor": "Energia elétrica e saneamento",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 105.561 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 95.633 por dia (mínimo 300.000)."
     },
     {
       "ticker": "NOCG34",
       "nome": "NOCG34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 4.803 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 7.073 por dia (mínimo 300.000)."
     },
     {
       "ticker": "NOKI34",
       "nome": "NOKI34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 37.613 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 32.708 por dia (mínimo 300.000)."
     },
     {
       "ticker": "O1DF34",
@@ -3506,28 +3486,28 @@
       "nome": "O1KE34",
       "setor": "Serviços industriais",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "O1TI34",
       "nome": "O1TI34",
       "setor": "Serviços industriais",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "O2HI34",
-      "nome": "O2HI34",
+      "nome": "OMEGA HEALTH",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 14 pregões (máximo 5)."
+      "motivo": "Último negócio há 15 pregões (máximo 5)."
     },
     {
       "ticker": "O2LE34",
       "nome": "O2LE34",
       "setor": "Semicondutores e hardware",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "O2NS34",
@@ -3541,7 +3521,7 @@
       "nome": "ORLY34",
       "setor": "Varejo e e-commerce",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.504 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.493 por dia (mínimo 300.000)."
     },
     {
       "ticker": "OXYP34",
@@ -3590,7 +3570,7 @@
       "nome": "P1HC34",
       "setor": "Indústria",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "P1HM34",
@@ -3604,49 +3584,49 @@
       "nome": "P1KX34",
       "setor": "Mineração e metais",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 12 pregões (máximo 5)."
+      "motivo": "Último negócio há 13 pregões (máximo 5)."
     },
     {
       "ticker": "P1LD34",
       "nome": "P1LD34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 13.971 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 10.813 por dia (mínimo 300.000)."
     },
     {
       "ticker": "P1PG34",
       "nome": "P1PG34",
       "setor": "Química e agroindústria",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 1 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "P1RG34",
       "nome": "P1RG34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 14 pregões (máximo 5)."
+      "motivo": "Último negócio há 15 pregões (máximo 5)."
     },
     {
       "ticker": "P1SA34",
       "nome": "P1SA34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "P1SX34",
       "nome": "P1SX34",
       "setor": "Petróleo e gás",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "P1UK34",
       "nome": "P1UK34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "P1YC34",
@@ -3660,7 +3640,7 @@
       "nome": "P2AT34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 9.296 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 7.050 por dia (mínimo 300.000)."
     },
     {
       "ticker": "P2AX34",
@@ -3674,14 +3654,14 @@
       "nome": "P2CF34",
       "setor": "Transporte e logística",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "P2CY34",
       "nome": "P2CY34",
       "setor": "Software e internet",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 17 pregões (máximo 5)."
+      "motivo": "Último negócio há 18 pregões (máximo 5)."
     },
     {
       "ticker": "P2EG34",
@@ -3695,7 +3675,7 @@
       "nome": "P2EN34",
       "setor": "Turismo, lazer e serviços",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "P2IN34",
@@ -3716,14 +3696,14 @@
       "nome": "P2ST34",
       "setor": "Semicondutores e hardware",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "P2TC34",
       "nome": "P2TC34",
       "setor": "Software e internet",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 3 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "PAGS34",
@@ -3737,42 +3717,42 @@
       "nome": "PEPB34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 96.371 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 95.707 por dia (mínimo 300.000)."
     },
     {
       "ticker": "PFIZ34",
       "nome": "PFIZ34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 200.761 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 196.716 por dia (mínimo 300.000)."
     },
     {
       "ticker": "PGCO34",
       "nome": "PGCO34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 186.076 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 164.285 por dia (mínimo 300.000)."
     },
     {
       "ticker": "PHGN34",
       "nome": "PHGN34",
       "setor": "Serviços de saúde",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "PHMO34",
       "nome": "PHMO34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 68.286 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 70.031 por dia (mínimo 300.000)."
     },
     {
       "ticker": "PNCS34",
       "nome": "PNCS34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "PPLI34",
@@ -3793,14 +3773,14 @@
       "nome": "PYPL34",
       "setor": "Serviços e meios de pagamento",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 76.637 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 66.906 por dia (mínimo 300.000)."
     },
     {
       "ticker": "Q1UA34",
       "nome": "Q1UA34",
       "setor": "Serviços industriais",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 7.080 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 6.967 por dia (mínimo 300.000)."
     },
     {
       "ticker": "Q2SC34",
@@ -3821,14 +3801,14 @@
       "nome": "QUBT34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 90.886 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 114.399 por dia (mínimo 300.000)."
     },
     {
       "ticker": "R1CL34",
       "nome": "R1CL34",
       "setor": "Turismo, lazer e serviços",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 38.999 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 39.555 por dia (mínimo 300.000)."
     },
     {
       "ticker": "R1DY34",
@@ -3842,7 +3822,7 @@
       "nome": "R1EG34",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 18 pregões (máximo 5)."
+      "motivo": "Último negócio há 19 pregões (máximo 5)."
     },
     {
       "ticker": "R1EL34",
@@ -3870,14 +3850,14 @@
       "nome": "R1JF34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "R1LC34",
       "nome": "R1LC34",
       "setor": "Consumo não durável",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 6 pregões (máximo 5)."
+      "motivo": "Último negócio há 7 pregões (máximo 5)."
     },
     {
       "ticker": "R1MD34",
@@ -3890,8 +3870,8 @@
       "ticker": "R1OK34",
       "nome": "R1OK34",
       "setor": "Indústria",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 1 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "R1OL34",
@@ -3919,21 +3899,21 @@
       "nome": "R1VT34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "R1YA34",
       "nome": "R1YA34",
       "setor": "Transporte e logística",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "R2AR34",
       "nome": "R2AR34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "R2BL34",
@@ -3954,14 +3934,7 @@
       "nome": "R2NG34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
-    },
-    {
-      "ticker": "R2PD34",
-      "nome": "R2PD34",
-      "setor": "Software e internet",
-      "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 149.183 por dia (mínimo 300.000)."
+      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "REGN34",
@@ -3982,21 +3955,21 @@
       "nome": "RIGG34",
       "setor": "Serviços industriais",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 17.141 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 16.438 por dia (mínimo 300.000)."
     },
     {
       "ticker": "RIOT34",
       "nome": "RIOT34",
       "setor": "Mineração e metais",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 116.722 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 78.888 por dia (mínimo 300.000)."
     },
     {
       "ticker": "ROST34",
       "nome": "ROST34",
       "setor": "Varejo e e-commerce",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "ROXO34",
@@ -4017,28 +3990,28 @@
       "nome": "S1AK34",
       "setor": "Turismo, lazer e serviços",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "S1BS34",
       "nome": "S1BS34",
       "setor": "Mineração e metais",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 39.189 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 28.391 por dia (mínimo 300.000)."
     },
     {
       "ticker": "S1HW34",
       "nome": "S1HW34",
       "setor": "Química e agroindústria",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 14 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "S1JM34",
       "nome": "S1JM34",
       "setor": "Consumo não durável",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 11 pregões (máximo 5)."
+      "motivo": "Último negócio há 12 pregões (máximo 5)."
     },
     {
       "ticker": "S1KM34",
@@ -4052,14 +4025,14 @@
       "nome": "S1LG34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "S1MF34",
       "nome": "S1MF34",
       "setor": "Financeiro",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "S1NN34",
@@ -4073,77 +4046,84 @@
       "nome": "S1PO34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 85.385 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 102.015 por dia (mínimo 300.000)."
     },
     {
       "ticker": "S1RE34",
       "nome": "S1RE34",
       "setor": "Energia elétrica e saneamento",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "S1RP34",
       "nome": "S1RP34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.115 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 424 por dia (mínimo 300.000)."
     },
     {
       "ticker": "S1SL34",
       "nome": "S1SL34",
       "setor": "Semicondutores e hardware",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 14 pregões (máximo 5)."
+      "motivo": "Último negócio há 15 pregões (máximo 5)."
     },
     {
       "ticker": "S1TT34",
       "nome": "S1TT34",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 8 pregões (máximo 5)."
+      "motivo": "Último negócio há 9 pregões (máximo 5)."
     },
     {
       "ticker": "S1WK34",
       "nome": "S1WK34",
       "setor": "Automóveis e bens duráveis",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "motivo": "Último negócio há 10 pregões (máximo 5)."
+    },
+    {
+      "ticker": "S1YF34",
+      "nome": "S1YF34",
+      "setor": "Financeiro",
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 1 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "S1YK34",
       "nome": "S1YK34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 3.548 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 5.381 por dia (mínimo 300.000)."
     },
     {
       "ticker": "S1YM34",
       "nome": "S1YM34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "S1YY34",
       "nome": "S1YY34",
       "setor": "Distribuição",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "S2CH34",
       "nome": "S2CH34",
       "setor": "Química e agroindústria",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "S2EA34",
       "nome": "S2EA34",
       "setor": "Varejo e e-commerce",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 250.595 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 233.027 por dia (mínimo 300.000)."
     },
     {
       "ticker": "S2ED34",
@@ -4170,15 +4150,15 @@
       "ticker": "S2GI34",
       "nome": "S2GI34",
       "setor": "Automóveis e bens duráveis",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "S2MP34",
       "nome": "S2MP34",
       "setor": "Consumo não durável",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 6 pregões (máximo 5)."
+      "motivo": "Último negócio há 7 pregões (máximo 5)."
     },
     {
       "ticker": "S2NA34",
@@ -4191,15 +4171,15 @@
       "ticker": "S2RE34",
       "nome": "S2RE34",
       "setor": "Transporte e logística",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 6 pregões (máximo 5)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "S2TA34",
       "nome": "S2TA34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 749 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 504 por dia (mínimo 300.000)."
     },
     {
       "ticker": "S2TW34",
@@ -4213,14 +4193,7 @@
       "nome": "S2UI34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 14 dos últimos 21 pregões (mínimo 15)."
-    },
-    {
-      "ticker": "S2YN34",
-      "nome": "S2YN34",
-      "setor": "Semicondutores e hardware",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 20 pregões (máximo 5)."
+      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "SAPP34",
@@ -4234,14 +4207,14 @@
       "nome": "SBUB34",
       "setor": "Turismo, lazer e serviços",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 5.258 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 4.294 por dia (mínimo 300.000)."
     },
     {
       "ticker": "SCCO34",
       "nome": "SCCO34",
       "setor": "Mineração e metais",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 6 pregões (máximo 5)."
+      "motivo": "Último negócio há 7 pregões (máximo 5)."
     },
     {
       "ticker": "SCHW34",
@@ -4255,7 +4228,7 @@
       "nome": "SIMN34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 4.861 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 4.717 por dia (mínimo 300.000)."
     },
     {
       "ticker": "SK1D34",
@@ -4269,7 +4242,7 @@
       "nome": "SK hynix Inc.",
       "setor": "Semicondutores e hardware",
       "codigo": "historico_curto",
-      "motivo": "Só 96 pregões de histórico (mínimo 240) para medir a máxima de 12 meses."
+      "motivo": "Só 97 pregões de histórico (mínimo 240) para medir a máxima de 12 meses."
     },
     {
       "ticker": "SLBG34",
@@ -4290,7 +4263,7 @@
       "nome": "Space Exploration Technologies Corp.",
       "setor": "Telecomunicações e mídia",
       "codigo": "historico_curto",
-      "motivo": "Só 137 pregões de histórico (mínimo 240) para medir a máxima de 12 meses."
+      "motivo": "Só 138 pregões de histórico (mínimo 240) para medir a máxima de 12 meses."
     },
     {
       "ticker": "SPGI34",
@@ -4304,7 +4277,7 @@
       "nome": "STMN34",
       "setor": "Semicondutores e hardware",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "STOC34",
@@ -4325,21 +4298,21 @@
       "nome": "T1AL34",
       "setor": "Serviços e meios de pagamento",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 3.391 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 3.549 por dia (mínimo 300.000)."
     },
     {
       "ticker": "T1AM34",
       "nome": "T1AM34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 12.196 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 9.338 por dia (mínimo 300.000)."
     },
     {
       "ticker": "T1CH34",
       "nome": "T1CH34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 18 pregões (máximo 5)."
+      "motivo": "Último negócio há 19 pregões (máximo 5)."
     },
     {
       "ticker": "T1DG34",
@@ -4367,21 +4340,21 @@
       "nome": "T1EV34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "T1LK34",
       "nome": "T1LK34",
       "setor": "Telecomunicações e mídia",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "motivo": "Último negócio há 10 pregões (máximo 5)."
     },
     {
       "ticker": "T1MU34",
       "nome": "T1MU34",
       "setor": "Telecomunicações e mídia",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "T1OW34",
@@ -4402,28 +4375,28 @@
       "nome": "T1RO34",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 12 pregões (máximo 5)."
+      "motivo": "Último negócio há 13 pregões (máximo 5)."
     },
     {
       "ticker": "T1SC34",
       "nome": "T1SC34",
       "setor": "Varejo e e-commerce",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "T1SO34",
       "nome": "T1SO34",
       "setor": "Energia elétrica e saneamento",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "T1SS34",
       "nome": "T1SS34",
       "setor": "Mineração e metais",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "T1WL34",
@@ -4437,42 +4410,42 @@
       "nome": "T1XT34",
       "setor": "Semicondutores e hardware",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 14 pregões (máximo 5)."
+      "motivo": "Último negócio há 15 pregões (máximo 5)."
     },
     {
       "ticker": "T2DH34",
       "nome": "T2DH34",
       "setor": "Serviços de saúde",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "T2ER34",
       "nome": "T2ER34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 114.828 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 106.095 por dia (mínimo 300.000)."
     },
     {
       "ticker": "T2ND34",
       "nome": "T2ND34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 14 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 13 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "T2TD34",
       "nome": "T2TD34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.539 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 2.075 por dia (mínimo 300.000)."
     },
     {
       "ticker": "T2YL34",
       "nome": "T2YL34",
       "setor": "Software e internet",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 15 pregões (máximo 5)."
+      "motivo": "Último negócio há 16 pregões (máximo 5)."
     },
     {
       "ticker": "TAKP34",
@@ -4507,14 +4480,14 @@
       "nome": "TJXC34",
       "setor": "Varejo e e-commerce",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "TMCO34",
       "nome": "TMCO34",
       "setor": "Automóveis e bens duráveis",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 26.008 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 25.879 por dia (mínimo 300.000)."
     },
     {
       "ticker": "TMOS34",
@@ -4528,35 +4501,35 @@
       "nome": "TOST34",
       "setor": "Software e internet",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 12 pregões (máximo 5)."
+      "motivo": "Último negócio há 13 pregões (máximo 5)."
     },
     {
       "ticker": "TPRY34",
       "nome": "TPRY34",
       "setor": "Varejo e e-commerce",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 15 pregões (máximo 5)."
+      "motivo": "Último negócio há 16 pregões (máximo 5)."
     },
     {
       "ticker": "TRVC34",
       "nome": "TRVC34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 9 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "TSNF34",
       "nome": "TSNF34",
       "setor": "Consumo não durável",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "TXSA34",
       "nome": "TXSA34",
       "setor": "Mineração e metais",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 33.741 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 20.532 por dia (mínimo 300.000)."
     },
     {
       "ticker": "U1AI34",
@@ -4569,8 +4542,8 @@
       "ticker": "U1AL34",
       "nome": "U1AL34",
       "setor": "Transporte e logística",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "U1HS34",
@@ -4584,14 +4557,14 @@
       "nome": "U1LT34",
       "setor": "Varejo e e-commerce",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "U1NM34",
       "nome": "U1NM34",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 8 pregões (máximo 5)."
+      "motivo": "Último negócio há 9 pregões (máximo 5)."
     },
     {
       "ticker": "U1RI34",
@@ -4618,43 +4591,43 @@
       "ticker": "U2PW34",
       "nome": "U2PW34",
       "setor": "Serviços e meios de pagamento",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 14 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "liquidez_baixa",
+      "motivo": "Volume mediano de R$ 400 por dia (mínimo 300.000)."
     },
     {
       "ticker": "U2ST34",
       "nome": "U2ST34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 46.799 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 54.246 por dia (mínimo 300.000)."
     },
     {
       "ticker": "U2TH34",
       "nome": "U2TH34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 9 pregões (máximo 5)."
+      "motivo": "Último negócio há 10 pregões (máximo 5)."
     },
     {
       "ticker": "UBSG34",
       "nome": "UBSG34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 3.578 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 3.450 por dia (mínimo 300.000)."
     },
     {
       "ticker": "ULEV34",
       "nome": "ULEV34",
       "setor": "Consumo não durável",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 12.602 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 8.997 por dia (mínimo 300.000)."
     },
     {
       "ticker": "UPAC34",
       "nome": "UPAC34",
       "setor": "Transporte e logística",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 648 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 400 por dia (mínimo 300.000)."
     },
     {
       "ticker": "UPSS34",
@@ -4682,91 +4655,91 @@
       "nome": "V1MC34",
       "setor": "Mineração e metais",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "V1OD34",
       "nome": "V1OD34",
       "setor": "Telecomunicações e mídia",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.011 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.043 por dia (mínimo 300.000)."
     },
     {
       "ticker": "V1RS34",
       "nome": "V1RS34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 12 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "V1RT34",
       "nome": "V1RT34",
       "setor": "Semicondutores e hardware",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 261.101 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 255.450 por dia (mínimo 300.000)."
     },
     {
       "ticker": "V1ST34",
       "nome": "V1ST34",
       "setor": "Energia elétrica e saneamento",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 157.331 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 142.394 por dia (mínimo 300.000)."
     },
     {
       "ticker": "V1TA34",
       "nome": "V1TA34",
       "setor": "Financeiro",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "V2EE34",
       "nome": "V2EE34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "V2RN34",
       "nome": "V2RN34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 11 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 10 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "V2TX34",
       "nome": "V2TX34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 590 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 430 por dia (mínimo 300.000)."
     },
     {
       "ticker": "VERZ34",
       "nome": "VERZ34",
       "setor": "Telecomunicações e mídia",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 63.991 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 68.128 por dia (mínimo 300.000)."
     },
     {
       "ticker": "VFCO34",
       "nome": "VFCO34",
       "setor": "Consumo não durável",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 19 pregões (máximo 5)."
+      "motivo": "Último negócio há 20 pregões (máximo 5)."
     },
     {
       "ticker": "VLOE34",
       "nome": "VLOE34",
       "setor": "Petróleo e gás",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 5.723 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 6.537 por dia (mínimo 300.000)."
     },
     {
       "ticker": "VLYB34",
       "nome": "VLYB34",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 17 pregões (máximo 5)."
+      "motivo": "Último negócio há 18 pregões (máximo 5)."
     },
     {
       "ticker": "VMRK34",
@@ -4794,21 +4767,21 @@
       "nome": "W1AB34",
       "setor": "Indústria",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "W1BO34",
       "nome": "W1BO34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 669 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 354 por dia (mínimo 300.000)."
     },
     {
       "ticker": "W1DA34",
       "nome": "W1DA34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "W1EC34",
@@ -4822,14 +4795,14 @@
       "nome": "W1EL34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 2.173 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.268 por dia (mínimo 300.000)."
     },
     {
       "ticker": "W1HR34",
       "nome": "W1HR34",
       "setor": "Automóveis e bens duráveis",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 213 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 3.053 por dia (mínimo 300.000)."
     },
     {
       "ticker": "W1IX34",
@@ -4857,7 +4830,7 @@
       "nome": "W1MG34",
       "setor": "Serviços e meios de pagamento",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 12 pregões (máximo 5)."
+      "motivo": "Último negócio há 13 pregões (máximo 5)."
     },
     {
       "ticker": "W1PP34",
@@ -4892,21 +4865,21 @@
       "nome": "W2EX34",
       "setor": "Serviços e meios de pagamento",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 7 pregões (máximo 5)."
+      "motivo": "Último negócio há 8 pregões (máximo 5)."
     },
     {
       "ticker": "W2ST34",
       "nome": "W2ST34",
       "setor": "Saúde e farmacêuticas",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 5 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 6 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "WABC34",
       "nome": "WABC34",
       "setor": "Financeiro",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 7 pregões (máximo 5)."
+      "motivo": "Último negócio há 8 pregões (máximo 5)."
     },
     {
       "ticker": "WFCO34",
@@ -4920,14 +4893,14 @@
       "nome": "WUNI34",
       "setor": "Financeiro",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 5.630 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 13.907 por dia (mínimo 300.000)."
     },
     {
       "ticker": "X1EL34",
       "nome": "X1EL34",
       "setor": "Energia elétrica e saneamento",
-      "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 2 dos últimos 21 pregões (mínimo 15)."
+      "codigo": "cotacao_defasada",
+      "motivo": "Último negócio há 6 pregões (máximo 5)."
     },
     {
       "ticker": "X1YL34",
@@ -4962,14 +4935,14 @@
       "nome": "Y2PF34",
       "setor": "Petróleo e gás",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 1.656 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 1.391 por dia (mínimo 300.000)."
     },
     {
       "ticker": "YUMR34",
       "nome": "YUMR34",
       "setor": "Turismo, lazer e serviços",
       "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 12 pregões (máximo 5)."
+      "motivo": "Último negócio há 13 pregões (máximo 5)."
     },
     {
       "ticker": "Z1BH34",
@@ -4983,21 +4956,21 @@
       "nome": "Z1OM34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 7.658 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 7.029 por dia (mínimo 300.000)."
     },
     {
       "ticker": "Z1TA34",
       "nome": "Z1TA34",
       "setor": "Software e internet",
       "codigo": "poucos_dias_negociados",
-      "motivo": "Negociou em 8 dos últimos 21 pregões (mínimo 15)."
+      "motivo": "Negociou em 7 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "Z1TO34",
       "nome": "Z1TO34",
       "setor": "Transporte e logística",
-      "codigo": "cotacao_defasada",
-      "motivo": "Último negócio há 7 pregões (máximo 5)."
+      "codigo": "poucos_dias_negociados",
+      "motivo": "Negociou em 4 dos últimos 21 pregões (mínimo 15)."
     },
     {
       "ticker": "Z1TS34",
@@ -5018,7 +4991,7 @@
       "nome": "Z2IT34",
       "setor": "Software e internet",
       "codigo": "liquidez_baixa",
-      "motivo": "Volume mediano de R$ 332 por dia (mínimo 300.000)."
+      "motivo": "Volume mediano de R$ 339 por dia (mínimo 300.000)."
     },
     {
       "ticker": "Z2LL34",

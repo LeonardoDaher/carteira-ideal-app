@@ -3,12 +3,12 @@
   "acessoRestrito": false,
   "instagram": null,
   "versaoMetodologia": "1.1.1",
-  "geradoEm": "2026-12-30T18:11:03.691Z",
-  "dataExecucao": "2026-12-30",
-  "ultimoPregao": "2026-12-30",
+  "geradoEm": "2026-12-31T08:35:52.693Z",
+  "dataExecucao": "2026-12-31",
+  "ultimoPregao": "2027-01-04",
   "pastaAuditoria": "auditoria/top15-ibov/2026-12-01",
-  "hashResultado": "a08f4a7c5acdfe82335999ade820db5d384cae3d4f46ced1feb74d65f38c892e",
-  "hashInsumos": "e9fb80a3101072c16d69e6f54a2968857719bca66005985f77fb76ac90dfe246",
+  "hashResultado": "ea75d685e0bff3debd9cbe208fbd39cd56f7df81944574d8a4fe7779bda9defd",
+  "hashInsumos": "170766388cec842341ce47651cf44d47f5c4ccf996eba9d7c603c91815e04e26",
   "hashConfig": "513fd602125efb5dcedb18e980d459f7c9ad71bb098ca01921925afa953246c1",
   "tamanhoDaLista": 15,
   "universo": 76,
@@ -20,22 +20,22 @@
     "idadeMaximaDias": 10
   },
   "indice": "IBOV",
-  "dataComposicao": "2026-12-30",
+  "dataComposicao": "2027-01-04",
   "somaPesos": 100,
-  "somaPesosDaLista": 65.467,
+  "somaPesosDaLista": 65.444,
   "ranking": [
     {
       "posicao": 1,
       "ticker": "ITUB4",
       "nome": "Itaú Unibanco",
-      "tipo": "PN N1",
+      "tipo": "PN EJ N1",
       "setor": "Bancos",
-      "peso": 9.023,
-      "pesoAcumulado": 9.023,
+      "peso": 9.074,
+      "pesoAcumulado": 9.074,
       "quantidadeTeorica": 5337898685,
-      "cotacao": 39.32,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 1038791182
+      "cotacao": 39.47,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 1002512522
     },
     {
       "posicao": 2,
@@ -43,12 +43,12 @@
       "nome": "Vale",
       "tipo": "ON NM",
       "setor": "Mineração",
-      "peso": 8.693,
-      "pesoAcumulado": 17.716,
+      "peso": 8.589,
+      "pesoAcumulado": 17.663,
       "quantidadeTeorica": 3687404862,
-      "cotacao": 54.84,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 1055650573
+      "cotacao": 54.06,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 1005917946
     },
     {
       "posicao": 3,
@@ -56,12 +56,12 @@
       "nome": "Petrobras",
       "tipo": "PN EDJ N2",
       "setor": "Petróleo e gás",
-      "peso": 7.985,
-      "pesoAcumulado": 25.701,
+      "peso": 7.944,
+      "pesoAcumulado": 25.607,
       "quantidadeTeorica": 4410957710,
-      "cotacao": 42.11,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 2041529516
+      "cotacao": 41.8,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 2019535813
     },
     {
       "posicao": 4,
@@ -69,12 +69,12 @@
       "nome": "Petrobras ON",
       "tipo": "ON EDJ N2",
       "setor": "Petróleo e gás",
-      "peso": 4.994,
-      "pesoAcumulado": 30.695,
+      "peso": 4.959,
+      "pesoAcumulado": 30.566,
       "quantidadeTeorica": 2441951100,
-      "cotacao": 47.57,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 374513595
+      "cotacao": 47.13,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 349894249
     },
     {
       "posicao": 5,
@@ -82,12 +82,12 @@
       "nome": "Axia Energia (ex-Eletrobras)",
       "tipo": "ON NM",
       "setor": "Energia elétrica: geração",
-      "peso": 4.865,
-      "pesoAcumulado": 35.56,
+      "peso": 4.85,
+      "pesoAcumulado": 35.416,
       "quantidadeTeorica": 2278697967,
-      "cotacao": 49.67,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 505080396
+      "cotacao": 49.4,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 479073979
     },
     {
       "posicao": 6,
@@ -95,12 +95,12 @@
       "nome": "Sabesp",
       "tipo": "ON NM",
       "setor": "Saneamento e resíduos",
-      "peso": 4.168,
-      "pesoAcumulado": 39.728,
+      "peso": 4.202,
+      "pesoAcumulado": 39.618,
       "quantidadeTeorica": 3524534025,
-      "cotacao": 27.51,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 412586970
+      "cotacao": 27.67,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 388489381
     },
     {
       "posicao": 7,
@@ -108,12 +108,12 @@
       "nome": "Embraer",
       "tipo": "ON EJ NM",
       "setor": "Máquinas, equipamentos e aeroespacial",
-      "peso": 3.504,
-      "pesoAcumulado": 43.232,
+      "peso": 3.527,
+      "pesoAcumulado": 43.145,
       "quantidadeTeorica": 711833141,
-      "cotacao": 114.51,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 498653356
+      "cotacao": 114.98,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 467911985
     },
     {
       "posicao": 8,
@@ -121,25 +121,25 @@
       "nome": "Itaúsa",
       "tipo": "PN N1",
       "setor": "Bolsa, holdings e serviços financeiros",
-      "peso": 3.316,
-      "pesoAcumulado": 46.548,
+      "peso": 3.334,
+      "pesoAcumulado": 46.479,
       "quantidadeTeorica": 5980171123,
-      "cotacao": 12.9,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 279620679
+      "cotacao": 12.94,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 264517066
     },
     {
       "posicao": 9,
       "ticker": "B3SA3",
       "nome": "B3",
-      "tipo": "ON NM",
+      "tipo": "ON EJ NM",
       "setor": "Bolsa, holdings e serviços financeiros",
-      "peso": 3.292,
-      "pesoAcumulado": 49.84,
+      "peso": 3.286,
+      "pesoAcumulado": 49.765,
       "quantidadeTeorica": 4985893391,
-      "cotacao": 15.36,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 515680880
+      "cotacao": 15.45,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 464369088
     },
     {
       "posicao": 10,
@@ -147,12 +147,12 @@
       "nome": "Bradesco",
       "tipo": "PN EJ N1",
       "setor": "Bancos",
-      "peso": 3.074,
-      "pesoAcumulado": 52.914,
+      "peso": 3.079,
+      "pesoAcumulado": 52.844,
       "quantidadeTeorica": 5100907585,
-      "cotacao": 14.02,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 738006554
+      "cotacao": 14.01,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 731500573
     },
     {
       "posicao": 11,
@@ -160,12 +160,12 @@
       "nome": "WEG",
       "tipo": "ON EJ NM",
       "setor": "Máquinas, equipamentos e aeroespacial",
-      "peso": 2.969,
-      "pesoAcumulado": 55.883,
+      "peso": 2.975,
+      "pesoAcumulado": 55.819,
       "quantidadeTeorica": 1460506056,
-      "cotacao": 47.29,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 388555230
+      "cotacao": 47.27,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 383182603
     },
     {
       "posicao": 12,
@@ -173,12 +173,12 @@
       "nome": "BTG Pactual",
       "tipo": "UNT N2",
       "setor": "Bancos",
-      "peso": 2.833,
-      "pesoAcumulado": 58.716,
+      "peso": 2.821,
+      "pesoAcumulado": 58.64,
       "quantidadeTeorica": 1194770950,
-      "cotacao": 55.16,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 563370371
+      "cotacao": 54.8,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 545255996
     },
     {
       "posicao": 13,
@@ -186,12 +186,12 @@
       "nome": "Ambev",
       "tipo": "ON EDJ",
       "setor": "Alimentos e bebidas",
-      "peso": 2.613,
-      "pesoAcumulado": 61.329,
+      "peso": 2.618,
+      "pesoAcumulado": 61.258,
       "quantidadeTeorica": 4043349180,
       "cotacao": 15.03,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 505200808
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 502117453
     },
     {
       "posicao": 14,
@@ -199,25 +199,25 @@
       "nome": "Eneva",
       "tipo": "ON NM",
       "setor": "Energia elétrica: geração",
-      "peso": 2.196,
-      "pesoAcumulado": 63.525,
+      "peso": 2.233,
+      "pesoAcumulado": 63.491,
       "quantidadeTeorica": 1916508073,
-      "cotacao": 26.66,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 224700253
+      "cotacao": 27.04,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 222213701
     },
     {
       "posicao": 15,
-      "ticker": "PRIO3",
-      "nome": "PRIO",
+      "ticker": "CPLE3",
+      "nome": "Copel",
       "tipo": "ON NM",
-      "setor": "Petróleo e gás",
-      "peso": 1.942,
-      "pesoAcumulado": 65.467,
-      "quantidadeTeorica": 753702456,
-      "cotacao": 59.95,
-      "dataCotacao": "2026-12-29",
-      "volumeMediano": 437596483
+      "setor": "Energia elétrica: distribuição",
+      "peso": 1.953,
+      "pesoAcumulado": 65.444,
+      "quantidadeTeorica": 2969578102,
+      "cotacao": 15.26,
+      "dataCotacao": "2026-12-30",
+      "volumeMediano": 216721482
     }
   ],
   "modoAuditoria": "diaria",
