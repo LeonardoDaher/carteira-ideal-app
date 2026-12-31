@@ -1,7 +1,7 @@
 {
-  "geradoEm": "2026-12-30T11:27:13.166Z",
+  "geradoEm": "2026-12-31T11:43:47.387Z",
   "publicado": true,
-  "dataReferencia": "2026-12-30",
+  "dataReferencia": "2026-12-31",
   "anos": 3,
   "minimoDeAnos": 2,
   "consultadas": 314,
@@ -38,13 +38,13 @@
     "ONCO3",
     "ORVR3",
     "OSXB3",
-    "RAIL3",
     "RNEW3",
     "RVEE3",
     "SNSY3",
     "SRNA3",
     "TOKY3",
-    "VIVR3"
+    "VIVR3",
+    "WLMM3"
   ],
   "empresas": [
     {
@@ -3188,6 +3188,26 @@
       "anosComHistorico": 3
     },
     {
+      "ticker": "RAIL3",
+      "nome": "Rumo",
+      "setor": "Transporte e infraestrutura",
+      "meses": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "anosComHistorico": 3
+    },
+    {
       "ticker": "RAIZ4",
       "nome": "Raízen",
       "setor": "Distribuição de combustíveis e etanol",
@@ -4363,26 +4383,6 @@
         0,
         0,
         0,
-        1
-      ],
-      "anosComHistorico": 3
-    },
-    {
-      "ticker": "WLMM3",
-      "nome": "WLM",
-      "setor": "Autopeças e veículos",
-      "meses": [
-        1,
-        2,
-        0,
-        3,
-        0,
-        0,
-        0,
-        2,
-        1,
-        0,
-        2,
         1
       ],
       "anosComHistorico": 3
