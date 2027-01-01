@@ -1,0 +1,57 @@
+{
+  "esquema": "top15-mercado/1",
+  "classe": "acoes",
+  "versaoMetodologia": "1.1.0",
+  "geradoEm": "2027-01-01T08:54:27.614Z",
+  "dataExecucao": "2027-01-01",
+  "ultimoPregao": "2026-12-30",
+  "ambiente": {
+    "node": "v22.23.5",
+    "plataforma": "linux",
+    "commit": "9a8e137239f1f3c7fc91cc02715ae3f4088cccd3",
+    "execucao": "53115802554"
+  },
+  "codigo": {
+    "calculoSha256": "a293113e3eefb7a54debc233465ee7baac9ed1d8bd54eac421204d754bffda26",
+    "extracaoSha256": "00e600c8530b58924fdd245f28e5fae6f7fb116cc5cb11d95412c9d829aed208"
+  },
+  "hashes": {
+    "config": "aacef27b68e500564375c495b0a99c2d658312026e876c5d96df38f635cc9ead",
+    "insumos": "e346c2f0a6fe28bd722188b15f2f7c90bd38794255dc9669ddb868682dbf29b3",
+    "resultado": "7411af2447b5bdadd6a654326d0788c14660830b7694232332a58b77d4205be0",
+    "memoria": "54ce421f828c0bc197f115bebca459a2c8577ba2ff245c4baa2fd5d2e6f38acf",
+    "arquivos": {
+      "insumos.json.gz": "14bdb04df656e8edd25dd9fe50ca935feb152599adc334ea6101ea6d6e57add7",
+      "config.json": "7ad1742093345bc577e75db5adb6f0128e223940edf011eec979f196b679a8fd",
+      "resultado.json": "70f8fb998f0ecfdef7cbef1bce144613870dcefe6b51089a45ff7445230daf8a",
+      "memoria-de-calculo.json.gz": "526e360af786a9a32cc1ceea9359818c745fb5bf19b0ab8d880c9a3805430b57",
+      "ranking-geral.csv": "4fd8e74ce437fa1186eff8378ef3f9ca5e8c072afcbcc31dbf57228e1def5fcd",
+      "ranking-por-categoria.csv": "0ce3e0423091fb87e71cb8b67d57a529e6f894e0070cbe45bbd5c574d621356d",
+      "exclusoes.csv": "4db78bc32bd226d5ae41072563658a18c89042638e6af9d4d3c1ca8898a99f7e"
+    }
+  },
+  "fontes": [
+    {
+      "papel": "Histórico diário (B3, Boletim de Preços BVBG.086)",
+      "url": "historico/acoes.json (neste repositório)",
+      "arquivo": "acoes.json",
+      "bytes": 1571426,
+      "sha256": "94fa9161542e89c07b9cc858859a6201742a265ac9f1e21857455df5d450184c",
+      "pregoes": 260,
+      "ultimoPregao": "2026-12-30"
+    },
+    {
+      "papel": "Nome e setor das ações (job de ações)",
+      "url": "webapp-src/src/data/acoes.json (neste repositório)",
+      "arquivo": "acoes.json",
+      "bytes": 113592,
+      "sha256": "dec7c47ba8b03f3866ade2dc7f5e1f93f937c2b2c59bab106a7982cac107b56e"
+    }
+  ],
+  "contagens": {
+    "universo": 393,
+    "elegiveis": 189,
+    "exclusoes": 204
+  },
+  "publicadoNoApp": true
+}

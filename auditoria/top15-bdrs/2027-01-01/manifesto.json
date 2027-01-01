@@ -1,0 +1,51 @@
+{
+  "esquema": "top15-mercado/1",
+  "classe": "bdrs",
+  "versaoMetodologia": "1.1.0",
+  "geradoEm": "2027-01-01T08:54:27.212Z",
+  "dataExecucao": "2027-01-01",
+  "ultimoPregao": "2026-12-30",
+  "ambiente": {
+    "node": "v22.23.5",
+    "plataforma": "linux",
+    "commit": "9a8e137239f1f3c7fc91cc02715ae3f4088cccd3",
+    "execucao": "53115802554"
+  },
+  "codigo": {
+    "calculoSha256": "a293113e3eefb7a54debc233465ee7baac9ed1d8bd54eac421204d754bffda26",
+    "extracaoSha256": "00e600c8530b58924fdd245f28e5fae6f7fb116cc5cb11d95412c9d829aed208"
+  },
+  "hashes": {
+    "config": "e7992464b62cc9f147361297a8c2d39a8c96fac5e528ac5d5ccf03e1e3b4c395",
+    "insumos": "986ad30728fe6b1700d1ec012eaf9eb4d307c0cece2a3d8bb91e07bcbd39a679",
+    "resultado": "9834c5219e62e3915c57e8e6c242fa6b1e2d34607082e8ab0654e2fc82ebe49f",
+    "memoria": "200b84e58de2f5a54a045981a764862d1bf7162a7adfcfdf8ca63ef7d88769b2",
+    "arquivos": {
+      "insumos.json.gz": "8b1b600589226af8270a7a46c83563935899c017c5b7e9b7eab45f36e0d965f6",
+      "config.json": "d246e64c2428bacd8608d9c88f45dbfc584d4ea742cc16faaa5f65b70ece0bbb",
+      "resultado.json": "aac2715979fa5aabdfd567fc43b34a7ecd67761c0b0f9a7515a31e4b2f48bca6",
+      "memoria-de-calculo.json.gz": "ea7ce3e5cd266b57bdc79efcfc7f960bdbeaf0fa57407a11ae97d985416e736a",
+      "ranking.csv": "35863c97fa3091f982dd6577116f2f2aaace2b2aa07a9d5fd34d46b7e09ad451",
+      "a-conferir.csv": "c2b51e6d577294d719fd2615fe6b01f5f82f7806a79f7ef918ff5a2f231d81ae",
+      "exclusoes.csv": "4a6017e478c54920ff718eae8aa7ed8ac36740f2e561950b8c723ca6d36a333b"
+    }
+  },
+  "fontes": [
+    {
+      "papel": "Histórico diário (B3, Boletim de Preços BVBG.086)",
+      "url": "historico/bdrs.json (neste repositório)",
+      "arquivo": "bdrs.json",
+      "bytes": 1524582,
+      "sha256": "270d9f9252b23a98de61c71bac7e2a5e9d59af72c0cb23c79745069db53bfc0c",
+      "pregoes": 260,
+      "ultimoPregao": "2026-12-30"
+    }
+  ],
+  "contagens": {
+    "universo": 705,
+    "elegiveis": 57,
+    "exclusoes": 632,
+    "aConferir": 16
+  },
+  "publicadoNoApp": true
+}

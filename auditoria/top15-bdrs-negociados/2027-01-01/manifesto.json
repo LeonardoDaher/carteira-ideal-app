@@ -1,0 +1,50 @@
+{
+  "esquema": "top15-mercado/1",
+  "classe": "bdrs-negociados",
+  "versaoMetodologia": "1.1.0",
+  "geradoEm": "2027-01-01T08:54:27.793Z",
+  "dataExecucao": "2027-01-01",
+  "ultimoPregao": "2026-12-30",
+  "ambiente": {
+    "node": "v22.23.5",
+    "plataforma": "linux",
+    "commit": "9a8e137239f1f3c7fc91cc02715ae3f4088cccd3",
+    "execucao": "53115802554"
+  },
+  "codigo": {
+    "calculoSha256": "a293113e3eefb7a54debc233465ee7baac9ed1d8bd54eac421204d754bffda26",
+    "extracaoSha256": "00e600c8530b58924fdd245f28e5fae6f7fb116cc5cb11d95412c9d829aed208"
+  },
+  "hashes": {
+    "config": "ce9d56f42d354d228f56032152af56397eea51b0fa493dac5d81ef5addc4c09d",
+    "insumos": "804112acbb66bd173b01e834cbc1e4be95f782baf2eb0d3f215e388368959b40",
+    "resultado": "1b9d7bc071100cfebd292e08757ef820f25a159cd4b7e70cadda659d25445dc0",
+    "memoria": "70a21efe25f4572eb9a0677ece6b6e4496d0d32728d882243de5a2ccc9c46198",
+    "arquivos": {
+      "insumos.json.gz": "a6d8f4f1a037bc462b2f5bea1b2a1ff30fb717a520d6499f343d06487ee24cd5",
+      "config.json": "9bc12f0d4e9d41ec89cbcebea3f0143865bbfcdc2ff0256f5f5d070efca68a4a",
+      "resultado.json": "f9ba1f5a7f04ddc9000a19b24709282600a14ce335a5271285dc49b2da70ce57",
+      "memoria-de-calculo.json.gz": "61920199373c5d352283e7e744574f1687438c415d5a7f8a26296fc7fa64e2a2",
+      "ranking-geral.csv": "502a8a63eceb5aaf3c17382f1a0d8d3fd6500f3b0c182ac42d293532154d9392",
+      "ranking-por-categoria.csv": "08a27c20d11ee320906892c4946a77e9697676f8c64e213cc2e2b94c58f314eb",
+      "exclusoes.csv": "5cb5353878acf0dd639c8c0e432a040ce339f7cc68d055ad540471cbd5edcbb5"
+    }
+  },
+  "fontes": [
+    {
+      "papel": "Histórico diário (B3, Boletim de Preços BVBG.086)",
+      "url": "historico/bdrs.json (neste repositório)",
+      "arquivo": "bdrs.json",
+      "bytes": 1524582,
+      "sha256": "270d9f9252b23a98de61c71bac7e2a5e9d59af72c0cb23c79745069db53bfc0c",
+      "pregoes": 260,
+      "ultimoPregao": "2026-12-30"
+    }
+  ],
+  "contagens": {
+    "universo": 946,
+    "elegiveis": 92,
+    "exclusoes": 854
+  },
+  "publicadoNoApp": true
+}
