@@ -1,16 +1,16 @@
 {
   "publicado": true,
   "versaoMetodologia": "1.1.0",
-  "geradoEm": "2026-12-31T09:53:07.343Z",
-  "dataExecucao": "2026-12-31",
+  "geradoEm": "2027-01-01T10:17:58.410Z",
+  "dataExecucao": "2027-01-01",
   "dataPrecos": "2026-12-30",
-  "dataCorte": "2026-11-30",
-  "pastaAuditoria": "auditoria/acoes-endividadas/2026-12-01",
-  "hashResultado": "e60eddd52166f3f61b357e53dc70a72c4b8867384461449e666524347c810de5",
-  "hashInsumos": "d9b403462ed51edce6bc1860dc901549fb6f25a127f722900539b4e4076908ba",
+  "dataCorte": "2026-12-30",
+  "pastaAuditoria": "auditoria/acoes-endividadas/2027-01-01",
+  "hashResultado": "13cbff6509f65cfddb7977f235e0b8ae08f2c0b898d33d00721f5065aad8c661",
+  "hashInsumos": "7debbcaa520b8b5fede63db6490003d2d306a9143d22b7709728e033c07eadf1",
   "hashConfig": "e8f089bcce1bda9a815d3b7e05fd86e7e743768be098abcd2ee67e50b24fee7c",
-  "modoAuditoria": "diaria",
-  "auditoriaCompletaEm": "2026-12-01",
+  "modoAuditoria": "completa",
+  "auditoriaCompletaEm": "2027-01-01",
   "tamanhoDaLista": 15,
   "universo": 229,
   "avaliadas": 124,
@@ -277,6 +277,78 @@
       "posicao": 3
     },
     {
+      "ticker": "BHIA3",
+      "nome": "Casas Bahia",
+      "setor": "Varejo de eletro, móveis e e-commerce",
+      "cotacao": 0.54,
+      "dataCotacao": "2026-12-30",
+      "dlEbitda": 7.5442,
+      "dividaLiquida": 6571000000,
+      "dividaBruta": 7000000000,
+      "caixa": 429000000,
+      "ebitda": 871000000,
+      "ebitAjustado": -175000000,
+      "plControladores": -12742000000,
+      "mktcap": 547426.08,
+      "coberturaJuros": -0.0337,
+      "semDespesaFinanceira": false,
+      "alertas": [
+        "giro_alto"
+      ],
+      "demonstracao": {
+        "doc": "ITR",
+        "dtRefer": "2026-09-30",
+        "dtReceb": "2026-12-20",
+        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=163197",
+        "consolidacao": "consolidada"
+      },
+      "calculo": {
+        "dividaCurta": {
+          "cd": "2.01.04",
+          "valor": 6656000000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "dividaLonga": {
+          "cd": "2.02.01",
+          "valor": 344000000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "caixaEEquivalentes": {
+          "cd": "1.01.01",
+          "valor": 429000000,
+          "formula": "saldo em 2026-09-30"
+        },
+        "aplicacoesFinanceiras": {
+          "cd": "1.01.02",
+          "valor": 0,
+          "formula": "saldo em 2026-09-30"
+        },
+        "ebit": {
+          "cd": "3.05",
+          "valor": -5200000000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
+        },
+        "depreciacaoEAmortizacao": {
+          "cd": "7.04.01",
+          "valor": -1046000000,
+          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
+        },
+        "ebitAjustado": {
+          "formula": "EBIT (3.05) − equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) + outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
+          "valor": -175000000
+        },
+        "ebitda": {
+          "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
+          "valor": 871000000
+        },
+        "dividaLiquida": {
+          "formula": "dívida bruta − caixa",
+          "valor": 6571000000
+        }
+      },
+      "posicao": 4
+    },
+    {
       "ticker": "EVEN3",
       "nome": "Even",
       "setor": "Construção civil e incorporação",
@@ -344,7 +416,7 @@
           "valor": 738881000
         }
       },
-      "posicao": 4
+      "posicao": 5
     },
     {
       "ticker": "AURE3",
@@ -414,7 +486,7 @@
           "valor": 19955350000
         }
       },
-      "posicao": 5
+      "posicao": 6
     },
     {
       "ticker": "OPCT3",
@@ -484,7 +556,7 @@
           "valor": 5066654000
         }
       },
-      "posicao": 6
+      "posicao": 7
     },
     {
       "ticker": "BRKM5",
@@ -554,7 +626,7 @@
           "valor": 44550000000
         }
       },
-      "posicao": 7
+      "posicao": 8
     },
     {
       "ticker": "CAML3",
@@ -624,7 +696,7 @@
           "valor": 4371318000
         }
       },
-      "posicao": 8
+      "posicao": 9
     },
     {
       "ticker": "TAEE11",
@@ -694,7 +766,7 @@
           "valor": 13324171000
         }
       },
-      "posicao": 9
+      "posicao": 10
     },
     {
       "ticker": "SOJA3",
@@ -764,7 +836,7 @@
           "valor": 1084949000
         }
       },
-      "posicao": 10
+      "posicao": 11
     },
     {
       "ticker": "ECOR3",
@@ -834,7 +906,7 @@
           "valor": 24650023000
         }
       },
-      "posicao": 11
+      "posicao": 12
     },
     {
       "ticker": "CSNA3",
@@ -904,7 +976,7 @@
           "valor": 41692489000
         }
       },
-      "posicao": 12
+      "posicao": 13
     },
     {
       "ticker": "EQTL3",
@@ -974,7 +1046,7 @@
           "valor": 54691650000
         }
       },
-      "posicao": 13
+      "posicao": 14
     },
     {
       "ticker": "SUZB3",
@@ -1044,387 +1116,317 @@
           "valor": 76654909000
         }
       },
-      "posicao": 14
-    },
-    {
-      "ticker": "ISAE4",
-      "nome": "ISA Energia",
-      "setor": "Energia elétrica: transmissão",
-      "cotacao": 26.1,
-      "dataCotacao": "2026-12-30",
-      "dlEbitda": 3.7009,
-      "dividaLiquida": 16837288000,
-      "dividaBruta": 19805387000,
-      "caixa": 2968099000,
-      "ebitda": 4549458000,
-      "ebitAjustado": 4507325000,
-      "plControladores": 23852584000,
-      "mktcap": 20540873159.48,
-      "coberturaJuros": 2.029,
-      "semDespesaFinanceira": false,
-      "alertas": [],
-      "demonstracao": {
-        "doc": "ITR",
-        "dtRefer": "2026-09-30",
-        "dtReceb": "2026-11-03",
-        "linkDoc": "http://www.rad.cvm.gov.br/ENETCONSULTA/frmDownloadDocumento.aspx?CodigoInstituicao=1&NumeroSequencialDocumento=161951",
-        "consolidacao": "consolidada"
-      },
-      "calculo": {
-        "dividaCurta": {
-          "cd": "2.01.04",
-          "valor": 647703000,
-          "formula": "saldo em 2026-09-30"
-        },
-        "dividaLonga": {
-          "cd": "2.02.01",
-          "valor": 19157684000,
-          "formula": "saldo em 2026-09-30"
-        },
-        "caixaEEquivalentes": {
-          "cd": "1.01.01",
-          "valor": 441736000,
-          "formula": "saldo em 2026-09-30"
-        },
-        "aplicacoesFinanceiras": {
-          "cd": "1.01.02",
-          "valor": 2526363000,
-          "formula": "saldo em 2026-09-30"
-        },
-        "ebit": {
-          "cd": "3.05",
-          "valor": 5277713000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
-        },
-        "depreciacaoEAmortizacao": {
-          "cd": "7.04.01",
-          "valor": -42133000,
-          "formula": "exercício 2025-12-31 + acumulado 2026-01-01→2026-09-30 − acumulado 2025-01-01→2025-09-30"
-        },
-        "ebitAjustado": {
-          "formula": "EBIT (3.05) − equivalência patrimonial (3.04.06) + recuperabilidade de ativos (3.04.03) − outras receitas operacionais (3.04.04) + outras despesas operacionais (3.04.05)",
-          "valor": 4507325000
-        },
-        "ebitda": {
-          "formula": "EBIT ajustado + |depreciação e amortização 12m (DVA 7.04.01, que vem com sinal negativo)|",
-          "valor": 4549458000
-        },
-        "dividaLiquida": {
-          "formula": "dívida bruta − caixa",
-          "valor": 16837288000
-        }
-      },
       "posicao": 15
     }
   ],
   "restante": [
     {
+      "ticker": "ISAE4",
+      "nome": "ISA Energia",
+      "setor": "Energia elétrica: transmissão",
+      "posicao": 16,
+      "dlEbitda": 3.7009
+    },
+    {
       "ticker": "KLBN11",
       "nome": "Klabin",
       "setor": "Papel, celulose e madeira",
-      "posicao": 16,
+      "posicao": 17,
       "dlEbitda": 3.6278
     },
     {
       "ticker": "CSAN3",
       "nome": "Cosan",
       "setor": "Petróleo e gás",
-      "posicao": 17,
+      "posicao": 18,
       "dlEbitda": 3.594
     },
     {
       "ticker": "ORVR3",
       "nome": "Orizon",
       "setor": "Saneamento e resíduos",
-      "posicao": 18,
+      "posicao": 19,
       "dlEbitda": 3.585
     },
     {
       "ticker": "MRVE3",
       "nome": "MRV",
       "setor": "Construção civil e incorporação",
-      "posicao": 19,
+      "posicao": 20,
       "dlEbitda": 3.5177
     },
     {
       "ticker": "ENEV3",
       "nome": "Eneva",
       "setor": "Energia elétrica: geração",
-      "posicao": 20,
+      "posicao": 21,
       "dlEbitda": 3.4237
     },
     {
       "ticker": "SIMH3",
       "nome": "Simpar",
       "setor": "Locação de veículos e frotas",
-      "posicao": 21,
+      "posicao": 22,
       "dlEbitda": 3.4065
     },
     {
       "ticker": "EGIE3",
       "nome": "Engie Brasil",
       "setor": "Energia elétrica: geração",
-      "posicao": 22,
+      "posicao": 23,
       "dlEbitda": 3.3502
     },
     {
       "ticker": "JSLG3",
       "nome": "JSL",
       "setor": "Transporte e infraestrutura",
-      "posicao": 23,
+      "posicao": 24,
       "dlEbitda": 3.3233
     },
     {
       "ticker": "BEEF3",
       "nome": "Minerva",
       "setor": "Carnes e proteínas",
-      "posicao": 24,
+      "posicao": 25,
       "dlEbitda": 3.2676
     },
     {
       "ticker": "MOTV3",
       "nome": "Motiva (ex-CCR)",
       "setor": "Transporte e infraestrutura",
-      "posicao": 25,
+      "posicao": 26,
       "dlEbitda": 3.2565
     },
     {
       "ticker": "ENGI11",
       "nome": "Energisa",
       "setor": "Energia elétrica: distribuição",
-      "posicao": 26,
+      "posicao": 27,
       "dlEbitda": 3.2404
     },
     {
       "ticker": "ALUP11",
       "nome": "Alupar",
       "setor": "Energia elétrica: transmissão",
-      "posicao": 27,
+      "posicao": 28,
       "dlEbitda": 3.1288
     },
     {
       "ticker": "TTEN3",
       "nome": "3tentos",
       "setor": "Agronegócio, açúcar e etanol",
-      "posicao": 28,
+      "posicao": 29,
       "dlEbitda": 3.0578
     },
     {
       "ticker": "ARML3",
       "nome": "Armac",
       "setor": "Locação de veículos e frotas",
-      "posicao": 29,
+      "posicao": 30,
       "dlEbitda": 3.0187
     },
     {
       "ticker": "MOVI3",
       "nome": "Movida",
       "setor": "Locação de veículos e frotas",
-      "posicao": 30,
+      "posicao": 31,
       "dlEbitda": 2.9897
     },
     {
       "ticker": "VAMO3",
       "nome": "Vamos",
       "setor": "Locação de veículos e frotas",
-      "posicao": 31,
+      "posicao": 32,
       "dlEbitda": 2.9415
     },
     {
       "ticker": "TUPY3",
       "nome": "Tupy",
       "setor": "Máquinas, equipamentos e aeroespacial",
-      "posicao": 32,
+      "posicao": 33,
       "dlEbitda": 2.8957
     },
     {
       "ticker": "CPLE3",
       "nome": "Copel",
       "setor": "Energia elétrica: distribuição",
-      "posicao": 33,
+      "posicao": 34,
       "dlEbitda": 2.7698
     },
     {
       "ticker": "RAPT4",
       "nome": "Randon",
       "setor": "Autopeças e veículos",
-      "posicao": 34,
+      "posicao": 35,
       "dlEbitda": 2.7408
     },
     {
       "ticker": "SLCE3",
       "nome": "SLC Agrícola",
       "setor": "Agronegócio, açúcar e etanol",
-      "posicao": 35,
+      "posicao": 36,
       "dlEbitda": 2.7321
     },
     {
       "ticker": "CYRE3",
       "nome": "Cyrela",
       "setor": "Construção civil e incorporação",
-      "posicao": 36,
+      "posicao": 37,
       "dlEbitda": 2.6643
     },
     {
       "ticker": "UNIP6",
       "nome": "Unipar",
       "setor": "Química e petroquímica",
-      "posicao": 37,
+      "posicao": 38,
       "dlEbitda": 2.6554
     },
     {
       "ticker": "HAPV3",
       "nome": "Hapvida",
       "setor": "Hospitais, planos e diagnósticos",
-      "posicao": 38,
+      "posicao": 39,
       "dlEbitda": 2.5991
     },
     {
       "ticker": "HBSA3",
       "nome": "Hidrovias do Brasil",
       "setor": "Transporte e infraestrutura",
-      "posicao": 39,
+      "posicao": 40,
       "dlEbitda": 2.5334
     },
     {
       "ticker": "DASA3",
       "nome": "Dasa",
       "setor": "Hospitais, planos e diagnósticos",
-      "posicao": 40,
+      "posicao": 41,
       "dlEbitda": 2.503
     },
     {
       "ticker": "LIGT3",
       "nome": "Light",
       "setor": "Energia elétrica: distribuição",
-      "posicao": 41,
+      "posicao": 42,
       "dlEbitda": 2.4136
     },
     {
       "ticker": "CSMG3",
       "nome": "Copasa",
       "setor": "Saneamento e resíduos",
-      "posicao": 42,
+      "posicao": 43,
       "dlEbitda": 2.3928
     },
     {
       "ticker": "AXIA3",
       "nome": "Axia Energia (ex-Eletrobras)",
       "setor": "Energia elétrica: geração",
-      "posicao": 43,
+      "posicao": 44,
       "dlEbitda": 2.3874
     },
     {
       "ticker": "SBSP3",
       "nome": "Sabesp",
       "setor": "Saneamento e resíduos",
-      "posicao": 44,
+      "posicao": 45,
       "dlEbitda": 2.3644
     },
     {
       "ticker": "MYPK3",
       "nome": "Iochpe-Maxion",
       "setor": "Máquinas, equipamentos e aeroespacial",
-      "posicao": 45,
+      "posicao": 46,
       "dlEbitda": 2.3525
     },
     {
       "ticker": "RAIL3",
       "nome": "Rumo",
       "setor": "Transporte e infraestrutura",
-      "posicao": 46,
+      "posicao": 47,
       "dlEbitda": 2.345
     },
     {
       "ticker": "CMIG4",
       "nome": "Cemig",
       "setor": "Energia elétrica: transmissão",
-      "posicao": 47,
+      "posicao": 48,
       "dlEbitda": 2.3445
     },
     {
       "ticker": "ANIM3",
       "nome": "Ânima",
       "setor": "Educação",
-      "posicao": 48,
+      "posicao": 49,
       "dlEbitda": 2.3379
     },
     {
       "ticker": "YDUQ3",
       "nome": "Yduqs",
       "setor": "Educação",
-      "posicao": 49,
+      "posicao": 50,
       "dlEbitda": 2.3345
     },
     {
       "ticker": "RENT3",
       "nome": "Localiza",
       "setor": "Locação de veículos e frotas",
-      "posicao": 50,
+      "posicao": 51,
       "dlEbitda": 2.2113
     },
     {
       "ticker": "SMTO3",
       "nome": "São Martinho",
       "setor": "Agronegócio, açúcar e etanol",
-      "posicao": 51,
+      "posicao": 52,
       "dlEbitda": 2.1574
     },
     {
       "ticker": "PNVL3",
       "nome": "Panvel (Dimed)",
       "setor": "Farmácias, higiene e beleza",
-      "posicao": 52,
+      "posicao": 53,
       "dlEbitda": 2.1256
     },
     {
       "ticker": "DESK3",
       "nome": "Desktop",
       "setor": "Telecomunicações",
-      "posicao": 53,
+      "posicao": 54,
       "dlEbitda": 2.054
     },
     {
       "ticker": "DXCO3",
       "nome": "Dexco",
       "setor": "Materiais de construção e acabamento",
-      "posicao": 54,
+      "posicao": 55,
       "dlEbitda": 2.0066
     },
     {
       "ticker": "PRNR3",
       "nome": "Priner",
       "setor": "Serviços e locação de equipamentos",
-      "posicao": 55,
+      "posicao": 56,
       "dlEbitda": 1.9811
     },
     {
       "ticker": "HYPE3",
       "nome": "Hypera Pharma",
       "setor": "Medicamentos e saúde animal",
-      "posicao": 56,
+      "posicao": 57,
       "dlEbitda": 1.9542
     },
     {
       "ticker": "CPFE3",
       "nome": "CPFL Energia",
       "setor": "Energia elétrica: distribuição",
-      "posicao": 57,
+      "posicao": 58,
       "dlEbitda": 1.9502
     },
     {
       "ticker": "COGN3",
       "nome": "Cogna",
       "setor": "Educação",
-      "posicao": 58,
-      "dlEbitda": 1.8192
-    },
-    {
-      "ticker": "BHIA3",
-      "nome": "Casas Bahia",
-      "setor": "Varejo de eletro, móveis e e-commerce",
       "posicao": 59,
-      "dlEbitda": 1.7174
+      "dlEbitda": 1.8192
     },
     {
       "ticker": "BRAV3",
