@@ -1,0 +1,227 @@
+{
+  "esquema": 1,
+  "versaoMetodologia": "1.0.7",
+  "geradoEm": "2027-01-01T09:43:35.394Z",
+  "dataPrecos": "2026-12-30",
+  "dataCorte": "2026-12-30",
+  "ambiente": {
+    "node": "v22.23.5",
+    "plataforma": "linux",
+    "commit": "0a687f0233678c0975672c3db2a3f0a3995ee62e",
+    "execucao": "53120912868"
+  },
+  "codigo": {
+    "calculoSha256": "a74e0604268ee993f37f22c62e0a2549dcc99371c829bc2d625f9cc1573d7d24",
+    "extracaoSha256": "9165e90d366c4feeca60a2e6966f6a0c0d4a7d3ea0ead92f91de0cf4095531c7"
+  },
+  "hashes": {
+    "config": "f5cf4d13692174ab91eb31986ad2246864a324385f90b9dcd504c521a152c4fe",
+    "insumos": "7debbcaa520b8b5fede63db6490003d2d306a9143d22b7709728e033c07eadf1",
+    "resultado": "8d8249452865a6e6e58f820e59752b8393c1e48d9aa45d11fe2f9c058eb3d15a",
+    "memoria": "a223f50820459d42b41d5be14d844c126ff995d788375c19439429261a8f4f8e",
+    "arquivos": {
+      "insumos.json.gz": "774de0463c31b0a4514f8d54c2023531cab0d656460974267d91ee9d2ed08d64",
+      "config.json": "68da7bb4b0117b573fbdfaa3b228c0d38210694168365ef793adf124a0aef572",
+      "resultado.json": "75f990f8b9950e4ec55e8347f0809f2e6e1b7b50ceb196e2fe5f820997cece5e",
+      "memoria-de-calculo.json.gz": "c4b26048cc530b65ef03c679e8d6c97f2db16ee8c60c38fbf404ddbf21460b89",
+      "ranking.csv": "c34fb3a3903ac5a1b3dc30966a7b2acbf5573dbd862dda4c5c3fd8f8ffb2a740",
+      "exclusoes.csv": "5df681d3ece31b83901371c905aa1ed21d8a7474b61b10142946d0849fc6c6ce",
+      "mapeamento-ticker-cnpj.csv": "c4437d9bc02dd83c85e900504b17641cc7304a6357afb15904ad637aefe811b4"
+    }
+  },
+  "fontes": [
+    {
+      "papel": "FCA (valores mobiliários)",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2026.zip",
+      "arquivo": "fca_cia_aberta_2026.zip",
+      "bytes": 369334,
+      "sha256": "df4411fea5dcb55d945263f2c29a99adcccd7b774bd9822c190a590720fb6bd9",
+      "baixadoEm": "2027-01-01T09:43:14.706Z"
+    },
+    {
+      "papel": "FCA (valores mobiliários)",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/FCA/DADOS/fca_cia_aberta_2025.zip",
+      "arquivo": "fca_cia_aberta_2025.zip",
+      "bytes": 383606,
+      "sha256": "f2499750facdac23c72647174773d2b9a3f74dd123e72f5834388752eefbc5c1",
+      "baixadoEm": "2027-01-01T09:43:14.775Z"
+    },
+    {
+      "papel": "DFP 2021",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2021.zip",
+      "arquivo": "dfp_cia_aberta_2021.zip",
+      "bytes": 13283026,
+      "sha256": "64b8693b709538a0357c5179ae02231cb380d0000956ee57a873a21d4efda2e4",
+      "baixadoEm": "2027-01-01T09:43:14.904Z"
+    },
+    {
+      "papel": "DFP 2022",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2022.zip",
+      "arquivo": "dfp_cia_aberta_2022.zip",
+      "bytes": 13449858,
+      "sha256": "e9770b868f45d6c51334cb2bcf84eb4656ff51fdd7ca61f250d3b3de4074a5ec",
+      "baixadoEm": "2027-01-01T09:43:16.012Z"
+    },
+    {
+      "papel": "DFP 2023",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2023.zip",
+      "arquivo": "dfp_cia_aberta_2023.zip",
+      "bytes": 13564193,
+      "sha256": "5b405356e2baae4ee1d93bc5e41e31785d2d510607717a33359e852ccfae4372",
+      "baixadoEm": "2027-01-01T09:43:17.062Z"
+    },
+    {
+      "papel": "DFP 2024",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2024.zip",
+      "arquivo": "dfp_cia_aberta_2024.zip",
+      "bytes": 13397166,
+      "sha256": "bfb4bef43f8b6f3e315f48d920bfac8884c6d1cf9cbaaa62053d0c262cf4d256",
+      "baixadoEm": "2027-01-01T09:43:18.076Z"
+    },
+    {
+      "papel": "DFP 2025",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2025.zip",
+      "arquivo": "dfp_cia_aberta_2025.zip",
+      "bytes": 12978722,
+      "sha256": "afe4ecc4cde5b3a9ca03d1ee2ee7acae577025a7d4810230e39736cc6a8c6f64",
+      "baixadoEm": "2027-01-01T09:43:19.263Z"
+    },
+    {
+      "papel": "DFP 2026",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_2026.zip",
+      "arquivo": "dfp_cia_aberta_2026.zip",
+      "bytes": 265112,
+      "sha256": "7c492b90face01aecbc14abb57e85b71f0332645fb118c5718da70a62d60204a",
+      "baixadoEm": "2027-01-01T09:43:20.326Z"
+    },
+    {
+      "papel": "ITR 2025",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2025.zip",
+      "arquivo": "itr_cia_aberta_2025.zip",
+      "bytes": 31745791,
+      "sha256": "dc93a39f1339ab4e21a689672a8c17f46bf26499ed0ac51dcf89222263c114a3",
+      "baixadoEm": "2027-01-01T09:43:20.621Z"
+    },
+    {
+      "papel": "ITR 2026",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_2026.zip",
+      "arquivo": "itr_cia_aberta_2026.zip",
+      "bytes": 29915643,
+      "sha256": "71edd78bb4f7bcb8e48584970edfa480db822f98ac7c0e726a993cfe0f8dcae3",
+      "baixadoEm": "2027-01-01T09:43:24.032Z"
+    },
+    {
+      "papel": "Histórico de preços da B3 (Boletim BVBG.086)",
+      "url": "historico/acoes.json (neste repositório)",
+      "ultimoPregao": "2026-12-30"
+    }
+  ],
+  "extracao": [
+    {
+      "arquivo": "dfp_cia_aberta_2021.zip",
+      "linhasLidas": 726888,
+      "linhasGuardadas": 1022,
+      "moedaDiferente": 0,
+      "arquivos": 12
+    },
+    {
+      "arquivo": "dfp_cia_aberta_2022.zip",
+      "linhasLidas": 738845,
+      "linhasGuardadas": 1033,
+      "moedaDiferente": 0,
+      "arquivos": 12
+    },
+    {
+      "arquivo": "dfp_cia_aberta_2023.zip",
+      "linhasLidas": 753495,
+      "linhasGuardadas": 1043,
+      "moedaDiferente": 0,
+      "arquivos": 12
+    },
+    {
+      "arquivo": "dfp_cia_aberta_2024.zip",
+      "linhasLidas": 724254,
+      "linhasGuardadas": 16592,
+      "moedaDiferente": 0,
+      "arquivos": 12
+    },
+    {
+      "arquivo": "dfp_cia_aberta_2025.zip",
+      "linhasLidas": 699125,
+      "linhasGuardadas": 16144,
+      "moedaDiferente": 0,
+      "arquivos": 12
+    },
+    {
+      "arquivo": "dfp_cia_aberta_2026.zip",
+      "linhasLidas": 12730,
+      "linhasGuardadas": 400,
+      "moedaDiferente": 0,
+      "arquivos": 12
+    },
+    {
+      "arquivo": "itr_cia_aberta_2025.zip",
+      "linhasLidas": 2248168,
+      "linhasGuardadas": 66270,
+      "moedaDiferente": 0,
+      "arquivos": 12
+    },
+    {
+      "arquivo": "itr_cia_aberta_2026.zip",
+      "linhasLidas": 2113234,
+      "linhasGuardadas": 63114,
+      "moedaDiferente": 0,
+      "arquivos": 12
+    }
+  ],
+  "contagens": {
+    "universo": 229,
+    "noRanking": 89,
+    "exclusoes": 140,
+    "etapas": [
+      {
+        "id": "universo",
+        "descricao": "Setor fora do escopo (bancos, seguros, bolsa/holdings) ou empresa sem CNPJ mapeado",
+        "entram": 229,
+        "saem": 57
+      },
+      {
+        "id": "liquidez",
+        "descricao": "Liquidez média diária do emissor abaixo de R$ 3.000.000 (21 pregões)",
+        "entram": 172,
+        "saem": 47
+      },
+      {
+        "id": "volatilidade",
+        "descricao": "Decil mais volátil do universo (volatilidade anualizada de 252 pregões acima do percentil 90)",
+        "entram": 125,
+        "saem": 26
+      },
+      {
+        "id": "dados_contabeis",
+        "descricao": "Demonstrações da CVM completas, atuais e coerentes (balanço fecha, DRE fecha, descrição das contas, capital plausível)",
+        "entram": 99,
+        "saem": 2
+      },
+      {
+        "id": "lucro",
+        "descricao": "Sem lucro nos últimos 12 meses (4 trimestres)",
+        "entram": 97,
+        "saem": 8
+      },
+      {
+        "id": "indicador",
+        "descricao": "EV ou valor de mercado não positivos (rendimentos indefinidos)",
+        "entram": 89,
+        "saem": 0
+      },
+      {
+        "id": "ranking",
+        "descricao": "Indicador composto (ranks) e ordenação decrescente",
+        "entram": 89,
+        "saem": 0
+      }
+    ]
+  },
+  "publicadoNoApp": true
+}
